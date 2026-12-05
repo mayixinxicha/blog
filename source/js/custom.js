@@ -37,10 +37,11 @@ a.categoryButton.xe-has-sub:after{position:static;order:1;margin:6px 0 3px;}
 /* 图注：灰色小字居中（替代旧版 *斜体* 图注语法） */
 #article-container .fig-cap{color:#949dae;font-size:.85em;line-height:1.9;margin:-6px 0 20px;text-align:center;}
 
-/* 节锚点跳转：隐藏标题行内的空锚 <a id="sec-...">——主题给普通 a 带下划线，
-   空锚没字，下划线渲染成标题尾部孤零零的"_"；display:none 不影响 id 锚点定位。
-   标记覆盖 budget（首个用该方案的文章，线上同款瑕疵一并消除） */
-#article-container h1 a[id^="sec-"],#article-container h2 a[id^="sec-"],#article-container h3 a[id^="sec-"]{display:none;}
+/* 节锚点跳转：去掉标题行内空锚 <a id="sec-...">的下划线/边框——主题给普通 a 带下划线，
+   空锚没字，下划线渲染成标题尾部孤零零的"_"。
+   注意不能用 display:none：无布局盒的元素浏览器无法滚动定位，锚点跳转会失效（2026-12-06 事故，
+   budget/ban-check 全部跳转被弄坏后改此方案）；去边框保留盒子，"_"消失且锚点可定位。 */
+#article-container h1 a[id^="sec-"],#article-container h2 a[id^="sec-"],#article-container h3 a[id^="sec-"]{border-bottom:none!important;text-decoration:none!important;}
 
 /* 独立 figure 重置浏览器默认缩进（1em 40px）：不重置则图和图注整体内缩 40px，
    手机上被吃掉 80px 宽——旧文裸 div 无此问题，budget/net-setup 迁 figure 后踩坑（2026-11-27） */
