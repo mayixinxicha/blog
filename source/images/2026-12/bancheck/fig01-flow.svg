@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1080" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120e22"/>
+      <stop offset="1" stop-color="#1a1330"/>
+    </linearGradient>
+    <linearGradient id="fcard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#221644"/>
+      <stop offset="1" stop-color="#140f2a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1080" fill="url(#fbg)"/>
+  <rect x="24" y="24" width="752" height="1032" rx="32" fill="none" stroke="#2dd4bf2b" stroke-width="2"/>
+
+  <!-- 标题 -->
+  <text x="400" y="86" text-anchor="middle" font-size="34" font-weight="800" fill="#f1f5f9">三层判定图</text>
+  <rect x="330" y="102" width="140" height="6" rx="3" fill="#2dd4bf"/>
+
+  <!-- L1 出口 -->
+  <rect x="52" y="140" width="696" height="212" rx="20" fill="url(#fcard)" stroke="#ffffff2e" stroke-width="1.5"/>
+  <circle cx="118" cy="216" r="40" fill="#2dd4bf1f" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="118" y="225" text-anchor="middle" font-size="24" font-weight="800" fill="#2dd4bf">L1</text>
+  <text x="184" y="196" font-size="26" font-weight="700" fill="#f1f5f9">出口——能不能出去？从哪里出去？</text>
+  <text x="184" y="236" font-size="20" fill="#949dae">平台最先看到的就是它，你的检查也从它开始</text>
+  <text x="184" y="276" font-size="21" fill="#2dd4bf">自查：换两三个节点重连，看信号能不能对齐</text>
+  <text x="184" y="314" font-size="18" fill="#949dae">一次连接就出结果，查得最快</text>
+
+  <!-- 箭头 -->
+  <path d="M400 356 L400 386" stroke="#2dd4bf66" stroke-width="3"/>
+  <path d="M388 380 L400 394 L412 380" fill="none" stroke="#2dd4bf66" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- L2 身份 -->
+  <rect x="52" y="406" width="696" height="212" rx="20" fill="url(#fcard)" stroke="#ffffff2e" stroke-width="1.5"/>
+  <circle cx="118" cy="482" r="40" fill="#2dd4bf1f" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="118" y="491" text-anchor="middle" font-size="24" font-weight="800" fill="#2dd4bf">L2</text>
+  <text x="184" y="462" font-size="26" font-weight="700" fill="#f1f5f9">身份——你是谁？账号怎么走过来的？</text>
+  <text x="184" y="502" font-size="20" fill="#949dae">注册邮箱、登录历史、绑定关系，换 IP 动不了它们</text>
+  <text x="184" y="542" font-size="21" fill="#2dd4bf">自查：翻账号安全页的登录记录，看"位置"列</text>
+  <text x="184" y="580" font-size="18" fill="#949dae">平台替你记了一半，另一半靠回忆，查得最慢</text>
+
+  <!-- 箭头 -->
+  <path d="M400 622 L400 652" stroke="#2dd4bf66" stroke-width="3"/>
+  <path d="M388 646 L400 660 L412 646" fill="none" stroke="#2dd4bf66" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- L3 指纹 -->
+  <rect x="52" y="672" width="696" height="212" rx="20" fill="url(#fcard)" stroke="#ffffff2e" stroke-width="1.5"/>
+  <circle cx="118" cy="748" r="40" fill="#2dd4bf1f" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="118" y="757" text-anchor="middle" font-size="24" font-weight="800" fill="#2dd4bf">L3</text>
+  <text x="184" y="728" font-size="26" font-weight="700" fill="#f1f5f9">指纹——设备像不像你本人？</text>
+  <text x="184" y="768" font-size="20" fill="#949dae">时区、语言、区域的组合别拼装，单项无所谓</text>
+  <text x="184" y="808" font-size="21" fill="#2dd4bf">自查：对一遍时区/语言/区域，跟节点地区比</text>
+  <text x="184" y="846" font-size="18" fill="#949dae">翻一遍系统设置就对完</text>
+
+  <!-- 底部收口句 -->
+  <rect x="52" y="900" width="696" height="140" rx="16" fill="#2dd4bf14" stroke="#2dd4bf66" stroke-width="1.5"/>
+  <text x="400" y="940" text-anchor="middle" font-size="20" font-weight="600" fill="#2dd4bf">分支不同，先查哪层取决于哪层查得清</text>
+  <text x="400" y="976" text-anchor="middle" font-size="20" fill="#e2e8f0">L1 一次连接就出结果，L3 翻一遍设置就对完，L2 只能靠回忆</text>
+  <text x="400" y="1014" text-anchor="middle" font-size="21" font-weight="800" fill="#2dd4bf">改错一层等于白改</text>
+</svg>

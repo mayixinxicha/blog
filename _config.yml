@@ -89,3 +89,9 @@ theme: anzhiyu
 # Deployment
 deploy:
   type: ''
+
+# sitemap 瘦身（2026-12-06）：用插件原生选项过滤 tags/categories 导航页
+# 此前 71 条里 53 条是 priority 0.2 的 tags/categories，正文页被淹没；已收录的 2 个 tag 页靠站内链接维持收录，不受影响
+sitemap:
+  tags: false
+  categories: false
