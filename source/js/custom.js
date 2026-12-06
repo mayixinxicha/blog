@@ -660,7 +660,8 @@ function xeInitCategoryGuard() {
   var targets = [
     { name: "实测项目", msg: "📝 实测项目内容筹备中，敬请期待" },
     { name: "网络环境", msg: "🌐 网络环境内容筹备中，敬请期待" },
-    { name: "海外账号", msg: "🛂 海外账号内容筹备中，敬请期待" }
+    { name: "海外账号", msg: "🛂 海外账号内容筹备中，敬请期待" },
+    { name: "AI订阅", msg: "🤖 AI订阅内容筹备中，敬请期待" }
   ].map(function (t) {
     return {
       enc: encodeURIComponent(t.name),
