@@ -2,7 +2,7 @@
 title: Clash、小火箭（Shadowrocket）、v2rayNG 配置教程：安卓、iPhone、Windows、Mac 各装一个，关键几步都有图（2026 版）
 date: 2026-11-26
 categories: [网络环境]
-tags: [Clash, Shadowrocket, 小火箭, v2rayNG, Clash Verge Rev, 代理客户端, 配置教程]
+tags: [网络环境, Clash, Shadowrocket, 小火箭, v2rayNG, Clash Verge Rev, 代理客户端, 配置教程]
 cover: /images/2026-11/net-setup/cover.svg
 description: 从下载到连上的四端配置实录：v2rayNG、Shadowrocket、Clash Verge Rev 各一套（安卓 / iPhone / Windows / Mac），每一步都有截图，含 TUN 改名、系统服务、终端代理、全局路由默认值这些全网教程不写的坑，附 WebRTC / DNS 泄漏三项验收与五种连不上排查。
 ---

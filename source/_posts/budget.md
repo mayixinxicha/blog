@@ -2,7 +2,7 @@
 title: 看剧、刷视频、查资料：日常访问海外网站，不订 AI，三档预算哪档够用（2026 版）
 date: 2026-11-27 17:00:00
 categories: [网络环境]
-tags: [线路订阅, 节点, 订阅, 三档预算, 实测, Clash Verge Rev, YouTube]
+tags: [网络环境, 线路订阅, 节点, 订阅, 三档预算, 实测, Clash Verge Rev, YouTube]
 cover: /images/2026-11/budget/cover.svg
 description: 三档预算三家服务商全部买入实测：17 元月付试水、28.80 元 200G 管饱、99 元季付约 70 个地区，同网络同客户端香港节点 4K 对决，52 张全流程截图逐张可验货，附选型表与避坑清单。
 ---

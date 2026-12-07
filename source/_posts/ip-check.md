@@ -3,7 +3,7 @@ title: IP 干不干净怎么看：四步自查，全用免费工具，查完知�
 date: 2026-12-06 12:00:00
 categories: [网络环境]
 cover: /images/2026-12/ipcheck/cover.svg
-tags: [IP纯净度, 出口IP检测, 黑名单查询, ASN, 免费工具, 共享人数]
+tags: [网络环境, IP纯净度, 出口IP检测, 黑名单查询, ASN, 免费工具, 共享人数]
 description: 四步自查出口 IP：归属与类型、前科、共享度、配不配。Spamhaus PBL 原文纠错、共享人数与四家类型判定、四条「先别换」的判据——查完多数线不用换。
 ---
 

@@ -2,7 +2,7 @@
 title: 换了 IP，账号还是被封：三层排查，改错一层等于白改（2026 版）
 date: 2026-12-05 23:00:00
 categories: [网络环境]
-tags: [换IP, 账号被封, 风控排查, 出口IP, 设备指纹, 登录历史, DNS]
+tags: [网络环境, 换IP, 账号被封, 风控排查, 出口IP, 设备指纹, 登录历史, DNS]
 cover: /images/2026-12/bancheck/cover.svg
 description: 换了 IP 账号还是被封的归因指南：出口、身份、指纹三层判定法，症状定位表两分钟初判，Google 账号安全页与 Gmail 登录记录实拍演示，改错一层等于白改。
 ---
