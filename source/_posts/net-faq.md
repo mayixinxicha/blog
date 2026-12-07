@@ -45,7 +45,7 @@ description: 打不开先看对面：状态页、平台表、连接页，三步�
 
 每个主流平台都有自己的服务状态页，搜「平台名 + status」就能找到。全绿，才轮到你查自己；有红有黄，今天就停手。
 
-12-07 那天打开 OpenAI 状态页，正好抓到一次真故障：顶部橙色横幅写着「We're currently experiencing issues」，下面挂着「Elevated errors with ChatGPT conversations」，持续了 5 个小时；另一条 Codex 的故障挂了 2 天。
+2026-12-07 那天打开 OpenAI 状态页，正好抓到一次真故障：顶部橙色横幅写着「We're currently experiencing issues」，下面挂着「Elevated errors with ChatGPT conversations」，持续了 5 个小时；另一条 Codex 的故障挂了 2 天。
 
 <figure><img src="/images/2026-12/netfaq/fig02-status.webp" alt="图2 OpenAI 状态页真故障"><div class="fig-cap">图2｜OpenAI 服务状态页真故障现场：橙色横幅与故障条目入镜，五条服务的绿勾与近三个月的状态色带（Sep 2026 – Dec 2026）同框</div></figure>
 
