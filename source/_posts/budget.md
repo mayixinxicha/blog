@@ -1,5 +1,5 @@
 ---
-title: 看剧、刷视频、查资料：日常访问海外网站，不订 AI，三档预算哪档够用（2026 版）
+title: 看剧刷视频查资料：海外节点订阅三档预算，哪档够用（2026 版）
 date: 2026-11-27 17:00:00
 categories: [网络环境]
 tags: [网络环境, 线路订阅, 节点, 订阅, 三档预算, 实测, Clash Verge Rev, YouTube]
@@ -11,7 +11,7 @@ description: 三档预算三家服务商全部买入实测：17 元月付试水�
 
 你现在在哪一步？
 
-- **还没装也没订过** → 先看《[Clash、小火箭（Shadowrocket）、v2rayNG 配置教程：安卓、iPhone、Windows、Mac 各装一个，关键几步都有图](/p/net-setup/)》装好，再回来订——顺序反了会卡在订阅导入
+- **还没装也没订过** → 先看《[Clash、小火箭（Shadowrocket）、v2rayNG 配置教程：安卓 iPhone Win Mac 四端图文（2026 版）](/p/net-setup/)》装好，再回来订——顺序反了会卡在订阅导入
 - **已经订了，怀疑买贵买错** → 直接看[第一节的单价账](#sec-budget) + [第四节的节点对比](#sec-nodes)
 - **目标是订 AI、做账号** → 这篇不归你，看[《独享 IP 不等于住宅 IP：要订 AI、做账号，一张对照表别买错档》](/p/ip-type/)——AI 对出口档位的要求和看剧不是一个档，别按看剧的预算买错档
 
@@ -231,7 +231,7 @@ description: 三档预算三家服务商全部买入实测：17 元月付试水�
 
 ## 四、节点覆盖：三家差在哪（图21-图43） <a id="sec-nodes"></a>
 
-三家订阅全部导入同一个客户端（Clash Verge Rev，配置方法见站内[《Clash、小火箭（Shadowrocket）、v2rayNG 配置教程：安卓、iPhone、Windows、Mac 各装一个，关键几步都有图》](/p/net-setup/)），节点列表逐段数完：
+三家订阅全部导入同一个客户端（Clash Verge Rev，配置方法见站内[《Clash、小火箭（Shadowrocket）、v2rayNG 配置教程：安卓 iPhone Win Mac 四端图文（2026 版）》](/p/net-setup/)），节点列表逐段数完：
 
 | | Cocoduck | 红杏云 | 白月光 |
 | --- | --- | --- | --- |
