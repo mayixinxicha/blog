@@ -1,96 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0e0b07"/>
-      <stop offset="1" stop-color="#1e1811"/>
+      <stop offset="0" stop-color="#241a0e"/>
+      <stop offset="1" stop-color="#0e0b07"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#d9a441" stroke-opacity="0.35" stroke-width="2"/>
 
-  <!-- 证件感金框 + 四角打孔点 -->
-  <rect x="30" y="30" width="1140" height="615" rx="34" fill="none" stroke="#d9a441" stroke-width="2" opacity="0.8"/>
-  <g fill="#00000066" stroke="#d9a441" stroke-opacity="0.35">
-    <circle cx="58" cy="58" r="8"/><circle cx="1142" cy="58" r="8"/>
-    <circle cx="58" cy="617" r="8"/><circle cx="1142" cy="617" r="8"/>
+  <!-- 巨幅水印（背景层，替代幽灵字） -->
+  <text x="340" y="480" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="320" font-weight="bold" fill="#ffffff" opacity="0.05">X7</text>
+
+  <!-- 左上：品牌字标 -->
+  <text x="52" y="84" font-size="34" font-weight="bold" fill="#ffffff">Xesim X7</text>
+  <text x="52" y="128" font-size="22" fill="#ffffff" fill-opacity="0.85">eSIM 蓝牙卡托 · 一卡多号</text>
+
+  <!-- 右上：蓝牙波纹 -->
+  <g transform="translate(1096,68) scale(2)" stroke="#d9a441" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M0,6 C5,1 12,1 17,6"/>
+    <path d="M4,11 C7,8 10,8 13,11"/>
+    <circle cx="8.5" cy="16" r="1.6" fill="#d9a441" stroke="none"/>
   </g>
 
-  <!-- 幽灵字（背景层） -->
-  <text x="340" y="620" text-anchor="middle" font-size="150" font-weight="900" fill="#d9a441" opacity="0.06">写卡</text>
+  <!-- 卡面元素：X7 黑卡（含 EID 条 + 条码 + 编号） -->
+  <rect x="52" y="260" width="168" height="224" rx="20" fill="#0a0805" stroke="#d9a441" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="136" y="352" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="48" font-weight="bold" fill="#d9a441">X7</text>
+  <rect x="68" y="372" width="136" height="14" rx="4" fill="#d9a441" fill-opacity="0.3"/>
+  <g fill="#d9a441" fill-opacity="0.55">
+    <rect x="68" y="408" width="6" height="28"/><rect x="80" y="408" width="3" height="28"/><rect x="90" y="408" width="8" height="28"/>
+    <rect x="104" y="408" width="4" height="28"/><rect x="114" y="408" width="3" height="28"/><rect x="124" y="408" width="7" height="28"/>
+    <rect x="138" y="408" width="4" height="28"/><rect x="148" y="408" width="8" height="28"/><rect x="162" y="408" width="3" height="28"/>
+    <rect x="172" y="408" width="6" height="28"/><rect x="184" y="408" width="5" height="28"/>
+  </g>
+  <text x="136" y="464" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#d9a441" fill-opacity="0.7">ID 51566 004</text>
 
-  <!-- 打孔虚线（竖向分隔） -->
-  <line x1="760" y1="104" x2="760" y2="556" stroke="#d9a441" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="1 10" stroke-linecap="round"/>
-  <circle cx="760" cy="104" r="5" fill="#00000066" stroke="#d9a441" stroke-opacity="0.4"/>
-  <circle cx="760" cy="556" r="5" fill="#00000066" stroke="#d9a441" stroke-opacity="0.4"/>
+  <!-- 金芯片 -->
+  <rect x="244" y="316" width="80" height="60" rx="10" fill="#d9a441" fill-opacity="0.75"/>
+  <g stroke="#241a0e" stroke-opacity="0.55" stroke-width="1.5">
+    <line x1="244" y1="336" x2="324" y2="336"/><line x1="244" y1="356" x2="324" y2="356"/>
+    <line x1="268" y1="316" x2="268" y2="376"/><line x1="300" y1="316" x2="300" y2="376"/>
+  </g>
 
-  <!-- 字标胶囊 -->
-  <rect x="80" y="84" width="310" height="50" rx="25" fill="#d9a4411a" stroke="#d9a441" stroke-opacity="0.75" stroke-width="1.5"/>
-  <text x="235" y="117" text-anchor="middle" font-size="22" font-weight="600" fill="#d9a441" letter-spacing="2">海外账号 · 卡托篇 01</text>
-
-  <!-- 左侧标题区 -->
-  <text x="80" y="216" font-size="52" font-weight="900" fill="#f1f5f9">实体卡也能装 eSIM</text>
-  <text x="80" y="272" font-size="27" font-weight="600" fill="#d9a441">一张卡托，全球套餐随写随换</text>
-  <rect x="82" y="298" width="130" height="7" rx="3.5" fill="#d9a441"/>
+  <!-- 中部标题区 -->
+  <text x="400" y="306" font-size="52" font-weight="bold" fill="#ffffff">没有 eSIM 的手机，也能用 eSIM</text>
+  <rect x="402" y="330" width="88" height="6" rx="3" fill="#d9a441"/>
+  <text x="402" y="382" font-size="28" fill="#d9a441">一张卡托，全球套餐随写随换</text>
 
   <!-- 胶囊行四词 -->
-  <g font-size="20" fill="#e2e8f0" text-anchor="middle">
-    <rect x="80" y="452" width="108" height="46" rx="23" fill="#ffffff0d" stroke="#ffffff2e" stroke-width="1.5"/>
-    <text x="134" y="481">写卡</text>
-    <rect x="202" y="452" width="108" height="46" rx="23" fill="#ffffff0d" stroke="#ffffff2e" stroke-width="1.5"/>
-    <text x="256" y="481">热插</text>
-    <rect x="324" y="452" width="108" height="46" rx="23" fill="#ffffff0d" stroke="#ffffff2e" stroke-width="1.5"/>
-    <text x="378" y="481">换机</text>
-    <rect x="446" y="452" width="108" height="46" rx="23" fill="#ffffff0d" stroke="#ffffff2e" stroke-width="1.5"/>
-    <text x="500" y="481">备份</text>
+  <g font-size="22" fill="#d9a441" text-anchor="middle">
+    <rect x="402" y="412" width="128" height="48" rx="24" fill="none" stroke="#d9a441" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="466" y="444">写卡</text>
+    <rect x="546" y="412" width="128" height="48" rx="24" fill="none" stroke="#d9a441" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="610" y="444">热插</text>
+    <rect x="690" y="412" width="128" height="48" rx="24" fill="none" stroke="#d9a441" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="754" y="444">换机</text>
+    <rect x="834" y="412" width="128" height="48" rx="24" fill="none" stroke="#d9a441" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="898" y="444">备份</text>
   </g>
 
-  <!-- 右侧证件信息栏 -->
-  <rect x="800" y="96" width="330" height="470" rx="20" fill="#ffffff08" stroke="#d9a441" stroke-opacity="0.25"/>
-
-  <!-- 元素位：X7 黑卡矢量再现 -->
-  <rect x="875" y="116" width="180" height="200" rx="14" fill="#060503" stroke="#d9a441" stroke-width="1.5"/>
-  <text x="965" y="182" text-anchor="middle" font-size="40" font-weight="900" fill="#d9a441">X7</text>
-  <rect x="905" y="204" width="34" height="26" rx="4" fill="#d9a441"/>
-  <g stroke="#0e0b07" stroke-width="1.5">
-    <line x1="905" y1="212" x2="939" y2="212"/><line x1="905" y1="218" x2="939" y2="218"/><line x1="905" y1="224" x2="939" y2="224"/>
-    <line x1="914" y1="204" x2="914" y2="230"/><line x1="922" y1="204" x2="922" y2="230"/><line x1="930" y1="204" x2="930" y2="230"/>
-  </g>
-  <rect x="895" y="244" width="140" height="16" rx="3" fill="#d8d2c8"/>
-  <g stroke="#5a544a" stroke-width="2">
-    <line x1="905" y1="245" x2="905" y2="259"/><line x1="915" y1="245" x2="915" y2="259"/><line x1="927" y1="245" x2="927" y2="259"/>
-    <line x1="941" y1="245" x2="941" y2="259"/><line x1="953" y1="245" x2="953" y2="259"/><line x1="967" y1="245" x2="967" y2="259"/>
-    <line x1="979" y1="245" x2="979" y2="259"/><line x1="991" y1="245" x2="991" y2="259"/><line x1="1003" y1="245" x2="1003" y2="259"/>
-    <line x1="1017" y1="245" x2="1017" y2="259"/><line x1="1027" y1="245" x2="1027" y2="259"/>
-  </g>
-  <circle cx="922" cy="288" r="5" fill="#22c55e"/>
-  <text x="934" y="293" font-size="13" fill="#cbd5e1">已连接</text>
-
-  <!-- 信息栏三行 -->
-  <g font-size="20" font-weight="600" fill="#d9a441">
-    <text x="820" y="392">类型</text>
-    <text x="820" y="436">地区</text>
-    <text x="820" y="480">状态</text>
-  </g>
-  <g font-size="21" fill="#f1f5f9">
-    <text x="892" y="392">实体 eSIM 卡托</text>
-    <text x="892" y="436">套餐全球自选</text>
-  </g>
-  <circle cx="900" cy="473" r="10" fill="#d9a441"/>
-  <path d="M895 473 l4 4 l7 -8" stroke="#0e0b07" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="918" y="480" font-size="21" font-weight="600" fill="#d9a441">已实测</text>
-
-  <!-- 金条码 + 编号 -->
-  <g fill="#d9a441" fill-opacity="0.9">
-    <rect x="820" y="516" width="3" height="42"/><rect x="827" y="516" width="6" height="42"/><rect x="837" y="516" width="2" height="42"/>
-    <rect x="844" y="516" width="5" height="42"/><rect x="853" y="516" width="2" height="42"/><rect x="860" y="516" width="7" height="42"/>
-    <rect x="871" y="516" width="3" height="42"/><rect x="878" y="516" width="5" height="42"/><rect x="888" y="516" width="2" height="42"/>
-    <rect x="895" y="516" width="6" height="42"/><rect x="906" y="516" width="3" height="42"/><rect x="914" y="516" width="2" height="42"/>
-    <rect x="921" y="516" width="5" height="42"/><rect x="930" y="516" width="2" height="42"/><rect x="937" y="516" width="6" height="42"/>
-    <rect x="948" y="516" width="3" height="42"/><rect x="956" y="516" width="2" height="42"/><rect x="963" y="516" width="5" height="42"/>
-  </g>
-  <text x="990" y="544" font-size="20" font-weight="600" fill="#d9a441" letter-spacing="2">ID 51566 004</text>
-
-  <!-- 右下徽标 -->
-  <rect x="782" y="596" width="380" height="48" rx="24" fill="#d9a44126" stroke="#d9a441" stroke-opacity="0.7" stroke-width="1.5"/>
-  <text x="972" y="627" text-anchor="middle" font-size="20" font-weight="600" fill="#d9a441">实测走通 · 写卡三步 · 坑点全录</text>
+  <!-- 四角小字：左下卖点 / 右下大字标 -->
+  <text x="52" y="600" font-size="28" fill="#ffffff" fill-opacity="0.92">$38 · 粉丝码 -10% · 大陆 2 天到</text>
+  <text x="1148" y="616" text-anchor="end" font-family="Arial-BoldMT, Arial" font-size="68" font-weight="bold" font-style="italic" fill="#d9a441">eSIM</text>
 </svg>
