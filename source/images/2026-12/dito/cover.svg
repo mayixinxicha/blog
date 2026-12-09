@@ -38,20 +38,20 @@
   <text x="192" y="448" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#6a5220">ID 2026 1208</text>
 
   <!-- 中部标题区 -->
-  <text x="424" y="306" font-size="54" font-weight="bold" fill="#ffffff">约十块钱办个菲律宾号码</text>
-  <rect x="426" y="330" width="88" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
-  <text x="426" y="382" font-size="28" fill="#ffffff" fill-opacity="0.92">护照实名，人在国内收验证码</text>
+  <text x="424" y="290" font-size="54" font-weight="bold" fill="#ffffff">约十块钱办个菲律宾号码</text>
+  <rect x="426" y="314" width="88" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+  <text x="426" y="366" font-size="28" fill="#ffffff" fill-opacity="0.92">护照实名，人在国内收验证码</text>
 
   <!-- 胶囊行四词 -->
   <g font-size="22" fill="#ffffff" text-anchor="middle">
-    <rect x="426" y="412" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
-    <text x="490" y="444">下单</text>
-    <rect x="570" y="412" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
-    <text x="634" y="444">实名</text>
-    <rect x="714" y="412" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
-    <text x="778" y="444">漫游</text>
-    <rect x="858" y="412" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
-    <text x="922" y="444">收码</text>
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">下单</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">实名</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">漫游</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">收码</text>
   </g>
 
   <!-- 四角小字：左下卖点 / 右下大字标 -->
