@@ -60,5 +60,5 @@
 
   <!-- 四角小字：左下卖点 / 右下大字标 -->
   <text x="52" y="600" font-size="28" fill="#ffffff" fill-opacity="0.92">$38 · 粉丝码 -10% · 大陆 2 天到</text>
-  <text x="1148" y="616" text-anchor="end" font-family="Arial-BoldMT, Arial" font-size="68" font-weight="bold" font-style="italic" fill="#d9a441">eSIM</text>
+  <text x="1148" y="616" text-anchor="end" font-family="Arial-BoldMT, Arial" font-size="68" font-weight="bold" font-style="italic" fill="#d9a441">Xesim</text>
 </svg>
