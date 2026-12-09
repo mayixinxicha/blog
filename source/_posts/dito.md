@@ -78,10 +78,11 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 下载与入口
 
-<div class="fig-row">
 <figure><img src="/images/2026-12/dito/fig01-appstore.webp" alt="图1 App Store 搜 DITO"><div class="fig-cap">图1｜App Store 搜 DITO（实测）：认准 DITO Telecommunity 官方开发者条目。安卓走 Google Play，鸿蒙走 AppGallery（✓官方口径）。</div></figure>
+
+装好后第一次打开，先过一个默认弹窗：
+
 <figure><img src="/images/2026-12/dito/fig02-launch.webp" alt="图2 首次启动弹窗"><div class="fig-cap">图2｜首次启动（实测）：What's New 弹窗划掉即可，登录页先放着——买号码不需要先登录。</div></figure>
-</div>
 
 装好打开，先认准官方入口：
 
@@ -109,19 +110,23 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 提交订单前，邮箱先验一道：
 
-<div class="fig-row">
 <figure><img src="/images/2026-12/dito/fig09-emailcode.webp" alt="图9 邮箱验证码"><div class="fig-cap">图9｜邮箱验证码（实测）：提交后邮箱收验证码，填入完成验证。</div></figure>
+
+填完提交，状态会告诉你过没过：
+
 <figure><img src="/images/2026-12/dito/fig10-verified.webp" alt="图10 邮箱 Verified"><div class="fig-cap">图10｜邮箱 Verified（实测）：邮箱旁出现 Verified 才算验过，再往下走支付。</div></figure>
-</div>
 
 邮箱过了就回到订单提交：
 
 <figure><img src="/images/2026-12/dito/fig11-order.webp" alt="图11 订单确认"><div class="fig-cap">图11｜订单确认（实测）：核对订单信息，Payment Method 选 WeChat Pay，提交订单。</div></figure>
 
-<div class="fig-row">
+提交订单，拉起微信支付：
+
 <figure><img src="/images/2026-12/dito/fig12-wechatpay.webp" alt="图12 微信支付 ¥10.68"><div class="fig-cap">图12｜微信支付（实测）：实付 ¥10.68（标价 $1.59 的汇率换算，金额随汇率浮动）。</div></figure>
+
+付完款，订单状态刷新：
+
 <figure><img src="/images/2026-12/dito/fig13-paid.webp" alt="图13 支付成功"><div class="fig-cap">图13｜支付成功（实测）：付款完成，订单进入交付流程。</div></figure>
-</div>
 
 付款完成后，订单状态随时回看：
 
@@ -148,17 +153,19 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 入口：从「inactive」弹窗进
 
-<div class="fig-row">
 <figure><img src="/images/2026-12/dito/fig16-login.webp" alt="图16 SMS OTP 登录"><div class="fig-cap">图16｜登录页（实测）：打开 DITO App，输入你的 DITO 号码登录（本地格式 09xx 开头；页面带 +63 前缀的别重复输国家码）。</div></figure>
+
+登进去，先弹出来的不是主页：
+
 <figure><img src="/images/2026-12/dito/fig17-inactive.webp" alt="图17 inactive 弹窗"><div class="fig-cap">图17｜inactive 弹窗（实测）：新号第一次登录大概率弹「Your SIM card appears to be inactive」——**这不是出错，是新号还没实名的正常状态**。点「Register Now」进注册。</div></figure>
-</div>
 
 注册入口这一步很轻：
 
-<div class="fig-row">
 <figure><img src="/images/2026-12/dito/fig18-register.webp" alt="图18 注册入口"><div class="fig-cap">图18｜注册入口（实测）：Register my DITO number，点 Proceed。</div></figure>
+
+点 Proceed 进到注册主页：
+
 <figure><img src="/images/2026-12/dito/fig19-simreg.webp" alt="图19 SIM Registration 主页"><div class="fig-cap">图19｜SIM Registration 向导（实测）：注册主页面，Start Registration 开始。</div></figure>
-</div>
 
 向导第一步先分身份类型：
 
@@ -191,10 +198,11 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 护照与自拍
 
-<div class="fig-row">
 <figure><img src="/images/2026-12/dito/fig24-idupload.webp" alt="图24 证件上传入口"><div class="fig-cap">图24｜证件上传入口（实测）：Select Type of ID 选 Passport，Upload your Passport 传护照资料页，Take a Selfie 完成本人自拍。拍摄要点：证件边缘拍完整、姓名证件号有效期清晰可读、避免反光；**自拍现场拍，别拿证件照代替**。</div></figure>
+
+传完之后，页面长这样：
+
 <figure><img src="/images/2026-12/dito/fig25-uploaded.webp" alt="图25 护照自拍已上传"><div class="fig-cap">图25｜护照与自拍已上传（实测）：两项都传完的状态（图中已打码）。上传前拍清楚一点，识别错了后面还要手改。</div></figure>
-</div>
 
 传完之后，系统自动识别出一版资料：
 
