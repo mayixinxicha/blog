@@ -1,10 +1,10 @@
 ---
-title: MPChat 云影卡开卡实测：开卡返 5 U，微信 / 支付宝 / Apple Pay / AI 订阅均支持，无需海外资料（2026 版）
+title: MPChat 云影卡开卡返 5 U，支持微信 / 支付宝 / AI 订阅，无需海外资料，新加坡 Visa 虚拟卡申请攻略教程（2026 版）
 date: 2026-11-23
 categories: [虚拟卡库]
-tags: [MPChat, 云影卡, 虚拟卡, VISA, 微信支付, Google 钱包, ChatGPT订阅, 开卡教程]
+tags: [MPChat, 云影卡, U卡, 虚拟卡, VISA, 微信支付, Google 钱包, ChatGPT订阅, 开卡教程]
 cover: /images/2026-11/mpchat/cover.svg
-description: 边做边截图的 MPChat 云影卡开卡实录：大陆身份证一级认证、绑邮箱前置、链上充值 15 USDT 起步、微信绑卡首刷 ¥27.30 亲测明细，附费用全表与避坑清单。
+description: 边做边截图的 MPChat 云影卡（U 卡）开卡实录：大陆身份证一级认证、绑邮箱前置、链上充值 15 USDT 起步、微信绑卡首刷 ¥27.30 亲测明细，附费用全表与避坑清单。
 ---
 
 先说清楚这张卡是什么：MPChat 是一款把即时通讯和加密资产钱包装在一起的 App，云影卡是它家的 VISA 虚拟卡——新加坡卡段、美元计价、无月费年费。本文讲主力玩法：用大陆身份证开虚拟卡，从注册一路讲到绑上微信、刷出第一杯奶茶。

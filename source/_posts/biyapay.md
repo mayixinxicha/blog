@@ -1,10 +1,10 @@
 ---
-title: BiyaPay 速捷卡申请教程：1 美元开卡、10 分钟过实名，AI 专用卡段直订 ChatGPT / Claude（2026 版）
+title: BiyaPay 速捷卡 1 美元开卡、10 分钟过实名，AI 订阅卡直订 ChatGPT / Claude，Mastercard 虚拟卡申请攻略教程（2026 版）
 date: 2026-11-24
 categories: [虚拟卡库]
-tags: [BiyaPay, 速捷卡, 虚拟卡, Mastercard, AI订阅, ChatGPT, Claude, 开卡教程, USDT]
+tags: [BiyaPay, 速捷卡, U卡, 虚拟卡, Mastercard, AI订阅, ChatGPT, Claude, 开卡教程, USDT]
 cover: /images/2026-11/biyapay/cover.svg
-description: 边做边截图的 BiyaPay 速捷卡开卡实录：大陆身份证 10 分钟过认证、1 美元开卡、链上充值 1 分钟到账，AI 专用卡段全条款拆解，附卡段选择指南与避坑清单。
+description: 边做边截图的 BiyaPay 速捷卡（U 卡）开卡实录：大陆身份证 10 分钟过认证、1 美元开卡、链上充值 1 分钟到账，AI 专用卡段全条款拆解，附卡段选择指南与避坑清单。
 ---
 
 先说清楚这张卡是什么：BiyaPay 是一个多资产平台（加密货币、美股港股、跨境汇款都做），「速捷卡」是它家的虚拟支付卡——本文主角是我这次实开的一张 **537872712 卡段 Mastercard**，1 美元开卡、0.8% 充值手续费，官方定位就是**专供 ChatGPT、Claude 这类 AI 平台订阅**。

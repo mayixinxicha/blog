@@ -1,11 +1,11 @@
 ---
-title: Gate AI Card 开卡教程：0 开卡费，大陆身份证过 KYC，官方标记可绑微信 / 支付宝，ChatGPT / OpenAI 三笔扣款实录（2026 版）
+title: Gate AI Card 限时 0 开卡费，大陆身份证过 KYC，可绑微信 / 支付宝，可订 ChatGPT / OpenAI，Visa 虚拟卡申请攻略教程（2026 版）
 date: 2026-11-10
 updated: 2026-11-24
 categories: [虚拟卡库]
-tags: [Gate, GateCard, 虚拟卡, Visa, AI订阅, ChatGPT, 开卡教程, USDT, 微信支付, 支付宝]
+tags: [Gate, GateCard, U卡, 虚拟卡, Visa, AI订阅, ChatGPT, 开卡教程, USDT, 微信支付, 支付宝]
 cover: /images/2026-11/gate/cover.svg
-description: 边用边截图的 Gate AI Card 开卡实录：大陆身份证 5-10 分钟过 KYC、虚拟卡限时免费发卡、60 USDT 门槛拆解（首充 10U + 保证金 50U），官方标记支持微信/支付宝绑定，附 ChatGPT 订阅与 OpenAI API 消费实录与避坑清单。
+description: 边用边截图的 Gate AI Card（U 卡）开卡实录：大陆身份证 5-10 分钟过 KYC、虚拟卡限时免费发卡、60 USDT 门槛拆解（首充 10U + 保证金 50U），官方标记支持微信/支付宝绑定，附 ChatGPT 订阅与 OpenAI API 消费实录与避坑清单。
 ---
 
 先说清楚这张卡是什么：Gate（老牌加密交易所，App 里现在叫「Gate 加密之门」）家推出的**加密消费卡 Gate Card**——Visa + Mastercard 双支付网络，官方公告口径覆盖全球 200 多个国家和地区、约 1.5 亿商户（产品站另一处页面写 180+，两处数字不一致，照录不推导），支持订阅 ChatGPT / Claude、绑定 Apple Pay / Google Pay，消费返现 1%-8%。
