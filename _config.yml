@@ -80,6 +80,7 @@ pagination_dir: page
 # Include / Exclude file(s)
 include:
   - _headers   # Cloudflare 静态资源响应头规则（下划线开头文件默认被 Hexo 忽略，此处放行）
+  - _redirects # Cloudflare Pages 重定向规则（同上放行）
 exclude:
 ignore:
 

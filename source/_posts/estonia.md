@@ -54,7 +54,7 @@ description: 乌龟卡（eSIM.GG +372 爱沙尼亚号）办理实测：无需实
 
 <figure><img src="/images/2026-12/estonia/fig02-login.webp" alt="图2 登录页"><div class="fig-cap">图2｜登录页（实测）：十余种登录方式同屏</div></figure>
 
-我用的是 Google 直登——Google 账号本身怎么注册、验证卡壳怎么解，站内有[《谷歌账号注册申请教程：此电话号码无法用于验证、被停用、强制扫码发短信怎么办？两天 7 个号只活 1 个，通行密钥/两步验证一次配齐，Gemini 直开（2026 版）》](/p/gg/)兜底，这里不展开。选账号即完成，<strong>全程不需要任何实名材料</strong>，对比 DITO 篇的护照+自拍，这是两个路线最大的门槛差异（图3）：
+我用的是 Google 直登——Google 账号本身怎么注册、验证卡壳怎么解，站内有[《谷歌账号注册申请教程：此电话号码无法用于验证、被停用、强制扫码发短信怎么办？两天 7 个号只活 1 个，通行密钥/两步验证一次配齐，Gemini 直开（2026 版）》](/p/google/)兜底，这里不展开。选账号即完成，<strong>全程不需要任何实名材料</strong>，对比 DITO 篇的护照+自拍，这是两个路线最大的门槛差异（图3）：
 
 <figure><img src="/images/2026-12/estonia/fig03-google.webp" alt="图3 Google 账号确认"><div class="fig-cap">图3｜Google 账号确认（实测）：选账号即完成登录</div></figure>
 
