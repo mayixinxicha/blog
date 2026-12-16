@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3BAEE7"/>
+      <stop offset="1" stop-color="#166FA8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- 巨幅水印 -->
+  <text x="300" y="500" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="300" font-weight="bold" fill="#ffffff" opacity="0.08">TG</text>
+
+  <!-- 左上：品牌字标 -->
+  <text x="52" y="84" font-size="34" font-weight="bold" fill="#ffffff">Telegram 注册实测</text>
+  <text x="52" y="128" font-size="22" fill="#ffffff" fill-opacity="0.9">同一台 iPhone · 两套节点 · 四个号码</text>
+
+  <!-- 右上：信号波纹 -->
+  <g transform="translate(1096,68) scale(2)" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M0,6 C5,1 12,1 17,6"/>
+    <path d="M4,11 C7,8 10,8 13,11"/>
+    <circle cx="8.5" cy="16" r="1.6" fill="#ffffff" stroke="none"/>
+  </g>
+
+  <!-- 卡面元素：白底纸飞机卡面 -->
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.95"/>
+  <g transform="translate(192,306)" fill="#166FA8">
+    <path d="M-52,-14 L58,-34 L34,44 L8,22 L-6,36 L-6,12 Z"/>
+    <path d="M8,22 L58,-34 L-6,12 Z" fill="#3BAEE7"/>
+  </g>
+  <text x="192" y="380" text-anchor="middle" font-family="ArialMT, Arial" font-size="22" fill="#3a3a3a">+86 · +852 · eSIM</text>
+  <text x="192" y="448" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#6a5220">ID 2026 1216</text>
+
+  <!-- 中部标题区 -->
+  <text x="424" y="290" font-size="54" font-weight="bold" fill="#ffffff">收不到码？先查环境再查号</text>
+  <rect x="426" y="314" width="88" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+  <text x="426" y="366" font-size="28" fill="#ffffff" fill-opacity="0.92">SMS Fee 付费墙实拍，四个样本四个价</text>
+
+  <!-- 胶囊行四词 -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">下载</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">对照</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">排查树</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">保全</text>
+  </g>
+
+  <!-- 四角小字 -->
+  <text x="52" y="600" font-size="28" fill="#ffffff" fill-opacity="0.95">美区撞墙 $0.29 / 换干净香港家宽 44 秒出码</text>
+  <text x="1148" y="612" text-anchor="end" font-family="Arial-BoldMT, Arial" font-size="64" font-weight="bold" fill="#ffffff">Telegram</text>
+</svg>
