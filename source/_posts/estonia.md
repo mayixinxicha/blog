@@ -46,17 +46,17 @@ description: 乌龟卡（eSIM.GG +372 爱沙尼亚号）办理实测：无需实
 
 ### 登录与入口
 
-浏览器打开 eSIM.GG，首页就是核心口径三行：+372 号码 €2.99 起、数据每 GB €0.88 起、覆盖 154+ 国，「余额永不过期，只需每年至少使用一次即可保留您的号码」——保号依据的官方原文就挂在这（图1）。
+浏览器打开 eSIM.GG，首页就是核心口径三行：+372 号码 €2.99 起、数据每 GB €0.88 起、覆盖 154+ 国，「余额永不过期，只需每年至少使用一次即可保留您的号码」——保号依据的官方原文就挂在这；**首页口径与购买页条款、我线路页的有效期（图12）三方互证**，这是首页敢当依据用的原因（图1）：
 
-<figure><img src="/images/2026-12/estonia/fig01-home.webp" alt="图1 平台首页"><div class="fig-cap">图1｜平台首页（实测）：+372 号码 €2.99 起、数据每 GB €0.88 起、覆盖 154+ 国；「余额永不过期，只需每年至少使用一次即可保留您的号码」是官方核心卖点原文。判读：首页口径与购买页条款、我线路页的有效期（图12）三方互证。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig01-home.webp" alt="图1 平台首页"><div class="fig-cap">图1｜平台首页（实测）：€2.99 起·€0.88/GB·154+ 国·余额永不过期原文</div></figure>
 
-首页核对完，右上角进登录页——十来种登录方式任选（图2）：
+首页核对完，右上角进登录页——通行密钥、Google、Apple、GitHub、Telegram、邮箱验证码/密码，十来种登录方式任选，我用 Google 登录（图2）：
 
-<figure><img src="/images/2026-12/estonia/fig02-login.webp" alt="图2 登录页"><div class="fig-cap">图2｜登录页（实测）：通行密钥、Google、Apple、GitHub、Telegram、邮箱验证码/密码……十来种登录方式任选，我用 Google 登录。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig02-login.webp" alt="图2 登录页"><div class="fig-cap">图2｜登录页（实测）：十余种登录方式同屏</div></figure>
 
-我用的是 Google 直登，选账号即完成（图3）：
+我用的是 Google 直登——Google 账号本身怎么注册、验证卡壳怎么解，站内有[《谷歌账号注册申请教程：此电话号码无法用于验证、被停用、强制扫码发短信怎么办？两天 7 个号只活 1 个，通行密钥/两步验证一次配齐，Gemini 直开（2026 版）》](/p/gg/)兜底，这里不展开。选账号即完成，<strong>全程不需要任何实名材料</strong>，对比 DITO 篇的护照+自拍，这是两个路线最大的门槛差异（图3）：
 
-<figure><img src="/images/2026-12/estonia/fig03-google.webp" alt="图3 Google 账号确认"><div class="fig-cap">图3｜Google 账号确认（实测）：选账号即完成登录。**全程不需要任何实名材料**——对比 DITO 篇的护照+自拍，这是两个路线最大的门槛差异。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig03-google.webp" alt="图3 Google 账号确认"><div class="fig-cap">图3｜Google 账号确认（实测）：选账号即完成登录</div></figure>
 
 登录完落到「我的线路」控制台，新账户这里是空的（图4）：
 
@@ -64,138 +64,113 @@ description: 乌龟卡（eSIM.GG +372 爱沙尼亚号）办理实测：无需实
 
 ### 购买前阅读：先看限制再掏钱
 
-点左侧「新号码」进购买流程，第一屏是购买前阅读（图5）：
+点左侧「新号码」进购买流程，第一屏是购买前阅读——右上角先别急着看总价：默认带了 €10 初始余额、总计 €12.99，<strong>这个默认值可以改，下一步就能省 €9</strong>；红区是语音限制国（中国在内）和「完全无法使用」的禁运国（图5）：
 
-<figure><img src="/images/2026-12/estonia/fig05-limits.webp" alt="图5 购买前阅读·限制清单"><div class="fig-cap">图5｜购买前阅读·限制清单（实测）：右上角先别急着看总价——默认给你带了 €10 初始余额，总计 €12.99；**这个默认值可以改，下一步就能省 €9**。红区是语音限制国（中国在内）和「完全无法使用」的禁运国。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig05-limits.webp" alt="图5 购买前阅读·限制清单"><div class="fig-cap">图5｜购买前阅读·限制清单（实测）：默认 €10 余额总计 €12.99·红区语音限制国/禁运国</div></figure>
 
-限制清单之后是风险与兼容，勾选同意之前值得读完（图6）：
+限制清单之后是风险与兼容，勾选同意之前值得读完——第三方平台 OTP 到达率不保证、大陆预售手机可能不带 eSIM（可用兼容工具将配置写入物理 SIM 卡）、<strong>365 天保号条款</strong>都在这里（图6）：
 
-<figure><img src="/images/2026-12/estonia/fig06-risks.webp" alt="图6 购买前阅读·风险与兼容"><div class="fig-cap">图6｜购买前阅读·风险与兼容（实测）：这页值得读完——第三方平台 OTP 到达率不保证、大陆预售手机可能不带 eSIM（可用兼容工具将配置写入物理 SIM 卡）、**365 天保号条款**都在这里。看完勾选同意，继续。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig06-risks.webp" alt="图6 购买前阅读·风险与兼容"><div class="fig-cap">图6｜购买前阅读·风险与兼容（实测）：OTP 到达率·eSIM 兼容·365 天保号条款</div></figure>
 
 ### 初始存入：改到 €1
 
-过了购买前阅读，先定初始存入——默认 €10 可以改小（图7）：
+过了购买前阅读，先定初始存入——金额快捷档 €1~€100，默认 €10 可以改小，<strong>改到 €1</strong> 右侧总计立刻从 €12.99 降到 €3.99；这笔钱是号码的余额，后面买流量、扣话费都从这出（图7）：
 
-<figure><img src="/images/2026-12/estonia/fig07-deposit.webp" alt="图7 初始存入"><div class="fig-cap">图7｜初始存入（实测）：金额快捷档 €1~€100，**改到 €1**——右侧总计立刻从 €12.99 降到 €3.99。这笔钱是号码的余额，后面买流量、扣话费都从这出。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig07-deposit.webp" alt="图7 初始存入"><div class="fig-cap">图7｜初始存入（实测）：快捷档 €1~€100·改 €1 总计 €12.99→€3.99</div></figure>
 
 ### 选择号码：普通号免费，靓号加价
 
-再往下选号（图8）：
+再往下选号——绿标 €0.00 是零加价普通号，往上 €0.80、€1.05、€2.00……€45.00 是靓号加价档，我选了 €2.00 档、右侧总计 €6.19（此时已含支付手续费预览 €0.40）。<strong>预算敏感选 €0.00，功能没有区别</strong>——靓号的意义只在你自己看着舒服（图8）：
 
-<figure><img src="/images/2026-12/estonia/fig08-number.webp" alt="图8 选择号码"><div class="fig-cap">图8｜选择号码（实测）：绿标 €0.00 是零加价普通号，往上 €0.80、€1.05、€2.00……€45.00 是靓号加价档；我选了 €2.00 档的号，右侧总计 €6.19（此时已含支付手续费预览 €0.40）。**预算敏感选 €0.00，功能没有区别**——靓号的意义只在你自己看着舒服。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig08-number.webp" alt="图8 选择号码"><div class="fig-cap">图8｜选择号码（实测）：绿标 €0.00 普通号~€45.00 靓号档·我选 €2.00</div></figure>
 
 ### 流量包：保号党跳过
 
-下一步选流量包（图9）：
+下一步选流量包——保号收码党选「不购流量包 €0.00」。页面官方提示值得读一句：流量包仅在 EEA（欧盟经济区）、英国、瑞士、美国、中国内地、马来西亚和泰国启用，<strong>「中国内地」在列，就是后面国内能上网的官方依据</strong>。要流量的也可以首单带上，省一次充值手续费；我的做法是先跳过，第六节单独充值再买（两种都实测了）（图9）：
 
-<figure><img src="/images/2026-12/estonia/fig09-dataplan.webp" alt="图9 流量包"><div class="fig-cap">图9｜流量包（实测）：保号收码党选「不购流量包 €0.00」。页面官方提示值得读一句：流量包仅在 EEA（欧盟经济区）、英国、瑞士、美国、中国内地、马来西亚和泰国启用——**「中国内地」在列，就是后面国内能上网的官方依据**。要流量的也可以首单带上，省一次充值手续费；我的做法是先跳过，第六节单独充值再买（两种都实测了）。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig09-dataplan.webp" alt="图9 流量包"><div class="fig-cap">图9｜流量包（实测）：不购流量包 €0.00·启用国含中国内地</div></figure>
 
 ### 支付：填码、核对、付款
 
-选好支付方式，优惠码填入后先核对订单明细，再点支付。我这一单的账，明细六行（图10）逐行都对得上：**eSIM 号码 €2.99 + 选号费 €2.00 − 号码兼用折扣 €0.20 − 优惠码 €0.40 + 初始余额 €1.00 + 支付宝手续费 €0.40 = €5.79**。账里有三处可以省：**选号费**——绿标 €0.00 普通号免费，功能没区别；**初始余额**——默认 €10 改到 €1，保号党够用；**支付手续费**——支付宝 €0.40 / 币安 €0.20 / Stripe €0.40，走币安最省但要多一步充币（第六节）。选 €0.00 普通号 + €1 余额，最低口径约 **€3.79** ⚠️ 以下单页为准。优惠码 **xiexiaoer** 结账立减 €0.40——**明细里出现 −€0.40 才算生效**，没出现减免金额就是码没吃上，别硬付款。
+选好支付方式，优惠码填入后先核对订单明细，再点支付。优惠码 **xiexiaoer** 结账立减 €0.40——**明细里出现 −€0.40 才算生效**，没出现减免金额就是码没吃上，别硬付款。这个双向数字不是口说，平台分配页原文写得更直白——官方原文「买家获得 €0.40 off / 您获得 €0.10」：你结账立减的 €0.40 就是这页写明的双向数字，买家 €0.40、推荐 €0.10，平台规则钉死，不玩模糊（图11）：
 
-<figure><img src="/images/2026-12/estonia/fig10-payment.webp" alt="图10 支付与结转"><div class="fig-cap">图10｜支付与结转（实测）：订单明细六行全在这——eSIM 号码 €2.99 + 号码费用 €2.00 − 号码兼用折扣 €0.20 − 优惠折扣 €0.40 + 初始余额 €1.00 + 支付手续费 €0.40 = **总计 €5.79**。支付方式里支付宝手续费 €0.40、币安 €0.20、Stripe €0.40。优惠码填 **xiexiaoer**：**右下角出现「折扣代码已应用」、明细里出现 −€0.40 才算生效**，没出现减免金额就是码没吃上，别硬付款。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig11-rebate.webp" alt="图11 返佣分配页"><div class="fig-cap">图11｜返佣分配页（实测）：买家立减 €0.40·推荐返 €0.10·官方原文</div></figure>
 
-优惠码的双向数字不是口说，平台分配页原文写得更直白（图11）：
+我这一单的账，明细六行（图10）逐行都对得上：**eSIM 号码 €2.99 + 选号费 €2.00 − 号码兼用折扣 €0.20 − 优惠码 €0.40 + 初始余额 €1.00 + 支付宝手续费 €0.40 = €5.79**。账里有三处可以省：**选号费**——绿标 €0.00 普通号免费，功能没区别；**初始余额**——默认 €10 改到 €1，保号党够用；**支付手续费**——支付宝 €0.40 / 币安 €0.20 / Stripe €0.40，走币安最省但要多一步充币（第六节）。选 €0.00 普通号 + €1 余额，最低口径约 **€3.79** ⚠️ 以下单页为准：
 
-<figure><img src="/images/2026-12/estonia/fig11-rebate.webp" alt="图11 返佣分配页"><div class="fig-cap">图11｜返佣分配页（实测）：平台优惠码折扣设置页，官方原文「买家获得 €0.40 off / 您获得 €0.10」——你结账立减的 €0.40 就是这页写明的双向数字：买家 €0.40、推荐 €0.10，平台规则钉死，不玩模糊。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig10-payment.webp" alt="图10 支付与结转"><div class="fig-cap">图10｜支付与结转（实测）：订单明细六行·总计 €5.79·优惠码已应用 −€0.40</div></figure>
 
-付款确认通常一分钟内，回「我的线路」看号码落地（图12）：
+付款确认通常一分钟内，回「我的线路」看号码落地——Elisa 预付费、余额 €1.00、<strong>有效期至 2027 年 12 月 9 日</strong>（正好是购买日 + 365 天）、状态活跃（图12）：
 
-<figure><img src="/images/2026-12/estonia/fig12-paid.webp" alt="图12 已收到付款"><div class="fig-cap">图12｜已收到付款（实测）：付款确认通常一分钟内，「我的线路」出现号码卡——Elisa 预付费、余额 €1.00、**有效期至 2027 年 12 月 9 日**（正好是购买日 + 365 天）、状态活跃。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig12-paid.webp" alt="图12 已收到付款"><div class="fig-cap">图12｜已收到付款（实测）：号码卡落地·余额 €1.00·有效期至 2027-12-09</div></figure>
 
 ## 三、线路详情页：凭据和安装信息都在这
 
-点开号码进详情页，几个标签页里「套餐」和「安装」最重要。
+点开号码进详情页，几个标签页里「套餐」和「安装」最重要。概览这屏先看清家底：余额 €1.00 时下方流量包订阅按钮全灰「余额不足」——套餐表 EU + Data 5GB €8.00、10GB €10.00、15GB €15.00，49 国覆盖（折扣角标以页面实时为准），有效期、最近激活、状态也都在这屏（图13）：
 
-<figure><img src="/images/2026-12/estonia/fig13-overview.webp" alt="图13 概览"><div class="fig-cap">图13｜概览（实测）：余额 €1.00 时，下方流量包订阅按钮全灰「余额不足」——套餐表先看清价格：EU + Data 5GB €8.00、10GB €10.00、15GB €15.00，49 国覆盖（折扣角标以页面实时为准）。有效期、最近激活、状态也都在这屏。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig13-overview.webp" alt="图13 概览"><div class="fig-cap">图13｜线路详情·概览（实测）：余额 €1.00·订阅按钮全灰「余额不足」·套餐价目表</div></figure>
 
-「安装」标签最上面是二维码和官方安装指南五步（图14）：
+「安装」标签最上面是二维码和官方安装指南五步（扫描二维码 → 确认安装 → 激活 eSIM → 故障排除 → 设备更改和转移）——<strong>手机原生支持 eSIM 的，系统里「添加 eSIM → 扫二维码」对准这张码直接装，装完激活就完事</strong>，那是官方最短路径（图14）：
 
-<figure><img src="/images/2026-12/estonia/fig14-installqr.webp" alt="图14 安装页·二维码"><div class="fig-cap">图14｜安装页·二维码（实测）：安装二维码 + 官方安装指南五步（扫描二维码 → 确认安装 → 激活 eSIM → 故障排除 → 设备更改和转移）。**手机原生支持 eSIM 的，系统里「添加 eSIM → 扫二维码」对准这张码直接装，装完激活就完事**——那是官方最短路径。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig14-installqr.webp" alt="图14 安装页·二维码"><div class="fig-cap">图14｜安装页·二维码（实测）：安装二维码·官方安装指南五步</div></figure>
 
-同一页往下拉，是手动安装要用的凭据区（图15）：
+同一页往下拉，是手动安装要用的凭据区——SM-DP+ 地址、激活码、完整 LPA 代码、ICCID，以及 PIN/PIN2/PUK/PUK2；手动安装用 LPA 字符串，卡托用户用得上。<strong>这一页是号码的全部家当，截图别外发</strong>（图15）：
 
-<figure><img src="/images/2026-12/estonia/fig15-credentials.webp" alt="图15 安装页·手动凭据"><div class="fig-cap">图15｜安装页·手动凭据（实测）：SM-DP+ 地址、激活码、完整 LPA 代码、ICCID，以及 PIN/PIN2/PUK/PUK2——手动安装用 LPA 字符串，卡托用户用得上；**这一页是号码的全部家当，截图别外发**。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig15-credentials.webp" alt="图15 安装页·手动凭据"><div class="fig-cap">图15｜安装页·手动凭据（实测）：SM-DP+/激活码/LPA/ICCID·PIN/PUK</div></figure>
 
 ## 四、写进卡托：X7 全流程实操
 
 我的手机是国行 iPhone，没有原生 eSIM，这张码写进 Xesim X7 蓝牙卡托——卡托是什么、怎么选型号、蓝牙连接怎么配对，完整背景在[《国行手机如何用上境外 eSIM？Xesim X7 蓝牙 eSIM 卡托实测：写卡收验证码，免拔卡切换，iPhone/安卓/鸿蒙通用（2026 版）》](/p/xesim/)，本节不重复背景，**只走写卡本身**，从扫码到双号切换一步不省。
 
-<figure><img src="/images/2026-12/estonia/fig16-x7home.webp" alt="图16 X7 App 首页"><div class="fig-cap">图16｜X7 App 首页（实测）：卡托蓝牙已连接。</div></figure>
+打开 Xesim App 进「管理 eSIM」，卡托蓝牙已连接；列表里已经有一张菲律宾 DITO 的号，点右上「添加 eSIM」；添加方式四个入口，用「扫码」对准图14 的安装二维码：
 
-打开 Xesim App 进「管理 eSIM」，列表里已经有一张菲律宾 DITO 的号，点右上「添加 eSIM」（图17）：
+<figure><img src="/images/2026-12/estonia/fig16-18-add.webp" alt="图16-18 写卡入口三连"><div class="fig-cap">图16-18｜写卡入口三连（实测）：① X7 App 首页·蓝牙已连接 ② 管理 eSIM 列表·点「添加 eSIM」 ③ 添加方式四选·扫码对准图14 安装码</div></figure>
 
-<figure><img src="/images/2026-12/estonia/fig17-esimlist.webp" alt="图17 管理 eSIM 列表"><div class="fig-cap">图17｜管理 eSIM 列表（实测）：列表里已经有一张菲律宾 DITO 的号，点右上「添加 eSIM」。</div></figure>
+提交后进识别环节，页面提示保持前台亮屏、别锁屏别切走——识别预计 30 秒内完成；识别结果核对供应商和 ICCID——供应商 eSIM Internet，核对无误点「下载」；下载中同样别锁屏，约 1~3 分钟；下载成功新线路出现，默认名 Top_Connect_eSIM、地区爱沙尼亚，**顺手把备注改成「爱沙尼亚」**，日后再装第三张号也不至于认错：
 
-添加方式四个入口，用「扫码」对准图14 的安装二维码（图18）：
-
-<figure><img src="/images/2026-12/estonia/fig18-addmenu.webp" alt="图18 添加方式四选"><div class="fig-cap">图18｜添加方式四选（实测）：扫码 / 相册 / 手动输入 / 兑换码——用「扫码」对准图14 的安装二维码。</div></figure>
-
-提交后进识别环节，页面提示保持前台亮屏（图19）：
-
-<figure><img src="/images/2026-12/estonia/fig19-recognizing.webp" alt="图19 下载信息识别中"><div class="fig-cap">图19｜下载信息识别中（实测）：识别预计 30 秒内完成，页面提示保持前台亮屏、别锁屏别切走。</div></figure>
-
-识别结果核对供应商和 ICCID，无误点「下载」（图20）：
-
-<figure><img src="/images/2026-12/estonia/fig20-recognized.webp" alt="图20 识别结果"><div class="fig-cap">图20｜识别结果（实测）：供应商 eSIM Internet、ICCID——核对无误点「下载」。</div></figure>
-
-下载中同样别锁屏别切走（图21）：
-
-<figure><img src="/images/2026-12/estonia/fig21-downloading.webp" alt="图21 正在下载 eSIM"><div class="fig-cap">图21｜正在下载 eSIM（实测）：已用时 2 秒、约 1~3 分钟，同样别锁屏。</div></figure>
-
-下载成功，新线路默认名 Top_Connect_eSIM（图22）：
-
-<figure><img src="/images/2026-12/estonia/fig22-downloaded.webp" alt="图22 下载成功"><div class="fig-cap">图22｜下载成功（实测）：新线路出现，默认名 Top_Connect_eSIM、地区爱沙尼亚；**顺手把备注改成「爱沙尼亚」**，日后再装第三张号也不至于认错。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig19-22-writecard.webp" alt="图19-22 识别与下载四连"><div class="fig-cap">图19-22｜识别与下载四连（实测）：① 识别中·30 秒保持前台亮屏 ② 识别结果·供应商 eSIM Internet ③ 下载中·约 1~3 分钟 ④ 下载成功·备注改「爱沙尼亚」</div></figure>
 
 写卡完成，列表里两张海外号并存（图23）：
 
 <figure><img src="/images/2026-12/estonia/fig23-twolines.webp" alt="图23 双线路列表"><div class="fig-cap">图23｜双线路列表（实测）：蓝色是菲律宾 DITO（ON），绿色是刚写进来的爱沙尼亚号（OFF）——卡托同时养两张海外号，接下来的活是切号。</div></figure>
 
-接下来是切号：卡托一次只亮一个号，两步倒手，先禁用 DITO 再启用爱沙尼亚，各花 15~40 秒（图24、图25）：
+接下来是切号：卡托一次只亮一个号，两步倒手——先禁用 DITO（进度约 15~40 秒），再启用爱沙尼亚（同样约 15~40 秒）；倒手完成 DITO OFF、爱沙尼亚 ON，写卡、启用全链收工。**卡托的双号切换就是这么倒腾：一次只亮一个，倒手各花半分钟：**
 
-<div class="fig-row">
-<figure><img src="/images/2026-12/estonia/fig24-disable.webp" alt="图24 正在禁用 eSIM"><div class="fig-cap">图24｜正在禁用 eSIM（实测）：切号先把 DITO 关掉，进度约 15~40 秒。</div></figure>
-<figure><img src="/images/2026-12/estonia/fig25-enable.webp" alt="图25 正在启用 eSIM"><div class="fig-cap">图25｜正在启用 eSIM（实测）：再开爱沙尼亚，同样约 15~40 秒。</div></figure>
-</div>
-
-倒手完成，DITO OFF、爱沙尼亚 ON，写卡全链收工（图26）：
-
-<figure><img src="/images/2026-12/estonia/fig26-switched.webp" alt="图26 切换完成"><div class="fig-cap">图26｜切换完成（实测）：DITO OFF、爱沙尼亚 ON——写卡、启用全链完成。**卡托的双号切换就是这么倒腾：一次只亮一个，倒手各花半分钟。**</div></figure>
+<figure><img src="/images/2026-12/estonia/fig24-26-switch.webp" alt="图24-26 双号切换三连"><div class="fig-cap">图24-26｜双号切换三连（实测）：① 正在禁用·DITO OFF 中 ② 正在启用·爱沙尼亚 ON 中 ③ 切换完成·两号状态翻转</div></figure>
 
 ## 五、激活与短信：72 小时是官方口径，别当天慌
 
-写卡启用完，等官方的第一条短信（图27）：
+写卡启用完，等官方的第一条短信——+372 官方发信，内容三件事：报你的号码、<strong>「短信功能最长需要激活后 72 小时才能启用」</strong>、「电话功能在中国目前不可用」。<strong>判读：72 小时是官方口径不是玄学</strong>，我把它抄进速览表；当天收不到码先别怀疑号码废了，也别连点重发（图27）：
 
-<figure><img src="/images/2026-12/estonia/fig27-welcome.webp" alt="图27 官方欢迎短信"><div class="fig-cap">图27｜官方欢迎短信（实测）：+372 官方发信，内容三件事——报你的号码、**「短信功能最长需要激活后 72 小时才能启用」**、「电话功能在中国目前不可用」。判读：72 小时是官方口径不是玄学，我把它抄进速览表；当天收不到码先别怀疑号码废了，也别连点重发。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig27-welcome.webp" alt="图27 官方欢迎短信"><div class="fig-cap">图27｜官方欢迎短信（实测）：报号·72 小时启用延迟·中国电话不可用</div></figure>
 
 欢迎短信几分钟内就到了，但**真正收第三方平台的验证码，按官方口径给足 72 小时再下结论**。
 
-欢迎短信之外，后台的开关和排查工具也值得翻一遍——语音功能的官方口径全在「服务」页，12 月 16 日小二补测了一轮（图28）：
+欢迎短信之外，后台的开关和排查工具也值得翻一遍——语音功能的官方口径全在「服务」页，12 月 16 日小二补测了一轮：GPRS/数据、短信、通话、语音信箱四个开关全部「已启用」；呼叫转移区官方原文「<strong>免费将来电转移到其他号码</strong>」，目的地含中国大陆——但黄条警告必须抄给你：<strong>「转移到中国大陆号码的来电可能会被中国运营商拦截，我们无法保证能接通」</strong>。<strong>判读：呼叫转移免费是真的，「保证接通」不是</strong>——语音验证码走转移这条路，偶发接不到别意外，必要时改转移目的地（图28）：
 
-<figure><img src="/images/2026-12/estonia/fig28-services.webp" alt="图28 官方后台·服务设置"><div class="fig-cap">图28｜官方后台·服务设置（实测，12-16 补测）：GPRS/数据、短信、通话、语音信箱四个开关全部「已启用」；呼叫转移区官方原文「**免费将来电转移到其他号码**」，目的地含中国大陆——但黄条警告必须抄给你：**「转移到中国大陆号码的来电可能会被中国运营商拦截，我们无法保证能接通」**。判读：呼叫转移免费是真的，「保证接通」不是——语音验证码走转移这条路，偶发接不到别意外，必要时改转移目的地。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig28-services.webp" alt="图28 官方后台·服务设置"><div class="fig-cap">图28｜官方后台·服务设置（实测）：四开关已启用·呼叫转移免费·黄条拦截警告</div></figure>
 
-排查侧还有个现成工具，收码实测前顺手跑了一遍（图29）：
+排查侧还有个现成工具，收码实测前顺手跑了一遍（12-12 20:46）：平台「诊断」标签实时显示线路活动——收到短信、数据连接、位置更新（移动国家码/网络码 460/01，就是中国联通），右上角就是「发送测试短信」按钮。<strong>判读：收不到码先别慌，这页就是平台的「线路体检中心」</strong>（图29）：
 
-<figure><img src="/images/2026-12/estonia/fig29-diagnose.webp" alt="图29 线路诊断·发送测试短信"><div class="fig-cap">图29｜线路诊断·发送测试短信（实测）：平台「诊断」标签实时显示线路活动——收到短信、数据连接、位置更新（移动国家码/网络码 460/01，就是中国联通）、右上角「发送测试短信」按钮。判读：收不到码先别慌，这页就是平台的「线路体检中心」，12-12 20:46 小二实测点过一次。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig29-diagnose.webp" alt="图29 线路诊断·发送测试短信"><div class="fig-cap">图29｜线路诊断·发送测试短信（实测）：线路活动实时流·460/01 联通落地·发送测试短信按钮</div></figure>
 
-点完「发送测试短信」，手机短信 App 当场收到平台发的测试短信（图30）：
+点完「发送测试短信」，手机短信 App 当场收到「来自 +372 号的线路诊断测试短信」（20:46）——平台自己的发码链路是通的。<strong>判读：收不到第三方验证码时，先发一条测试短信二分定位</strong>——测试短信收得到，问题多半在平台侧的到达率；测试短信也收不到，再查手机侧和线路状态（图30）：
 
-<figure><img src="/images/2026-12/estonia/fig30-testsms.webp" alt="图30 测试短信到达"><div class="fig-cap">图30｜测试短信到达（实测）：点完按钮，手机短信 App 收到「来自 +372 号的线路诊断测试短信」（20:46）——平台自己的发码链路是通的。判读：收不到第三方验证码时，先发一条测试短信二分定位：测试短信收得到，问题多半在平台侧的到达率；测试短信也收不到，再查手机侧和线路状态。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig30-testsms.webp" alt="图30 测试短信到达"><div class="fig-cap">图30｜测试短信到达（实测）：短信 App 收到 +372 诊断测试短信</div></figure>
 
 ## 六、充值：币安稳定币组合付款的坑，提前知道
 
-收码保号 €1 余额够用；要上网就得先充一笔。我充 €10，走手续费最省的币安支付。
+收码保号 €1 余额够用；要上网就得先充一笔。我充 €10，走手续费最省的币安支付——金额滑条 €0.01~€500，支付方式手续费分档：支付宝 €0.4、<strong>币安 €0.2</strong>、Stripe €0.4，钱包（余额支付）暂不可用，应付总额 €10.20（图31）：
 
-<figure><img src="/images/2026-12/estonia/fig31-topup.webp" alt="图31 充值弹窗"><div class="fig-cap">图31｜充值弹窗（实测）：金额滑条 €0.01~€500，快捷输入我填 €10；支付方式手续费分档——支付宝 €0.4、**币安 €0.2**、Stripe €0.4，钱包（余额支付）暂不可用。应付总额 €10.20。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig31-topup.webp" alt="图31 充值弹窗"><div class="fig-cap">图31｜充值弹窗（实测）：填 €10·币安手续费 €0.2·应付 €10.20</div></figure>
 
-选好币安，进币安侧的支付页（图32）：
+选好币安，进币安侧的支付页——按 <strong>USDC 报价 11.10094129（≈ €10.2）</strong>，扫码或「继续使用浏览器」拉起币安 App，页面 59 分钟倒计时（图32）：
 
-<figure><img src="/images/2026-12/estonia/fig32-binance.webp" alt="图32 币安支付页"><div class="fig-cap">图32｜币安支付页（实测）：按 **USDC 报价 11.10094129（≈ €10.2）**，扫码或「继续使用浏览器」拉起币安 App，页面 59 分钟倒计时。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig32-binance.webp" alt="图32 币安支付页"><div class="fig-cap">图32｜币安支付页（实测）：USDC 报价 11.10094129·59 分钟倒计时</div></figure>
 
-这一步藏着本节标题说的坑——我账户里没有 USDC 币种（图33）：
+这一步藏着本节标题说的坑——我账户里没有 USDC 币种：币安弹提示「<strong>USDC 不足。可使用稳定币组合付款</strong>」，勾选「使用稳定币支付剩余金额」，把全款用稳定币扣掉，点确认。<strong>判读：报价货币 ≠ 扣款币种</strong>，看到组合付款提示照勾就行，不用真去换汇 USDC（图33）：
 
-<figure><img src="/images/2026-12/estonia/fig33-combopay.webp" alt="图33 稳定币组合付款"><div class="fig-cap">图33｜稳定币组合付款（实测）：币安弹提示「**USDC 不足。可使用稳定币组合付款**」——我账户里没有 USDC 币种，勾选「使用稳定币支付剩余金额」，把全款用稳定币扣掉，点确认。判读：**报价货币 ≠ 扣款币种**，看到组合付款提示照勾就行，不用真去换汇 USDC。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig33-combopay.webp" alt="图33 稳定币组合付款"><div class="fig-cap">图33｜稳定币组合付款（实测）：USDC 不足提示·勾选稳定币支付剩余金额</div></figure>
 
 勾选「使用稳定币支付剩余金额」确认，付款完成（图34）：
 
@@ -209,81 +184,55 @@ description: 乌龟卡（eSIM.GG +372 爱沙尼亚号）办理实测：无需实
 
 ### 订阅套餐
 
-余额够了就能订套餐（图36）：
+余额够了就能订套餐——EU + Data 5GB：价格 €8.00、数据量 5 GB、有效期 31 天；覆盖列表逐国列运营商，<strong>「中国 China Unicom」一行明晃晃写着中国联通</strong>——这就是这个号在国内漫游落地的网络，购买时那句「流量包在中国内地启用」的落地证据（图36）：
 
-<figure><img src="/images/2026-12/estonia/fig36-subscribe.webp" alt="图36 确认套餐订阅"><div class="fig-cap">图36｜确认套餐订阅（实测）：EU + Data 5GB——价格 €8.00、数据量 5 GB、有效期 31 天；覆盖列表逐国列运营商，**「中国 China Unicom」一行明晃晃写着中国联通**——这就是这个号在国内漫游落地的网络，购买时那句「流量包在中国内地启用」的落地证据。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig36-subscribe.webp" alt="图36 确认套餐订阅"><div class="fig-cap">图36｜确认套餐订阅（实测）：EU+Data 5GB·€8.00/31 天·覆盖含中国联通</div></figure>
 
-订阅从余额直接扣，不用再走支付（图37）：
+订阅从余额直接扣，不用再走支付——余额 €11 → €3，活跃套餐条出现：已激活 22:46、总量 5.00 GB、到期 2027/01/09 22:46（图37）：
 
-<figure><img src="/images/2026-12/estonia/fig37-subscribed.webp" alt="图37 订阅成功"><div class="fig-cap">图37｜订阅成功（实测）：余额 €11 → €3，活跃套餐条出现——已激活 22:46、总量 5.00 GB、到期 2027/01/09 22:46。从余额直接扣，不用再走一遍支付。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig37-subscribed.webp" alt="图37 订阅成功"><div class="fig-cap">图37｜订阅成功（实测）：余额 €11 → €3·活跃套餐条出现</div></figure>
 
-官方激活短信同步到达，链路双确认（图38）：
+官方激活短信同步到达，原文「You have activated data package EU + Data Package 5GB 31 days … includes 5000.000 MB of data」——订阅操作与官方短信，激活链路双确认（图38）：
 
-<figure><img src="/images/2026-12/estonia/fig38-activatesms.webp" alt="图38 套餐激活短信"><div class="fig-cap">图38｜套餐激活短信（实测）：官方英文原文「You have activated data package EU + Data Package 5GB 31 days … includes 5000.000 MB of data」——激活链路双确认。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig38-activatesms.webp" alt="图38 套餐激活短信"><div class="fig-cap">图38｜套餐激活短信（实测）：官方英文激活通知·5GB/31 天</div></figure>
 
 ### 手机侧两个开关
 
-套餐订完，手机侧还有两个开关要拨对。第一个：蜂窝数据指给 +372 副号（图39）：
+套餐订完，手机侧还有两个开关要拨对：第一个，iOS「设置 → 蜂窝网络 → 蜂窝数据」选 +372 副号线路，「允许切换蜂窝数据」关掉，防止信号波动时数据偷跑到主号；第二个，数据漫游开关藏在这条线路自己的设置里——网络选择显示「**中国联通**」（漫游伙伴落地，与图36 覆盖列表互证）、**数据漫游必须开**、语音与数据「自动 5G」、状态栏挂 4G，**数据漫游关着，这个号在国内一条字节都跑不动**：
 
-<figure><img src="/images/2026-12/estonia/fig39-cellular.webp" alt="图39 蜂窝数据指给副号"><div class="fig-cap">图39｜蜂窝数据指给副号（实测）：iOS「设置 → 蜂窝网络 → 蜂窝数据」选 +372 副号线路；「允许切换蜂窝数据」关掉，防止信号波动时数据偷跑到主号。</div></figure>
-
-第二个：数据漫游开关藏在这条线路自己的设置里（图40）：
-
-<figure><img src="/images/2026-12/estonia/fig40-elisa.webp" alt="图40 Elisa 线路设置"><div class="fig-cap">图40｜Elisa 线路设置（实测）：网络选择显示「**中国联通**」（漫游伙伴落地，与图36 覆盖列表互证）、**数据漫游必须开**、语音与数据「自动 5G」、状态栏挂 4G——**数据漫游关着，这个号在国内一条字节都跑不动**。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig39-40-switches.webp" alt="图39-40 手机侧开关两连"><div class="fig-cap">图39-40｜手机侧开关两连（实测）：① 蜂窝数据指给 +372 副号、切换关 ② 线路设置·漫游开、联通落地</div></figure>
 
 ### IP 与解锁实测
 
-设置拨对，先跑 IP 检测（图41）：
+设置拨对，先跑 IP 检测：IPv4 归属 ISP **Top Connect Oü**（主机名 *.topconnect.ee），IP 类型「家庭宽带或移动网络」，**未发现 VPN 迹象，IP 纯净度分数 100/100**；详情页再核一眼归属——ASN AS42300、注册地爱沙尼亚、时区 Europe/Tallinn、位置「塔林，爱沙尼亚」，出口 IP 实打实坐在爱沙尼亚首都，不是「号称欧洲」的转接出口：
 
-<figure><img src="/images/2026-12/estonia/fig41-ipsb.webp" alt="图41 IP.SB 检测"><div class="fig-cap">图41｜IP.SB 检测（实测）：IPv4 归属 ISP **Top Connect Oü**（主机名 *.topconnect.ee），IP 类型「家庭宽带或移动网络」，**未发现 VPN 迹象，IP 纯净度分数 100/100**。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig41-42-ipcheck.webp" alt="图41-42 IP.SB 检测两连"><div class="fig-cap">图41-42｜IP.SB 检测两连（实测）：① 检测结果·纯净度 100/100、Top Connect Oü ② 详情·AS42300 塔林</div></figure>
 
-检测详情页再核一眼归属（图42）：
+IP 是真塔林，接着验直连：Safari 直连打开 OpenAI 官网正常出对话页、无需代理；Facebook 登录页同样正常加载、无区域拦截提示；最诚实的旁证是广告投放——YouTube 视频流下方的赞助广告是**爱沙尼亚语本地投放**（Disney 动画院线广告），广告系统按爱沙尼亚用户对待这条线路。判读：语言投放是 IP 归属地最诚实的旁证，比任何检测页都难装假：
 
-<figure><img src="/images/2026-12/estonia/fig42-ipsbdetail.webp" alt="图42 IP.SB 详情"><div class="fig-cap">图42｜IP.SB 详情（实测）：ASN AS42300、注册地爱沙尼亚、时区 Europe/Tallinn、位置「塔林，爱沙尼亚」——出口 IP 实打实坐在爱沙尼亚首都，不是「号称欧洲」的转接出口。</div></figure>
-
-IP 是真塔林，接着验直连——OpenAI 官网不用代理直接开（图43）：
-
-<figure><img src="/images/2026-12/estonia/fig43-openai.webp" alt="图43 OpenAI 直开"><div class="fig-cap">图43｜OpenAI 直开（实测）：Safari 直连打开 OpenAI 官网正常出对话页，无需代理。</div></figure>
-
-Facebook 同样直开（图44）：
-
-<figure><img src="/images/2026-12/estonia/fig44-facebook.webp" alt="图44 Facebook 直开"><div class="fig-cap">图44｜Facebook 直开（实测）：登录页正常加载，无区域拦截提示。</div></figure>
-
-最诚实的旁证是广告投放（图45）：
-
-<figure><img src="/images/2026-12/estonia/fig45-youtube.webp" alt="图45 YouTube 广告投放"><div class="fig-cap">图45｜YouTube 广告投放（实测）：视频流下方的赞助广告是**爱沙尼亚语本地投放**（Disney 动画院线广告）——广告系统按爱沙尼亚用户对待这条线路。判读：语言投放是 IP 归属地最诚实的旁证，比任何检测页都难装假。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig43-45-unlock.webp" alt="图43-45 直连解锁三连"><div class="fig-cap">图43-45｜直连解锁三连（实测）：① OpenAI 直开 ② Facebook 直开 ③ YouTube 爱沙尼亚语本地广告投放</div></figure>
 
 平台侧的用量统计兜底，这条线真实在跑（图46）：
 
-<figure><img src="/images/2026-12/estonia/fig46-usage.webp" alt="图46 用量统计"><div class="fig-cap">图46｜用量统计（实测）：平台「使用量」页显示这条线路已实跑 41.26 MB / 5.00 GB——国内漫游状态真实在跑，不是摆设。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig46-usage.webp" alt="图46 用量统计"><div class="fig-cap">图46｜用量统计（实测）：已实跑 41.26 MB / 5.00 GB</div></figure>
 
 ### 收码实测：全程不开代理，WhatsApp 两分钟注册成功
 
 IP 是真塔林，收码也得来真的——12 月 12 日晚我拿这个号真注册了一次 WhatsApp，全程条件只有一条：**不开任何代理**，手机数据走这张卡自带的塔林出口（第四节的写卡和上一节的线路设置原样运行）。
 
-<figure><img src="/images/2026-12/estonia/fig47-linestatus.webp" alt="图47 测试前线路状态"><div class="fig-cap">图47｜测试前线路状态（实测）：iPhone「设置 → 蜂窝网络」里爱沙尼亚线启用中——网络选择**中国联通**（漫游落地）、**数据漫游开启**、本机号码 +372，时间 21:43。判读：这就是「全程不开代理」的运行条件——数据走这条线路自己的塔林出口，代理软件全程没开。</div></figure>
+测试前先看线路状态：iPhone「设置 → 蜂窝网络」里爱沙尼亚线启用中——网络选择**中国联通**（漫游落地）、**数据漫游开启**、本机号码 +372，时间 21:43。判读：这就是「全程不开代理」的运行条件——数据走这条线路自己的塔林出口，代理软件全程没开：
 
-条件确认，进 WhatsApp 正式注册：地区选爱沙尼亚，输入 +372 号码（图48）：
+<figure><img src="/images/2026-12/estonia/fig47-linestatus.webp" alt="图47 测试前线路状态"><div class="fig-cap">图47｜测试前线路状态（实测）：线路启用、联通落地、漫游开启——代理软件全程没开。</div></figure>
 
-<figure><img src="/images/2026-12/estonia/fig48-wanumber.webp" alt="图48 WhatsApp 输入号码"><div class="fig-cap">图48｜WhatsApp 输入号码（实测）：地区选**爱沙尼亚**，输入 +372 号码，点「下一步」。</div></figure>
+条件确认，四步走完注册：地区选**爱沙尼亚**、输入 +372 号码点「下一步」；提交后进验证码输入页——WhatsApp 提示「请输入我们通过短信发送到 +372 …的 6 位验证码」，这句「短信」的落点就是卡托里那张实体卡，不是手机主号；码到得比想象快，输入页还没填完 iOS 顶部横幅就弹了——「您的 WhatsApp 验证码： 661-645」，和请求同一分钟（21:45），**从请求到到码是秒级**——72 小时是激活初期的官方延迟口径，过了激活期的号收码就是这么快（验证码已失效，仅作到证）；填码提交，21:47 主界面出现、账号上线——从输入号码到注册完成**两分钟**，中间没有任何代理和环境切换，塔林 IP + 实体号段这对组合的收码能力，实测兑现：
 
-提交后进验证码输入页（图49）：
-
-<figure><img src="/images/2026-12/estonia/fig49-wacode.webp" alt="图49 验证码输入页"><div class="fig-cap">图49｜验证码输入页（实测）：WhatsApp 提示「请输入我们通过短信发送到 +372 …的 6 位验证码」——注意，这句「短信」的落点就是卡托里那张实体卡，不是手机主号。</div></figure>
-
-码到得比想象快——输入页还没填完横幅就弹了（图50）：
-
-<figure><img src="/images/2026-12/estonia/fig50-codearrived.webp" alt="图50 验证码秒到"><div class="fig-cap">图50｜验证码秒到（实测）：输入页还没填完，iOS 顶部横幅已经弹出来——「您的 WhatsApp 验证码： 661-645」，和请求同一分钟（21:45）。判读：**从请求到到码是秒级**——72 小时是激活初期的官方延迟口径，过了激活期的号收码就是这么快；验证码已失效，仅作到证。</div></figure>
-
-填码提交，两分钟走完注册（图51）：
-
-<figure><img src="/images/2026-12/estonia/fig51-wadone.webp" alt="图51 注册成功"><div class="fig-cap">图51｜注册成功（实测）：21:47 主界面出现，账号上线——从输入号码到注册完成**两分钟**，中间没有任何代理和环境切换。塔林 IP + 实体号段这对组合的收码能力，实测兑现。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig48-51-whatsapp.webp" alt="图48-51 WhatsApp 注册四连"><div class="fig-cap">图48-51｜WhatsApp 注册四连（实测）：① 输入号码·地区爱沙尼亚 ② 验证码输入页·6 位码发到卡托实体卡 ③ 验证码秒到·横幅 661-645 ④ 注册成功·两分钟上线</div></figure>
 
 ### 社区口径：圈内实测能收码的应用（⚠️ 他人实测）
 
 我实测的只有 WhatsApp 一个；社区里其他用户的实测清单比我宽得多（图52）：Google、X、Facebook、bilibili、discord、telegram、chatgpt、aws、amazon、wechat、twitch、wise、Microsoft 等一批平台都有人实测收到验证码——也有反面样本，qq 就有人没注册成功（需两人验证）。按三档纪律这属于 ⚠️ 他人实测：清单给你做预期参考，不当承诺——官方也明示第三方平台 OTP 到达率不保证（图6），各平台判定一个个试，试之前别拿它绑不可承受损失的重要账号。
 
-<figure><img src="/images/2026-12/estonia/fig52-community.webp" alt="图52 社区收码清单"><div class="fig-cap">图52｜社区收码清单（实测截图，来源：用户社区）：一位用户的实测汇总——Google/X/Facebook/bilibili/discord/telegram/squarespace/chatgpt/aws/amazon/whatsapp/qsms/link/qq（未注册成功，需俩人验证）/wechat/twitch/krak/wise/Microsoft。判读：收码面确实宽，但这是**别人的实测 ⚠️**，每个平台的环境和风控都在变，当地图不当保票。</div></figure>
+<figure><img src="/images/2026-12/estonia/fig52-community.webp" alt="图52 社区收码清单"><div class="fig-cap">图52｜社区收码清单（实测截图，来源：用户社区）：多平台实测汇总·qq 反例在列</div></figure>
 
 ## 八、保号账与定位：和 DITO 摆一起看
 

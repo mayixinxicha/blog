@@ -35,7 +35,7 @@ description: 谷歌账号注册实测：带号注册新策略（+86 首选，入
 
 ## 先看三个数
 
-- **44 分钟**——注册完成后配齐全套凭据（辅助联系人 → 通行密钥 → 辅助电话 → 辅助邮箱 → 验证器 → 两步验证四重保护）的总耗时：15:33~16:17（✅ 实测，图27~56）；
+- **44 分钟**——注册完成后配齐全套凭据（辅助联系人 → 通行密钥 → 辅助电话 → 辅助邮箱 → 验证器 → 两步验证四重保护）的总耗时：15:33~16:17（✅ 实测，图26～图56）；
 - **3 分钟**——账号被谷歌无预告停用后，靠留存号码收一条入站短信完成身份验证、原地复活的总耗时：15:40 停用 → 15:43 恢复（✅ 实测，图40~43）；
 - **7 : 1**——两天实测的生死账：7 个号，6 死 1 活；6 个死号里有 4 个建了通行密钥、2 个没建——**密钥有无不影响生死；6 个死号全都没留号码、唯一活着的留了——号码有无才是分水岭**（✅ 实测，第六节复盘表）。
 
@@ -59,25 +59,13 @@ description: 谷歌账号注册实测：带号注册新策略（+86 首选，入
 
 环境这条线，动手前把底打牢：买哪一档、怎么导入，跟着[《独享 IP 不等于住宅 IP：要订 AI、做账号，一张对照表别买错档（2026 版）》](/p/ip-type/)走——本文实测的 IPEqual（Max+）就是按它选的；干不干净，用[《IP 干不干净怎么看：四步自查，全用免费工具，查完知道要不要换（2026 版）》](/p/ip-check/)验完再动手。本文不重复这两步，**只认结果**：iPhone + Shadowrocket + IPEqual（Max+）专属纯净静态住宅线路，12-14 凌晨 01:53 就绪。
 
-环境就绪的第一屏，动手前先确认代理开关：
+环境就绪的第一屏，动手前先确认代理开关——后面你会看到，改个手机设置它可能自己断掉：
 
-<figure><img src="/images/2026-12/gg/fig01-shadowrocket.webp" alt="图1 Shadowrocket 首页"><div class="fig-cap">图1｜Shadowrocket 首页（实测）：线路「专属纯净静态住宅 IP-连接线…」已连接，全局路由=代理（订阅名已打码）。判读：动手前先确认 VPN 开关是开着的——后面你会看到，改个手机设置它可能自己断掉。</div></figure>
+<figure><img src="/images/2026-12/gg/fig01-shadowrocket.webp" alt="图1 Shadowrocket 首页"><div class="fig-cap">图1｜Shadowrocket 首页（实测）：线路「专属纯净静态住宅 IP-连接线…」已连接，全局路由=代理（订阅名已打码）</div></figure>
 
-这条线的基本盘：
+这条线的基本盘，四屏看全。第一屏看归属：ipinfo 详情页显示 IP 48.██.98，归属 New York City / United States——**注意页面角落的当地时间 12:54 PM, Sunday, December 13，即北京时间 12-14 凌晨 01:54**，这是本篇主线的起点时刻。第二屏看硬指标：ipinfo 摘要给出 AS7922 Comcast（美国最大住宅 ISP 之一）、**AS 类型 ISP（不是 hosting）**、Privacy: false、Anycast: false——「住宅干净 IP」的三项硬指标，机房 IP 在第一项就会现原形。第三屏交叉验证：12-14 上午同节点复测 ip.sb，**IP clean score 100/100**、ISP Comcast Cable、IP type「Broadband or mobile ISP」、绿标「No VPN signs found」——ip.sb 和 ipinfo 两家独立检测互相印证，这一节的「住宅干净」不是自说自话。第四屏看落点：ipinfo 地理定位纽约市、邮编 10004、时区 America/New_York，坐标落在纽约都会区——不是「号称美国」的转接出口：
 
-<figure><img src="/images/2026-12/gg/fig02-ipinfo-detail.webp" alt="图2 ipinfo IP 详情"><div class="fig-cap">图2｜ipinfo IP 详情（实测）：IP 48.██.98，归属 New York City / United States。**注意页面角落的当地时间 12:54 PM, Sunday, December 13——北京时间 12-14 凌晨 01:54**，这正是本篇主线的起点时刻。</div></figure>
-
-AS 归属和隐私特征，「住宅干净」的硬指标在这一屏：
-
-<figure><img src="/images/2026-12/gg/fig03-ipinfo-as.webp" alt="图3 ipinfo 摘要"><div class="fig-cap">图3｜ipinfo 摘要（实测）：AS7922 Comcast（美国最大住宅 ISP 之一）、**AS 类型 ISP（不是 hosting）**、Privacy: false、Anycast: false。这三项是「住宅干净 IP」的硬指标，机房 IP 在第一项就会现原形。</div></figure>
-
-换一家独立检测交叉验证：
-
-<figure><img src="/images/2026-12/gg/fig04-ipsb-score.webp" alt="图4 ip.sb 纯净度评分"><div class="fig-cap">图4｜ip.sb 纯净度评分（实测，12-14 上午同节点复测）：**IP clean score 100/100**、ISP Comcast Cable、IP type「Broadband or mobile ISP」、绿标「No VPN signs found」——ip.sb 和 ipinfo 两家独立检测互相印证，这一节的「住宅干净」不是自说自话。</div></figure>
-
-地理定位收个尾：
-
-<figure><img src="/images/2026-12/gg/fig05-ipinfo-geo.webp" alt="图5 ipinfo 地理定位"><div class="fig-cap">图5｜ipinfo 地理定位（实测）：纽约市、邮编 10004、时区 America/New_York，坐标落在纽约都会区——不是「号称美国」的转接出口。</div></figure>
+<figure><img src="/images/2026-12/gg/fig02-05-ipenv.webp" alt="图2-5 IP 环境四屏"><div class="fig-cap">图2-5｜IP 环境四屏（实测，12-14 凌晨）：① ipinfo IP 详情·归属 New York City ② ipinfo 摘要·ISP 类型硬指标 ③ ip.sb 纯净度评分·100/100 ④ ipinfo 地理定位·纽约都会区</div></figure>
 
 ### 隐藏坑：改语言/地区会顺手杀掉代理
 
@@ -99,24 +87,13 @@ AS 归属和隐私特征，「住宅干净」的硬指标在这一屏：
 
 **分支B：添加一个电话号码（图14~15）。** 页面让你填一个号码接收 Google 发来的验证码——这是**入站方向**，+86 实测秒到（图17）。填完这一个号码，**后续所有步骤都可以跳过**，直到设置完成。
 
-注册动作本身从 Gmail App 开始，六屏一路点过来：
+注册动作本身从 Gmail App 开始——注册入口走 Gmail App 最顺，六屏一路点过来：先在 App Store 搜 Gmail 下载安装；再进 Gmail 点头像菜单 → 添加账号 → Google；最后在登录页右下角选「创建账号」→「个人用途」：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig06-install-gmail.webp" alt="图6 App Store 装 Gmail"><div class="fig-cap">图6｜App Store 装 Gmail（实测）：搜索 Gmail，下载安装——注册入口走 Gmail App 最顺。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig07-gmail-add.webp" alt="图7 Gmail 内添加账号"><div class="fig-cap">图7｜Gmail 内添加账号（实测）：头像菜单 → 添加账号 → Google。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig06-08-start.webp" alt="图6-8 注册起步三屏"><div class="fig-cap">图6-8｜注册起步三屏（实测）：① App Store 装 Gmail ② Gmail 内添加账号 ③ 登录页选「创建账号」→「个人用途」</div></figure>
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig08-create-account.webp" alt="图8 登录页选创建账号"><div class="fig-cap">图8｜登录页选「创建账号」（实测）：右下角「创建账号」→「个人用途」。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig09-name.webp" alt="图9 姓名页"><div class="fig-cap">图9｜姓名页（实测）：填姓氏/名字，随便，之后可以改。</div></figure>
-</div>
+姓名、生日、邮箱地址三屏：姓名页填姓氏/名字，随便，之后可以改；生日与性别年份填到**成年以上**——未成年会有额外的家庭链接流程，别自找麻烦；创建邮箱地址页官方给几个建议用户名（已打码），也可以选「创建自己的 Gmail 地址」自建，生日按实填——**建议位那种带数字后缀的用户名一眼就是批量新号，自建一个像人起的**：
 
-生日按实填，邮箱地址自建一个——建议位那种带数字后缀的用户名，一眼就是批量新号，自建一个像人起的：
-
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig10-birthday.webp" alt="图10 生日与性别"><div class="fig-cap">图10｜生日与性别（实测）：年份填到**成年以上**——未成年会有额外的家庭链接流程，别自找麻烦。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig11-email-suggest.webp" alt="图11 创建邮箱地址页"><div class="fig-cap">图11｜创建邮箱地址页（实测）：官方给几个建议用户名（已打码），也可以选「创建自己的 Gmail 地址」自建。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig09-11-form.webp" alt="图9-11 姓名生日邮箱三屏"><div class="fig-cap">图9-11｜姓名/生日/邮箱三屏（实测）：① 姓名页·填姓氏名字 ② 生日与性别·年份成年以上 ③ 创建邮箱地址·自建 Gmail 地址</div></figure>
 
 ### 验证身份决策树（本篇最重要的一段）
 
@@ -144,70 +121,37 @@ AS 归属和隐私特征，「住宅干净」的硬指标在这一屏：
     → 跳过之后的故事，第六节见
 ```
 
-两种分支的现场按顺序看。先看分支A的墙：
+两种分支的现场按顺序看。先看分支A的墙，两屏连看（摄于 12-14 凌晨 04:22/04:23 撞墙现场，账号地址已打码）——这就是那道墙的样子；页面自己都提醒「您的运营商可能会针对验证短信收费」，别点「发送短信」，先走决策树的排查：
 
-<figure><img src="/images/2026-12/gg/fig12-verify-wall.webp" alt="图12 验证身份页分支A入口"><div class="fig-cap">图12｜验证身份页·分支A入口（实测，12-14 凌晨 04:22 撞墙现场）：「在允许您继续操作前，Google 需要验证一些与您的设备或电话号码有关的信息」——这就是那道墙的样子（账号地址已打码）。</div></figure>
+<figure><img src="/images/2026-12/gg/fig12-13-branchA.webp" alt="图12-13 分支A撞墙两屏"><div class="fig-cap">图12-13｜分支A：撞墙与出站入口（实测）：① 验证身份页·分支A入口 ② 发送短信页·出站方向</div></figure>
 
-分支A的第二页，出站方向的入口：
+分支B的入口，上半屏看号码用途、下半屏看 Skip 的位置——如果你铁了心不带号，Skip 就在这个角落，分支C的入口长这样：
 
-<figure><img src="/images/2026-12/gg/fig13-send-sms.webp" alt="图13 发送短信页"><div class="fig-cap">图13｜验证您的电话号码·发送短信页（实测，04:23）：「您的手机会打开一条含验证码的短信，请将这条短信发送给 Google」——**出站方向**，页面自己都提醒「您的运营商可能会针对验证短信收费」。别点「发送短信」，先走决策树的排查。</div></figure>
+<figure><img src="/images/2026-12/gg/fig14-15-phonepage.webp" alt="图14-15 添加电话号码页两屏"><div class="fig-cap">图14-15｜添加电话号码页上下两屏（实测，19:18）：① 上半屏·号码不会公开 ② 下半屏·Skip 入口在底部</div></figure>
 
-分支B的入口，上半屏先看号码用途：
+填完号码过机器人检查——机器人检查发的验证码是入站方向，放心填；+86 收谷歌入站码实测秒到、免费：收件箱（截于 05:57）里 G-866610、G-379121 两条上午 2:42 到达，验证码已失效仅作到证（手机号已打码）：
 
-<figure><img src="/images/2026-12/gg/fig14-add-phone-top.webp" alt="图14 添加电话号码页上半屏"><div class="fig-cap">图14｜添加电话号码页·上半屏（实测，19:18）：「Add phone number?」美国旗标，号码用途列了三条（找回密码/接视频通话/广告相关）——**「This won't make your number public」，号码不会公开**。</div></figure>
+<figure><img src="/images/2026-12/gg/fig16-17-verify.webp" alt="图16-17 机器人检查与+86收码"><div class="fig-cap">图16-17｜+86 验证两屏（实测）：① 机器人检查·向 +86 发送验证码·入站方向 ② +86 短信收件箱·两条谷歌验证码</div></figure>
 
-下半屏，Skip 的位置也在这页：
+Skip 实锤，来自失败案例库的老号轮——这张图是分支C的全部希望所在，也是第六节全部悲剧的开端：
 
-<figure><img src="/images/2026-12/gg/fig15-add-phone-bot.webp" alt="图15 添加电话号码页下半屏"><div class="fig-cap">图15｜添加电话号码页·下半屏（实测）：底部「More options / Skip / Yes, I'm in」——填完号码点「Yes, I'm in」；**如果你铁了心不带号，Skip 就在这个角落**（分支C的入口长这样）。</div></figure>
-
-填完号码过机器人检查：
-
-<figure><img src="/images/2026-12/gg/fig16-captcha.webp" alt="图16 机器人检查"><div class="fig-cap">图16｜证明您不是自动程序（实测）：机器人检查，向 +86 号码发送验证码——**入站方向**，放心填（手机号已打码）。</div></figure>
-
-+86 的收码现场：
-
-<figure><img src="/images/2026-12/gg/fig17-inbox-codes.webp" alt="图17 +86 短信收件箱"><div class="fig-cap">图17｜+86 短信收件箱（实测，截于 05:57）：106 通道两条谷歌验证码 **G-866610、G-379121**，今天上午 2:42 到达——**+86 收谷歌入站码，实测秒到，免费**。（验证码已失效，仅作到证。）</div></figure>
-
-Skip 实锤，来自失败案例库的老号轮：
-
-<figure><img src="/images/2026-12/gg/fig18-skip.webp" alt="图18 Skip 实锤"><div class="fig-cap">图18｜Skip 实锤（实测，来自失败案例库老号轮，11:41）：手机号页左下角「Skip」、右下角「Yes, I'm in」——跳过按钮真实存在。**这张图是分支C的全部希望所在，也是第六节全部悲剧的开端。**</div></figure>
+<figure><img src="/images/2026-12/gg/fig18-skip.webp" alt="图18 Skip 实锤"><div class="fig-cap">图18｜Skip 实锤（实测，来自失败案例库老号轮，11:41）：手机号页左下角「Skip」、右下角「Yes, I'm in」——跳过按钮真实存在</div></figure>
 
 注册收尾四屏，一路确认下去：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig19-account-info.webp" alt="图19 查看您的账号信息"><div class="fig-cap">图19｜查看您的账号信息（实测）：确认新账号的姓名与地址（账号已打码），下一步。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig20-privacy-terms.webp" alt="图20 隐私权和条款"><div class="fig-cap">图20｜隐私权和条款（实测）：注册收尾，往下翻。</div></figure>
-</div>
-
-条款过完，还有两道活动记录确认：
-
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig21-agree.webp" alt="图21 注意事项我同意"><div class="fig-cap">图21｜注意事项·我同意（实测）：活动记录等默认开启的说明，「I agree」。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig22-confirm-set.webp" alt="图22 要确认设置吗"><div class="fig-cap">图22｜要确认设置吗（实测）：活动记录确认弹窗，按需选择。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig19-22-finish.webp" alt="图19-22 注册收尾四屏"><div class="fig-cap">图19-22｜注册收尾四屏（实测）：① 查看您的账号信息·确认姓名与地址 ② 隐私权和条款·往下翻 ③ 注意事项·「I agree」 ④ 要确认设置吗·活动记录确认弹窗</div></figure>
 
 ### 辅助联系人：Gmail 能过，iCloud 被拒，正反对照
 
-注册流程里有一页「添加辅助联系人」——填**另一个谷歌账号**的地址。这步可以跳过，但**强烈建议填**：它是你账号的「担保人」，也是你日后凭据家底的一员（全套清单见第五节图57）。
+注册流程里有一页「添加辅助联系人」——填**另一个谷歌账号**的地址。这步可以跳过，但**强烈建议填**：它是你账号的「担保人」，也是你日后凭据家底的一员（全套清单见第五节图56②）。**注意分清：辅助联系人不等于辅助邮箱**——辅助联系人是一个「人」（谷歌账号），注册环节只认 Gmail；辅助邮箱是一个「邮箱地址」，注册完成后单独设置，iCloud 邮箱也能添加（第五节有实测）。
 
-先看这一步的入口实拍：
+入口实拍与正反对照三屏同框——正反对照结论：注册时辅助联系人只认 Gmail，iCloud 被拒（红字「This user cannot be added as a recovery contact」）、Gmail 通过；①的右上角还挂着刚收到的 +86 验证码横幅 G-379121（图17 的同一条码）：
 
-<figure><img src="/images/2026-12/gg/fig23-recovery-ctc.webp" alt="图23 注册时的辅助联系人页"><div class="fig-cap">图23｜注册时的辅助联系人页（实测，12-14）：注册流程本身就带「添加辅助联系人」一步——页面右上角挂着刚收到的 +86 验证码横幅 G-379121（图17 的同一条码）。这一步填什么能过、填什么被拒，正反对照看下两图。</div></figure>
+<figure><img src="/images/2026-12/gg/fig23-25-helper.webp" alt="图23-25 辅助联系人三屏"><div class="fig-cap">图23-25｜辅助联系人正反对照三屏（实测，12-14）：① 注册时的辅助联系人页 ② iCloud 被拒（12:00 重拍） ③ Gmail 通过（19:19）</div></figure>
 
-填什么能过、填什么被拒，正反对照同框：
+请求发出到老号接受，三屏看完担保链生效：①请求邮件（15:33，「您收到了一项辅助联系人请求」，请求 2026-12-20 前有效）→ ②老号侧辅助联系人页出现「您尚待对方确认的请求」→ ③15:34 接受成功（「对方已于 2026年12月14日接受请求」+ toast「您现在已是…的辅助联系人了」）。辅助联系人要老号点接受才生效，别填完就跑——这一刻起新号有了第一个凭据：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig24-icloud-reject.webp" alt="图24 辅助联系人 iCloud 被拒"><div class="fig-cap">图24｜辅助联系人·iCloud 被拒（实测，12:00 重拍）：填 @icloud.com 地址 → 红字报错「This user cannot be added as a recovery contact」——**注册环节的辅助联系人不收非谷歌邮箱**（邮箱已打码）。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig25-gmail-passed.webp" alt="图25 辅助联系人 Gmail 通过"><div class="fig-cap">图25｜辅助联系人·Gmail 通过（实测，19:19）：同一个页面换填 Gmail 地址 → 通过。**正反对照同框结论：注册时辅助联系人只认 Gmail。**（邮箱已打码）</div></figure>
-</div>
-
-请求发出后，老号侧的收件箱：
-
-<figure><img src="/images/2026-12/gg/fig26-request-mail.webp" alt="图26 辅助联系人请求邮件"><div class="fig-cap">图26｜辅助联系人请求邮件（实测，15:33，老号侧收件箱）：「您收到了一项辅助联系人请求」，请求 2026-12-20 前有效——**辅助联系人要老号点接受才生效**，别填完就跑。</div></figure>
-
-老号点接受，担保链生效：
-
-<figure><img src="/images/2026-12/gg/fig27-accept-toast.webp" alt="图27 接受成功"><div class="fig-cap">图27｜接受成功（实测，15:34，老号侧）：「对方已于 2026年12月14日接受请求」+ 底部 toast「您现在已是…的辅助联系人了」——担保链生效，这一刻起新号有了第一个凭据。</div></figure>
+<figure><img src="/images/2026-12/gg/fig26-27-accept.webp" alt="图26 担保链三连"><div class="fig-cap">图26｜担保链生效三连（实测，老号侧）：① 辅助联系人请求邮件 ② 老号侧·待确认请求 ③ 接受成功·担保链生效</div></figure>
 
 ## 四、黄金 44 分钟：通行密钥绕墙通道（全网没人写全的那一步）
 
@@ -217,77 +161,57 @@ Skip 实锤，来自失败案例库的老号轮：
 
 **正确的五步**：① Safari 开无痕窗（先开！）；② 回邮件点「开始设置」；③ 自动跳转 Safari 的 gds.google.com 设备设置流程；④ 无痕窗内重新登录一次新号；⑤ 创建通行密钥——Face ID 一按，成功，全程无墙。
 
-官方邮件长这样，按钮就是正门：
+官方邮件长这样，按钮就是正门——点「开始设置」之前，先做下一步：
 
-<figure><img src="/images/2026-12/gg/fig28-setup-mail.webp" alt="图28 官方设置邮件"><div class="fig-cap">图28｜官方设置邮件（实测，15:35，新号收件箱）：「请在 Apple iPhone 上完成新 Google 账号设置」——「我们之所以向 xiexiaoer██@gmail.com 发送这封电子邮件，是因为您曾在 Apple iPhone 设备上创建了 Google 账号」。**点「开始设置」之前，先做下一步。**</div></figure>
+<figure><img src="/images/2026-12/gg/fig28-setup-mail.webp" alt="图28 官方设置邮件"><div class="fig-cap">图28｜官方设置邮件（实测，15:35，新号收件箱）：「请在 Apple iPhone 上完成新 Google 账号设置」</div></figure>
 
-五步里的第①步先落袋：
+第①步落袋到无痕窗内重新登录，四屏连看——顺序不能反：先开无痕窗（①，15:35，地址栏带无痕标识），再回邮件点按钮；无痕窗里没有旧登录态，才走得到重新登录那一步（④输入账号地址与密码，完成一次干净的重登）：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig29-incognito.webp" alt="图29 Safari 无痕浏览起始页"><div class="fig-cap">图29｜Safari 无痕浏览起始页（实测，15:35）：地址栏带着无痕标识——**先开这一步，再回邮件点按钮**，顺序不能反。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig30-gds.webp" alt="图30 gds.google.com 设备设置"><div class="fig-cap">图30｜gds.google.com 设备设置（实测）：无痕窗内打开，「xiaoer，您好」——流程已进入设备设置。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig29-32-incognito.webp" alt="图29-32 无痕窗四屏"><div class="fig-cap">图29-32｜无痕窗重登四屏（实测）：① Safari 无痕起始页 ② gds.google.com 设备设置 ③ 账号选择器 ④ 重新登录页</div></figure>
 
-无痕窗内重新登录一次：
+第⑤步的落点，Face ID 一按——无墙，一次过：页面明示通行密钥创建成功，顶部同时弹出安全提醒「您的账号中添加了一个新的通行密钥」（账号地址已打码）。昨天以为的「7 天冷却」就地粉碎：卡死的从来不是时间，是凭据：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig31-account-picker.webp" alt="图31 账号选择器"><div class="fig-cap">图31｜账号选择器（实测）：「以 xiaoer 的身份继续」——无痕窗里没有旧登录态，才走得到这一步。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig32-relogin.webp" alt="图32 重新登录页"><div class="fig-cap">图32｜重新登录页（实测）：输入账号地址 → 密码，完成一次干净的重登。</div></figure>
-</div>
-
-第⑤步的落点，Face ID 一按：
-
-<figure><img src="/images/2026-12/gg/fig33-passkey-made.webp" alt="图33 已创建通行密钥"><div class="fig-cap">图33｜已创建通行密钥！（实测，15:36）：页面明示通行密钥创建成功，顶部同时弹出安全提醒「您的账号中添加了一个新的通行密钥」——**无墙，一次过**。昨天以为的「7 天冷却」就地粉碎：卡死的从来不是时间，是凭据（账号地址已打码）。</div></figure>
+<figure><img src="/images/2026-12/gg/fig33-passkey-made.webp" alt="图33 已创建通行密钥"><div class="fig-cap">图33｜已创建通行密钥！（实测，15:36）：通行密钥创建成功</div></figure>
 
 **这就是「黄金通道」的全部秘密**：官方把新 iPhone 用户的通行密钥入口放在设备设置流程里，而这个流程在无痕环境下会先重登再发凭据——验证墙管的是「改设置的人是不是你本人」，重登一次就是官方认可的「是本人」。它和第六节的结论拼在一起才是完整的：**通行密钥是过验证墙的钥匙，不是风控的护身符**——第四节教你拿钥匙，第六节告诉你钥匙防不了贼。
 
 ### 设置向导：带号的已经赢了，一路跳过
 
-通行密钥建完，设置向导继续往下走。**如果你在注册时已经加了号码（分支B），这里的每一页都可以跳过**；没带号的，这里是你最后两次补救机会。
+通行密钥建完，设置向导继续往下走。**如果你在注册时已经加了号码（分支B），这里的每一页都可以跳过**；没带号的，这里是你最后一次补救机会。
 
-向导前两屏：
+向导逐屏往下走，带号的全部跳过——注册时带过号的直接跳，后面在后台配更从容。前两屏：确保您始终都能登录（向导让你补辅助电话号码与辅助邮箱）、设置住址——住址不影响账号地区（第一节概念②），照样跳过：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig34-always-signin.webp" alt="图34 确保您始终都能登录"><div class="fig-cap">图34｜确保您始终都能登录（实测，15:37，gds.google.com）：向导让你补辅助电话号码 + 辅助邮箱。**注册时带过号的：直接跳**，后面在后台配更从容。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig35-address.webp" alt="图35 设置住址"><div class="fig-cap">图35｜设置住址（实测，15:37）：跳过——住址不影响账号地区（第一节概念②）。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig34-35-wizard.webp" alt="图34-35 设置向导前两屏"><div class="fig-cap">图34-35｜设置向导前两屏（实测，15:37，gds.google.com）：① 确保您始终都能登录 ② 设置住址·跳过</div></figure>
 
-最后一屏是没带号读者的补票窗口：
+中段三屏里藏着本篇反复强调的岔口：**「设置辅助电话号码/邮箱」是设置流程里最后一次添加手机号的机会**——前面注册时没添加手机号的，这里也不添加，那么后续一旦验证身份不通过，就只能找能发短信给谷歌验证身份的号码来验证；不发，所有相关账号都会被退出，重新登录也需要发短信给谷歌验证身份才能登录。什么都不补就一路跳过的话，第六节的废号名单欢迎你：
 
-<figure><img src="/images/2026-12/gg/fig36-last-phone.webp" alt="图36 设置辅助电话号码邮箱最后一次机会"><div class="fig-cap">图36｜设置辅助电话号码/邮箱·最后一次机会（实测，15:37，gds.google.com）：页面自己写着「系统可能会要求您重新登录」，底部「跳过」。**这是设置流程里最后一次添加手机号的页面——没带号又不想跳过的，在这补上**；什么都不补就跳过的话，第六节的废号名单欢迎你。</div></figure>
+<figure><img src="/images/2026-12/gg/fig36-wizard-mid.webp" alt="图36 设置向导中段三屏"><div class="fig-cap">图36｜设置向导中段三屏（实测，15:37，gds.google.com）：① 下载 Google 应用 ② 设置辅助电话号码/邮箱·最后一次添加手机号的机会 ③ 快速查询路线·跳过</div></figure>
 
-向导走完：
+后段四屏——添加个人资料照片、获取 Google 提示、Google 相册备份、推荐应用——与凭据无关，全部跳过：
 
-<figure><img src="/images/2026-12/gg/fig37-setup-done.webp" alt="图37 设置完毕"><div class="fig-cap">图37｜设置完毕（实测，15:38）：向导走完。**从 01:53 环境就绪到这里，账号本体建成；从注册完成到通行密钥落袋，全程没碰一堵墙。**</div></figure>
+<figure><img src="/images/2026-12/gg/fig36b-wizard-rest.webp" alt="图36b 设置向导后段四屏"><div class="fig-cap">图36b｜设置向导后段四屏（实测，15:38，gds.google.com）：① 添加个人资料照片 ② 获取 Google 提示和更新 ③ Google 相册备份 ④ 为您推荐的应用</div></figure>
+
+向导走完——从 01:53 环境就绪到这里，账号本体建成；从注册完成到通行密钥落袋，全程没碰一堵墙：
+
+<figure><img src="/images/2026-12/gg/fig37-setup-done.webp" alt="图37 设置完毕"><div class="fig-cap">图37｜设置完毕（实测，15:38）：向导走完</div></figure>
 
 ## 五、四件套配置 + 停用事故实录：3 分钟自愈
 
 接下来是账号后台的四件套。**顺序有讲究：辅助联系人（已有）→ 辅助电话 → 辅助邮箱 → 验证器 → 两步验证总开关**，从 15:33 到 16:17，全程 44 分钟。中途谷歌还顺手演了一场「停用事故」——正好让你看看带号号的复活速度。
 
-进后台的第一眼：
+进后台的第一眼，三屏连看（19:14 是这组截图的拍摄时刻，四件套动作的页面时间戳以各图为准）——「安全性与登录」是接下来 40 分钟的战场；第三屏是另一台测试号（无号码号，摄于 1:39）的留存图：辅助电话、辅助邮箱挂着「添加」黄标——这种没带号的号，动页面上任何一项都会被要求向谷歌发短信验证身份，哪怕有通行密钥也没用，账号会被强制退出（第六节有 4 个号的废号实录）：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig38-switcher.webp" alt="图38 Gmail 账号切换器"><div class="fig-cap">图38｜Gmail 账号切换器（实测，19:14）：新号已入列，点头像进管理页。（19:14 是这组后台截图的拍摄时刻，四件套动作的页面时间戳以各图为准。）</div></figure>
-  <figure><img src="/images/2026-12/gg/fig39-manage.webp" alt="图39 Google 账号管理页"><div class="fig-cap">图39｜Google 账号管理页（实测）：「安全性与登录」是接下来 40 分钟的战场，密码上次更改 02:44（注册时设的）。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig38-39-switcher.webp" alt="图38 后台入口三连"><div class="fig-cap">图38｜后台入口三连（实测）：① Gmail 账号切换器·新号已入列 ② Google 账号管理页·密码上次更改 02:44 ③ 另一测试号留存图·「安全性与登录」全景</div></figure>
 
 ### 停用事故：什么都没点，账号被停用了
 
-事故发生在这页的操作过程中——添加辅助号码：
+添加辅助号码的过程中，账号被停用又自愈，三屏连看——小二什么都没动，账号被谷歌停用过一次（①15:57 管理页里填 +86 号码，已打码）：风控就是这么不讲道理，它觉得可疑就停，不需要你犯错。停用后「验证身份」发来的是入站码（②收件箱截于 17:57，G-147092、G-383242 两条下午 3:42 到达，已失效仅作到证）——注意方向：是 Google 发给你，不是你发给 Google，第一节概念④的入站方向，就是这条命的来处。③15:58 辅助电话添加成功，「已验证」状态，停用自愈链走完（手机号已打码）。顺带一句：不想用国内号码的，eSIM 卡收码同样能过这一步（乌龟卡 +372 就是现成选项，办号流程见[《爱沙尼亚 eSIM 乌龟卡手机号办理教程：无需实名 €5.79 买断 +372 长期号，WhatsApp 两分钟注册，免费呼叫转移/语音信箱/塔林IP国内漫游上网（2026 版）》](/p/estonia/)）：
 
-<figure><img src="/images/2026-12/gg/fig40-add-auxphone.webp" alt="图40 添加辅助电话号码"><div class="fig-cap">图40｜添加辅助电话号码（实测，15:57）：管理页里填 +86 号码（已打码），取消/下一步。**就在这个过程中——小二什么都没动，账号被谷歌停用过一次。** 风控就是这么不讲道理——它觉得可疑就停，不需要你犯错。</div></figure>
+<figure><img src="/images/2026-12/gg/fig40-42-phone86.webp" alt="图40-42 停用事故三屏"><div class="fig-cap">图40-42｜停用事故与自愈三屏（实测）：① 添加辅助电话号码 ② +86 短信收件箱·两条验证码 ③ 辅助电话添加成功</div></figure>
 
-停用后谷歌向留存号码发出的入站码：
+后台把这段过程记成了一本时间线账——注意：谷歌后台的时间线显示的是账号地区时区（美西时间），比北京时间慢 16 小时，对表方法：23:34 显示 = 北京 15:34。按北京时间还原，这条时间线就是黄金 44 分钟的官方账本：
 
-<figure><img src="/images/2026-12/gg/fig41-inbox-codes2.webp" alt="图41 +86 短信收件箱"><div class="fig-cap">图41｜+86 短信收件箱（实测，截于 17:57）：106 通道两条新验证码 **G-147092、G-383242**，今天下午 3:42 到达——这是停用后「验证身份」发出的入站码。**注意方向：是 Google 发给你，不是你发给 Google**——第一节概念④的入站方向，就是这条命的来处。（验证码已失效，仅作到证。）</div></figure>
-
-回填之后：
-
-<figure><img src="/images/2026-12/gg/fig42-phone-verified.webp" alt="图42 辅助电话添加成功"><div class="fig-cap">图42｜辅助电话添加成功（实测，15:58）：「此电话号码已添加到您的 Google 账号中」+「已验证」状态，停用自愈链走完（手机号已打码）。顺带一句：不想用国内号码的，eSIM 卡收码同样能过这一步（乌龟卡 +372 就是现成选项，办号流程见[《爱沙尼亚 eSIM 乌龟卡手机号办理教程：无需实名 €5.79 买断 +372 长期号，WhatsApp 两分钟注册，免费呼叫转移/语音信箱/塔林IP国内漫游上网（2026 版）》](/p/estonia/)）。</div></figure>
-
-后台把这段过程记成了一本时间线账：
-
-<figure><img src="/images/2026-12/gg/fig43-timeline.webp" alt="图43 安全事件时间线"><div class="fig-cap">图43｜安全事件时间线（实测，19:31，后台「安全性与登录」事件页）：**注意——谷歌后台的时间线显示的是账号地区时区（美西时间），比北京时间慢 16 小时**，对表方法：23:34 显示 = 北京 15:34。按北京时间还原，这条时间线就是黄金 44 分钟的官方账本：</div></figure>
+<figure><img src="/images/2026-12/gg/fig43-timeline.webp" alt="图43 安全事件时间线"><div class="fig-cap">图43｜安全事件时间线（实测，19:31，后台「安全性与登录」事件页）</div></figure>
 
 | 北京时间 | 事件 |
 |---|---|
@@ -303,23 +227,15 @@ Skip 实锤，来自失败案例库的老号轮：
 
 ### 辅助邮箱：iCloud 现在建的也行
 
-辅助邮箱三屏连看——这次填 @icloud.com 地址，从收到验证码到通过一气呵成：
+辅助邮箱三屏连看——这次填 @icloud.com 地址：注册环节被拒的地址，注册完成后添加辅助邮箱就收了（第一节概念③的另一半），从收到验证码到通过一气呵成。没有 iCloud 邮箱的？现场建一个也就五分钟，展开看：
 
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-12/gg/fig44-aux-email.webp" alt="图44 设置辅助邮箱"><div class="fig-cap">图44｜设置辅助邮箱（实测，16:02）：这次填 @icloud.com 地址——**注册环节被拒的地址，注册完成后添加辅助邮箱就收了**（第一节概念③的另一半）。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig45-icloud-code.webp" alt="图45 iCloud 收到验证码"><div class="fig-cap">图45｜iCloud 收到验证码（实测，16:02）：iCloud 收件箱收到谷歌验证码 376295——辅助邮箱的入站验证，秒到。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig46-email-verified.webp" alt="图46 辅助邮箱已通过验证"><div class="fig-cap">图46｜辅助邮箱已通过验证（实测，16:02）：搞定。没有 iCloud 邮箱的？现场建一个也就五分钟，展开看：</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig44-46-auxemail.webp" alt="图44-46 辅助邮箱三屏"><div class="fig-cap">图44-46｜辅助邮箱三屏（实测，16:02）：① 设置辅助邮箱·填 @icloud.com 地址 ② iCloud 收到验证码 376295·秒到 ③ 辅助邮箱已通过验证</div></figure>
 
 {% folding Q：没有 iCloud 邮箱？现场建一个（五分钟，附截图） %}
 
-iPhone 自带：设置 → 登录 Apple 账号 → iCloud → 打开「邮件」→ 按提示选一个 @icloud.com 地址 → 确认 → 开通。三张实测图：
+iPhone 自带：设置 → 登录 Apple 账号 → iCloud → 打开「邮件」→ 按提示选一个 @icloud.com 地址 → 确认 → 开通，开通后回图44 填进去即可。三张实测图：
 
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-12/gg/fig47-icloud-choose.webp" alt="图47 iCloud 邮箱地址创建页"><div class="fig-cap">图47｜iCloud 邮箱地址创建页（实测）：「Choose Your Email Address」，官方给三个建议地址任选。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig48-icloud-confirm.webp" alt="图48 确认新邮箱"><div class="fig-cap">图48｜确认新邮箱（实测）：「Confirm Your New Email」，选中即确认。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig49-icloud-done.webp" alt="图49 开通完成"><div class="fig-cap">图49｜开通完成（实测）：「All Set!」——@icloud.com 邮箱上线，回图44 填进去即可。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig47-49-icloud.webp" alt="图47-49 iCloud 邮箱现场开通三屏"><div class="fig-cap">图47-49｜iCloud 邮箱现场开通三屏（实测）：① 创建页·「Choose Your Email Address」三个建议地址任选 ② 确认页·「Confirm Your New Email」 ③ 开通完成·「All Set!」</div></figure>
 
 判读：为什么辅助邮箱推荐 iCloud 而不是再来一个 Gmail？官方不允许 Gmail 作辅助邮箱（自家地址不作保），iCloud/QQ 邮箱等外部邮箱都可以；iCloud 在 iPhone 上收码最顺（图45 实测秒到）。
 
@@ -327,39 +243,25 @@ iPhone 自带：设置 → 登录 Apple 账号 → iCloud → 打开「邮件」
 
 ### 验证器 + 两步验证：四重保护全绿
 
-改动安全设置，先过通行密钥挑战：
+改动安全设置，先过通行密钥挑战——Face ID 一按即过。第四节建的那个通行密钥，在这里开始还债：没有它，这一步就是另一堵墙：
 
-<figure><img src="/images/2026-12/gg/fig50-passkey-chal.webp" alt="图50 通行密钥挑战"><div class="fig-cap">图50｜通行密钥挑战（实测，16:03）：改动安全设置时弹「请使用您的通行密钥证实是您本人在登录」——Face ID 一按即过。**第四节建的那个通行密钥，在这里开始还债**：没有它，这一步就是另一堵墙。</div></figure>
+<figure><img src="/images/2026-12/gg/fig50-passkey-chal.webp" alt="图50 通行密钥挑战"><div class="fig-cap">图50｜通行密钥挑战（实测，16:03）：「请使用您的通行密钥证实是您本人在登录」弹窗</div></figure>
 
-验证器两条路，扫码是主路、手动输入是备用：
+验证器两条路，扫码是主路、手动输入是备用，三屏连看：先在「身份验证器」应用页点「设置身份验证器」进入；主路点「扫描二维码」对准弹窗里的二维码（已遮）；备用路点「无法扫描?」走手动——在 Google 身份验证器应用中依次点 + 和「输入设置密钥」，输入邮箱地址和密钥串（空格没有影响），确保已选择「基于时间」，点按添加即可，后续与扫码同：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig51-auth-qr.webp" alt="图51 设置身份验证器扫码页"><div class="fig-cap">图51｜设置身份验证器·扫码页（实测，16:06）：「设置身份验证器应用」；旁边的「手动输入密钥」是备用路径（图52）。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig52-auth-manual.webp" alt="图52 身份验证器手动输入密钥"><div class="fig-cap">图52｜身份验证器·手动输入密钥（实测）：设备扫不了码（比如二维码在另一台设备上）时的备用路径——点「手动输入密钥」，输入密钥串即可，后续与扫码同（密钥已打码）。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig51-52-authentry.webp" alt="图51 身份验证器两条路三连"><div class="fig-cap">图51｜身份验证器两条路三连（实测，16:06~16:07）：① 「身份验证器」应用·设置入口 ② 扫码页·二维码 ③ 手动输入密钥·基于时间</div></figure>
 
-装好回填：
+装好回填到总开关就位，四屏连看：①16:05 App Store 搜「谷歌身份验证器」装 Google Authenticator；②16:06 进 App 点「添加动态密码」，选「输入设置密钥」或「扫描二维码」；③添加完成，6 位动态码出现（已打码），toast「已保存身份验证器生成的验证码」（16:07）；④回到谷歌侧点「开启」，顶部即时通知「两步验证设置已更改：添加了身份验证器应用」+ toast「身份验证器应用已设置完毕」——总开关就位（16:08）：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig53-auth-code.webp" alt="图53 身份验证器动态码"><div class="fig-cap">图53｜身份验证器·动态码（实测，16:07）：App Store 装 Google Authenticator → 扫码（或手动输入密钥）→ 6 位动态码出现 → 回填（动态码已打码）。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig54-backfill.webp" alt="图54 回填验证页"><div class="fig-cap">图54｜回填验证页（实测，16:07）：输入验证器的动态码，通过。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig53-55-2fa.webp" alt="图53 验证器回填四连"><div class="fig-cap">图53｜验证器回填四连（实测，16:05~16:08）：① App Store 装 Google Authenticator ② App 内添加动态密码 ③ 动态码就位 ④ 开启两步验证·总开关就位</div></figure>
 
-总开关就位：
+收官三屏连看——①「安全性与登录」首页：近期安全性活动里记着身份验证器添加（16:08）、辅助邮箱验证通过（16:02）；②登录选项清单·全套凭据的家底一览，这张图建议你也截一张存在自己相册：账号的家底，心里要有数；③16:17「您目前受两步验证功能的保护」——通行密钥、Google 提示、身份验证器、电话号码四重全绿在线（电话已打码），从 15:33 辅助联系人生效到 16:17 全绿，44 分钟，这就是「先看三个数」的第一个数：
 
-<figure><img src="/images/2026-12/gg/fig55-2fa-on.webp" alt="图55 开启两步验证页"><div class="fig-cap">图55｜开启两步验证页（实测，16:08）：「两步验证设置已更改：添加了身份验证器应用」——总开关就位。</div></figure>
+<figure><img src="/images/2026-12/gg/fig56-green.webp" alt="图56 四件套收官三连"><div class="fig-cap">图56｜四件套收官三连（实测）：① 「安全性与登录」首页·近期安全性活动 ② 登录选项清单·凭据家底一览 ③ 两步验证四重保护全绿</div></figure>
 
-四重保护全绿的一刻：
+辅助号码的移除/更换入口单独看——想不留号码或者换号时从这里进。小二给自己立的规矩：要稳定使用一段时间、过了安全期再动，刚配完就撤号等于自拆保险：
 
-<figure><img src="/images/2026-12/gg/fig56-all-green.webp" alt="图56 两步验证四重保护全绿"><div class="fig-cap">图56｜两步验证四重保护全绿（实测，16:17）：「您目前受两步验证功能的保护」——通行密钥 ✓、Google 提示 ✓、身份验证器 ✓、电话号码 ✓，四重验证方式全部在线。**从 15:33 辅助联系人生效到这一刻，44 分钟**——这就是「先看三个数」的第一个数（电话已打码）。</div></figure>
-
-整套家底收进一张清单：
-
-<figure><img src="/images/2026-12/gg/fig57-signin-list.webp" alt="图57 登录选项清单"><div class="fig-cap">图57｜登录选项清单（实测，16:15）：通行密钥 1 个、尽可能跳过密码输入已开启、身份验证器 16:06、Google 提示 1 部设备、辅助联系人 15:34、辅助电话、辅助邮箱 @icloud.com——**全套凭据的家底一览**。这张图建议你也截一张存在自己相册：账号的家底，心里要有数。</div></figure>
-
-辅助号码页的入口留个底：
-
-<figure><img src="/images/2026-12/gg/fig58-auxphone-page.webp" alt="图58 辅助电话号码页"><div class="fig-cap">图58｜辅助电话号码页·安全期提醒（实测，16:09）：想移除或更换辅助号码的入口在这里。小二给自己立的规矩：**要稳定使用一段时间、过了安全期再动**——刚配完就撤号等于自拆保险。</div></figure>
+<figure><img src="/images/2026-12/gg/fig57-auxphone.webp" alt="图57 辅助电话号码页"><div class="fig-cap">图57｜辅助电话号码页（实测，16:09）：移除/更换辅助号码入口</div></figure>
 
 ## 六、废号复盘：两天 7 个号，6 死 1 活（本篇最值钱的一节）
 
@@ -379,28 +281,25 @@ iPhone 自带：设置 → 登录 Apple 账号 → iCloud → 打开「邮件」
 
 三条复盘结论，每条都有图证：
 
-**结论①：触发是无差别的。** 号A~D 死于不同动作——动辅助邮箱、动辅助电话、开两步验证、甚至在 Gmail App 里操作；有的号在设置列表页就触发（还没点进去），有的点进具体设置项才触发。不存在「避开某个入口就安全」：**碰安全设置 = 抽签，签签都中。** 风控的可见形态长这样：
+**结论①：触发是无差别的。** 号A~D 死于不同动作——动辅助邮箱、动辅助电话、开两步验证、甚至在 Gmail App 里操作；有的号在设置列表页就触发（还没点进去），有的点进具体设置项才触发。不存在「避开某个入口就安全」：**碰安全设置 = 抽签，签签都中。** 风控的可见形态长这样——这就是死号的仪表盘：看起来一切正常，其实已经进了风控名单，动其中任何一项都是抽签：
 
-<figure><img src="/images/2026-12/gg/fig59-risk-dashboard.webp" alt="图59 安全性与登录页风控可见形态"><div class="fig-cap">图59｜「安全性与登录」页·风控可见形态（实测，留存图，来自废号测试号）：头像右上角**已经挂了黄色感叹号**，两步验证关闭、辅助电话/辅助邮箱两项带着「添加」黄标——这就是死号的仪表盘：**看起来一切正常，其实已经进了风控名单，动其中任何一项都是抽签**。</div></figure>
+<figure><img src="/images/2026-12/gg/fig59-risk-dashboard.webp" alt="图59 安全性与登录页风控可见形态"><div class="fig-cap">图59｜「安全性与登录」页·风控可见形态（实测，留存图，来自废号测试号）：头像右上角黄色感叹号，两步验证关闭、辅助电话/辅助邮箱两项带着「添加」黄标</div></figure>
 
 **结论②：验证墙的正门在大陆卡上物理不通。**
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig60-verify-wall2.webp" alt="图60 验证身份墙"><div class="fig-cap">图60｜验证身份墙（实测，复活尝试现场 02:30）：「在允许您继续操作前，Google 需要验证一些与您的设备或电话号码有关的信息」——死号再登录，撞的第一堵墙。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig61-send-sms-wall.webp" alt="图61 验证您的电话号码发送短信"><div class="fig-cap">图61｜验证您的电话号码·发送短信（实测，02:31）：墙后的唯一正门——「请将这条短信发送给 Google」。**出站方向**，页面还提醒你会被运营商收费。</div></figure>
-</div>
+撞墙、正门与死路，三屏连看（①02:30 复活尝试现场 ②02:31 ③20:44 短信线程）——墙后的唯一正门是出站短信，页面还提醒你会被运营商收费；两条「原样发送此消息」全部红字「尚未送达」，重发两条一样死。这张图是全文最硬的反面证据：**免号用户过验证墙的正门，物理不通**。要过这堵墙，就得换一张**能发出站短信**的卡——站内两篇实测教程直接抄作业：免实名买断的乌龟卡（+372）见[《爱沙尼亚 eSIM 乌龟卡手机号办理教程：无需实名 €5.79 买断 +372 长期号，WhatsApp 两分钟注册，免费呼叫转移/语音信箱/塔林IP国内漫游上网（2026 版）》](/p/estonia/)，大陆身份证实名的美区卡（+1，官方口径可收发短信）见[《美国真实手机号 eSIM 办理申请：包年 $6.99 拿下 +1 美区号码，增值包可接打电话/收发短信，大陆身份证可实名（2026 版）》](/p/saily/)：
 
-出站方向的死路实锤：
-
-<figure><img src="/images/2026-12/gg/fig62-outbound-dead.webp" alt="图62 出站短信死路"><div class="fig-cap">图62｜出站短信死路（实测，20:44，短信线程）：两条「原样发送此消息」全部红字「**尚未送达**」——发给谷歌的验证短信，大陆卡发不出去，重发两条一样死。**这张图是全文最硬的反面证据：免号用户过验证墙的正门，物理不通。**</div></figure>
+<figure><img src="/images/2026-12/gg/fig60-62-dead.webp" alt="图60-62 出站死路三屏"><div class="fig-cap">图60-62｜验证墙与出站死路三屏（实测）：① 验证身份墙 ② 发送短信页·出站方向 ③ 出站短信死路·两条「尚未送达」</div></figure>
 
 **结论③：强制退出是全端的，没有幸存登录态可以互救。** 官方帮助文档（7162782）把「已登录设备」列为验证身份的方式之一——但我们的实测是：**强制退出发生时 Chrome、YouTube 同秒掉线**，不存在「用一个还登录着的 App 给另一个作保」的通道。App 登录态的真正用途是**平时攒信任、降低触发概率**（✓官方口径），不是出事后的救援通道。号② 登了 YouTube、Chrome、轻度养了几小时，照样停用且没能恢复——**养号时长不是护身符，唯一的分水岭是号码留存。**
 
-<figure><img src="/images/2026-12/gg/fig63-terms-badge.webp" alt="图63 条款页头像感叹号"><div class="fig-cap">图63｜条款页·头像感叹号（实测，来自号②的记录）：条款地区美国的同一页，头像右上角挂着黄色警告角标——账号已被风控标记的可见信号。看到这个角标，**先停手，别再碰任何安全设置**。</div></figure>
+风控标记的可见信号，条款页也能看到——看到这个角标，先停手，别再碰任何安全设置：
 
-**总账一句**：6 个死号里，4 个建了通行密钥、2 个没建——密钥有无不影响生死；6 个全都没留号码、唯一活着的留了——号码有无才是分水岭。对应地，iOS 密码 App 的「最近删除」里躺着 4 个 Google 通行密钥（30 天保留期）——4 个带密钥的死号的实证。
+<figure><img src="/images/2026-12/gg/fig63-terms-badge.webp" alt="图63 条款页头像感叹号"><div class="fig-cap">图63｜条款页·头像感叹号（实测，来自号②的记录）：条款地区美国的同一页，头像右上角挂着黄色警告角标</div></figure>
 
-<figure><img src="/images/2026-12/gg/fig64-recent-deleted.webp" alt="图64 iOS 密码 App 最近删除"><div class="fig-cap">图64｜iOS 密码 App·最近删除（实测，19:31）：「删除的密码和通行密钥将在此处保留 30 天」，**4 个项目**，4 个谷歌账号各一条——号A~D 留下的 4 条通行密钥。4 个号全建了密钥、全死了，「配齐三件套就安全」这句话在风控层不成立。</div></figure>
+**总账一句**：6 个死号里，4 个建了通行密钥、2 个没建——密钥有无不影响生死；6 个全都没留号码、唯一活着的留了——号码有无才是分水岭。对应地，iOS 密码 App 的「最近删除」里躺着 4 个 Google 通行密钥（30 天保留期）——4 个带密钥的死号的实证：4 个号全建了密钥、全死了，「配齐三件套就安全」这句话在风控层不成立：
+
+<figure><img src="/images/2026-12/gg/fig64-recent-deleted.webp" alt="图64 iOS 密码 App 最近删除"><div class="fig-cap">图64｜iOS 密码 App·最近删除（实测，19:31）：「删除的密码和通行密钥将在此处保留 30 天」，4 个项目·号A~D 各一条通行密钥</div></figure>
 
 ### 机制拆解：验证墙有两层，解药各不同
 
@@ -421,24 +320,21 @@ iPhone 自带：设置 → 登录 Apple 账号 → iCloud → 打开「邮件」
 
 四件套配完，晚上 20:48 起做了收尾验证——账号的「归属」到底落在哪。
 
-各 App 的登录态先验一遍：
+各 App 的登录态先验一遍——账号在各 App 的登录态正常，播放不受限：
 
-<figure><img src="/images/2026-12/gg/fig65-youtube-4k.webp" alt="图65 YouTube 登录并播放 4K"><div class="fig-cap">图65｜YouTube 登录并播放 4K（实测，20:51~20:54）：新号登录 YouTube，挪威 4K / 地球 8K HDR 视频流畅播放——**账号在各 App 的登录态正常，播放不受限**。</div></figure>
+<figure><img src="/images/2026-12/gg/fig65-youtube-4k.webp" alt="图65 YouTube 登录并播放 4K"><div class="fig-cap">图65｜YouTube 登录并播放 4K（实测，20:51~20:54）：新号登录 YouTube，挪威 4K / 地球 8K HDR 视频流畅播放</div></figure>
 
-条款地区的第三次实锤：
+条款地区的第三次实锤——同一台设备、同一节点注册的第三个号，条款地区第三次显示美国：号码是 +86，地区照样美国，第一节概念②的第三次实测背书：
 
-<figure><img src="/images/2026-12/gg/fig66-terms-us.webp" alt="图66 条款地区第三次实锤"><div class="fig-cap">图66｜条款地区·第三次实锤（实测，20:55）：policies.google.com/terms 拉到底，「Country version: United States」——同一台设备、同一节点注册的第三个号，条款地区第三次显示美国。**号码是 +86，地区照样美国**——第一节概念②的第三次实测背书。</div></figure>
+<figure><img src="/images/2026-12/gg/fig66-terms-us.webp" alt="图66 条款地区第三次实锤"><div class="fig-cap">图66｜条款地区·第三次实锤（实测，20:55）：policies.google.com/terms 拉到底，「Country version: United States」</div></figure>
 
-谷歌自己还准备了一张地区关联问卷：
+谷歌自己还准备了一张地区关联问卷——选项里连 VPN 用户都算进了地区判定的人口。我们没填这个问卷：IP 对就不用改区（FAQ 有改区的完整口径）：
 
-<figure><img src="/images/2026-12/gg/fig67-region-survey.webp" alt="图67 地区关联问卷"><div class="fig-cap">图67｜地区关联问卷（实测，20:48）：policies.google.com 的「为什么您的账号应与这个地区关联」问卷，选项里赫然包括「我经常使用虚拟专用网(VPN)」——谷歌自己都把 VPN 用户算进了地区判定的人口。**我们没填这个问卷**：IP 对就不用改区（FAQ 有改区的完整口径）。</div></figure>
+<figure><img src="/images/2026-12/gg/fig67-region-survey.webp" alt="图67 地区关联问卷"><div class="fig-cap">图67｜地区关联问卷（实测，20:48）：「为什么您的账号应与这个地区关联」，选项含「我经常使用虚拟专用网(VPN)」</div></figure>
 
-Gemini 的开门现场：
+Gemini 的开门现场，两屏连看——当天实测可用，免号时代不敢想的这步，带号+美国 IP 下直接开门；对话页正常出字，免费档可用，升级看个人需求：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig68-gemini-start.webp" alt="图68 Gemini 开始页"><div class="fig-cap">图68｜Gemini 开始页（实测，20:56）：「让我们开始吧，xiaoer」——**Gemini 当天实测可用**，免号时代不敢想的这步，带号+美国 IP 下直接开门。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig69-gemini-chat.webp" alt="图69 Gemini 对话页"><div class="fig-cap">图69｜Gemini 对话页（实测，20:56）：对话界面正常出字，页面带升级入口——免费档可用，升级看个人需求。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig68-69-gemini.webp" alt="图68-69 Gemini 开门两屏"><div class="fig-cap">图68-69｜Gemini 开门两屏（实测，20:56）：① 开始页·「让我们开始吧，xiaoer」 ② 对话页·正常出字·带升级入口</div></figure>
 
 顺带一个观察：google.com 搜天气时定位显示「加利福尼亚洛杉矶县」（纽约 IP 但谷歌按 IP 库猜了个加州）——地理库的粗粒度漂移，不影响地区判定（条款页才是准绳），记录在案免得你看到时慌。
 
@@ -448,22 +344,13 @@ Gemini 的开门现场：
 
 **第一步：把所有谷歌系 App 断网。** 设置 → 蜂窝网络/无线数据，把 Gemini、Gmail、Chrome（以及你登录过谷歌的任何 App）的无线数据设为「关闭」——下次要用再打开。
 
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-12/gg/fig70-gemini-offnet.webp" alt="图70 Gemini 无线数据关闭"><div class="fig-cap">图70｜Gemini 无线数据关闭（实测，20:58）：「允许 Gemini 使用数据」选「关闭」。Gmail、Chrome 同样操作，见下两图。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig71-gmail-offnet.webp" alt="图71 Gmail 同样断网"><div class="fig-cap">图71｜Gmail 同样断网（实测）：同一套动作作用于 Gmail——无线数据与后台 App 刷新一并关闭。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig72-chrome-offnet.webp" alt="图72 Chrome 断网"><div class="fig-cap">图72｜Chrome 断网（实测）：三个常驻 App（Gemini、Gmail、Chrome）的网络全部掐断，收尾第一步完成。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig70-72-offnet.webp" alt="图70-72 谷歌系 App 断网三屏"><div class="fig-cap">图70-72｜谷歌系 App 断网三屏（实测，20:58）：① Gemini·「允许 Gemini 使用数据」选「关闭」 ② Gmail·无线数据与后台 App 刷新一并关闭 ③ Chrome·无线数据关闭</div></figure>
 
 **第二步：关闭代理。**
 
-<figure><img src="/images/2026-12/gg/fig73-proxy-off.webp" alt="图73 Shadowrocket 未连接"><div class="fig-cap">图73｜Shadowrocket 未连接（实测，20:59）：开关拨下，「未连接」。四条住宅线路的延迟还在（236/223/239/237ms）。</div></figure>
+**第三步：语言与地区改回国内。** 注意顺序：先改语言，确认无误后再改地区——改完系统会重启相关设置（第二节的杀代理坑，此时代理已关所以无所谓）。关代理与复原三屏连看——语言先改回来、地区仍是美国是中间态，别慌；地区改回中国大陆、日历公历温度 °C 计量公制，手机就回到日常状态：
 
-**第三步：语言与地区改回国内。** 注意顺序：先改语言，确认无误后再改地区——改完系统会重启相关设置（第二节的杀代理坑，此时代理已关所以无所谓）。
-
-<div class="fig-row">
-  <figure><img src="/images/2026-12/gg/fig74-language-cn.webp" alt="图74 语言已改回简体中文"><div class="fig-cap">图74｜语言已改回简体中文（实测，20:59）：首选语言回到「简体中文」，地区此时仍是美国——中间态，别慌。</div></figure>
-  <figure><img src="/images/2026-12/gg/fig75-region-cn.webp" alt="图75 地区改回中国大陆"><div class="fig-cap">图75｜地区改回中国大陆（实测，21:00）：「地区：中国大陆」，日历公历、温度 °C、计量公制——**收工，手机回到日常状态**。</div></figure>
-</div>
+<figure><img src="/images/2026-12/gg/fig73-75-restore.webp" alt="图73-75 退场三屏"><div class="fig-cap">图73-75｜关代理与复原三屏（实测）：① Shadowrocket 未连接（20:59）·四条住宅线路延迟还在（236/223/239/237ms） ② 语言已改回简体中文（20:59）·地区此时仍是美国 ③ 地区改回中国大陆（21:00）·日历公历、温度 °C、计量公制</div></figure>
 
 下次要用：时区地区调回美国 → 开代理 → 开 App 网络，反向走一遍即可。
 
@@ -475,9 +362,9 @@ Gemini 的开门现场：
 
 买了号的同学，**注册信息、辅助邮箱、号码留存这些红线同样适用**（第十节红线表照读），现成号不等于免疫号。
 
-商品页长这样：
+商品页长这样——下单前核对优惠已生效再付款：
 
-<figure><img src="/images/2026-12/gg/fig76-accboy-shop.webp" alt="图76 accboy 商品页"><div class="fig-cap">图76｜accboy 商品页（实测截图）：谷歌（全区服）ID 等商品在列，促销码 xiexiaoer 可领 5 元优惠券——**下单前核对优惠已生效再付款**。</div></figure>
+<figure><img src="/images/2026-12/gg/fig76-accboy-shop.webp" alt="图76 accboy 商品页"><div class="fig-cap">图76｜accboy 商品页（实测截图）：谷歌（全区服）ID 等商品在列，促销码 xiexiaoer 可领 5 元优惠券</div></figure>
 
 ## 十、红线表 + FAQ
 
@@ -489,7 +376,7 @@ Gemini 的开门现场：
 | **+86 用绑过多个谷歌账号的号** | 号码被判定「无法用于验证」，收码直接失效 | 用干净的、没绑过（或只绑过一个）谷歌账号的号；被拒就换号，别硬试 |
 | **凭据表空着就长期放置** | 撞上验证墙时无钥可用，误以为「7 天冷却」干等（我们交过的学费） | 注册当天走黄金通道建通行密钥（第四节），44 分钟配齐 |
 | **代理断了 App 还挂着** | 裸连国内 IP，污染账号环境 | 收尾三步走完再下机（第八节）；平时 App 的无线数据保持关闭 |
-| **刚配完就撤号/换号** | 触发新一轮验证/风控，白配 | 辅助号码稳定使用一段时间、过安全期再动（图58） |
+| **刚配完就撤号/换号** | 触发新一轮验证/风控，白配 | 辅助号码稳定使用一段时间、过安全期再动（图57） |
 | **改语言/地区不检查代理** | 设置重启杀掉 VPN，静默断连 | 动系统设置前后各看一眼图1 的开关 |
 
 ### FAQ
@@ -544,7 +431,7 @@ Gemini 的开门现场：
 
 {% folding Q：不想折腾，买现成号要注意什么？ %}
 
-第九节的 accboy 通道（促销码 xiexiaoer 减 5 元）是出口之一。买了之后三件事照做：①登录后先看「安全性与登录」，把凭据表配齐（辅助邮箱/验证器，图57 的家底清单照着配）；②改密码——卖家手里的号你不知道几个人碰过；③**别急着动安全设置**，稳定用一段时间过了安全期再动（图58）。号是起步价，活下来靠的是第六节的机制认知——那部分不花钱，本文免费。
+第九节的 accboy 通道（促销码 xiexiaoer 减 5 元）是出口之一。买了之后三件事照做：①登录后先看「安全性与登录」，把凭据表配齐（辅助邮箱/验证器，图56②的家底清单照着配）；②改密码——卖家手里的号你不知道几个人碰过；③**别急着动安全设置**，稳定用一段时间过了安全期再动（图57）。号是起步价，活下来靠的是第六节的机制认知——那部分不花钱，本文免费。
 
 {% endfolding %}
 

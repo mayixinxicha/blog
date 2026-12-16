@@ -43,7 +43,7 @@ description: 从下载到连上的四端配置实录：v2rayNG、Shadowrocket、
 | 设备 | 用什么 | 特殊门槛 | 直接跳 |
 |---|---|---|---|
 | 安卓 | v2rayNG（免费开源） | 无 | [第 1 节](#第-1-节-·-安卓：v2rayNG-从零到连上（教学样板）) |
-| iPhone | Shadowrocket / 小火箭（美区标价 $2.99 买断） | **要先有外区 Apple ID**（App Store 里的港区、台区、美区这些都算；本文这单用的是繁体中文区商店），买 App 需要（还没有的话见[《美区 Apple ID 注册实测》](/p/appleid/)） | [第 2 节](#第-2-节-·-iPhone：Shadowrocket（小火箭），门槛在-App-之外) |
+| iPhone | Shadowrocket / 小火箭（美区标价 $2.99 买断） | **要先有外区 Apple ID**（App Store 里的港区、台区、美区这些都算；本文这单用的是繁体中文区商店），买 App 需要（还没有的话见[《美区/外区 Apple ID 注册教程》](/p/appleid/)） | [第 2 节](#第-2-节-·-iPhone：Shadowrocket（小火箭），门槛在-App-之外) |
 | Windows | Clash Verge Rev（免费开源） | 无 | [第 3 节](#第-3-节-·-Windows：Clash-Verge-Rev，装完记得把两个模式都打开) |
 | Mac | Clash Verge Rev（免费开源） | 无 | [第 4 节](#第-4-节-·-Mac：Clash-Verge-Rev，只讲两个差异) |
 
@@ -55,29 +55,23 @@ description: 从下载到连上的四端配置实录：v2rayNG、Shadowrocket、
 
 > 前置：一部安卓手机 + 一份可用订阅（服务商后台复制的那条链接）
 > 耗时：约 10 分钟
-> 卡住看哪张图：图2（未备案警告）、图8（授权弹窗）
+> 卡住看哪张图：图1-4 的②（未备案警告）、图5-8 的④（授权弹窗）
 
 ### 第 1 步：下载——只认官方仓库
 
-v2rayNG 的安装包只在它的 [GitHub releases 页](https://github.com/2dust/v2rayNG/releases)发布（✓官方）。页面上如果挂着 **Pre-release** 标签，那是预览版，往下拉找不带这个标签的最新正式版；哪天顶上那条不挂标签了，说明它已经转正，直接下顶上那条就可以。别从任何网盘、任何"打包分享"下载——安装包被二次打包夹带私货的案例并不少（⚠️未测）。
-
-<figure><img src="/images/2026-11/net-setup/fig01-gh-releases.webp" alt="图1 v2rayNG 官方 releases 页"><div class="fig-cap">图1｜v2rayNG 官方 releases 页：认准地址栏和 Pre-release 标签——挂标签的是预览版，正式版往下拉</div></figure>
+v2rayNG 的安装包只在它的 [GitHub releases 页](https://github.com/2dust/v2rayNG/releases)发布（✓官方）——认准地址栏和 Pre-release 标签：挂标签的是预览版，正式版往下拉。页面上如果挂着 **Pre-release** 标签，那是预览版，往下拉找不带这个标签的最新正式版；哪天顶上那条不挂标签了，说明它已经转正，直接下顶上那条就可以。别从任何网盘、任何"打包分享"下载——安装包被二次打包夹带私货的案例并不少（⚠️未测）。官方 releases 页长什么样，见第 2 步后图1-4 的①帧。
 
 注意：这里有一个一定会遇到的分叉——v2rayNG 在 GitHub 和 Google Play 是**两个不同签名的版本**，装了其中一个，另一个无法覆盖安装（✓官方，见 [2dust 仓库 README](https://github.com/2dust/v2rayNG)）。装了哪个渠道，以后升级就一直用哪个渠道，来回换只会反复卸载重装。Play 上搜不到就以 GitHub 为准，功能没有差别。
 
 **下载卡住了怎么办**
 
-✅实测：GitHub releases 页国内直连能打开——这篇所有截图都是直连拍的，就是慢，几十 MB 的包等它下完就行。等不起：切手机流量再试，蜂窝网络直连 GitHub 的成功率比家宽高（✅实测，图1 就是手机直连打开的）；还不行就深夜或清晨错峰（⚠️未测）。网上各种"GitHub 加速镜像"本文不提供具体地址——镜像站无法验证安装包有没有被篡改，而且死得快。真要用第三方镜像，装完第一件事：核对版本号与官方 releases 页显示的一致，对不上就删掉重下。
+✅实测：GitHub releases 页国内直连能打开——这篇所有截图都是直连拍的，就是慢，几十 MB 的包等它下完就行。等不起：切手机流量再试，蜂窝网络直连 GitHub 的成功率比家宽高（✅实测，图1-4 的①帧就是手机直连打开的）；还不行就深夜或清晨错峰（⚠️未测）。网上各种"GitHub 加速镜像"本文不提供具体地址——镜像站无法验证安装包有没有被篡改，而且死得快。真要用第三方镜像，装完第一件事：核对版本号与官方 releases 页显示的一致，对不上就删掉重下。
 
 ### 第 2 步：安装——"未备案"警告是常态
 
-国产系统（鸿蒙、各定制 UI）的安装器大概率提示"应用未备案，存在风险"。GitHub 官方仓库的包没有在国内应用商店备案，走这个提示是流程的一部分，不是包有问题。确认来源是第 1 步的官方 releases 页，点弹窗里的"了解风险"进详情页，勾选"已了解此应用存在风险"，底部的"仍然安装"才会变亮。
+国产系统（鸿蒙、各定制 UI）的安装器大概率提示"应用未备案，存在风险"。GitHub 官方仓库的包没有在国内应用商店备案，走这个提示是流程的一部分，不是包有问题。确认来源是第 1 步的官方 releases 页，点弹窗里的"了解风险"进详情页，勾选"已了解此应用存在风险"，底部的"仍然安装"才会变亮。从 releases 页到装完，四屏连看：
 
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-11/net-setup/fig02-unregistered.webp" alt="图2 安装器未备案提示"><div class="fig-cap">图2｜系统安装器的"应用未备案"安全提示——官方仓库的包没在国内备案，走这个提示是常态</div></figure>
-  <figure><img src="/images/2026-11/net-setup/fig03-risk-detail.webp" alt="图3 风险详情页"><div class="fig-cap">图3｜风险详情页：勾选"已了解此应用存在风险"，底部"仍然安装"按钮才会变亮</div></figure>
-  <figure><img src="/images/2026-11/net-setup/fig04-installed.webp" alt="图4 安装完成"><div class="fig-cap">图4｜安装完成</div></figure>
-</div>
+<figure><img src="/images/2026-11/net-setup/fig01-04-download.webp" alt="图1-4 下载安装四屏"><div class="fig-cap">图1-4｜下载与安装四屏：① 官方 releases 页·Pre-release 标签 ② 未备案警告 ③ 风险详情·勾选后仍要安装 ④ 安装完成</div></figure>
 
 ### 第 3 步：导入订阅
 
@@ -85,33 +79,23 @@ v2rayNG 的安装包只在它的 [GitHub releases 页](https://github.com/2dust/
 
 成功的标志：节点列表从空变满。如果列表没出来，九成是链接没复制全，回服务商后台重新复制整条。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/net-setup/fig05-empty-state.webp" alt="图5 首次打开的空状态"><div class="fig-cap">图5｜首次打开的空状态：没有配置是正常的，下一步导入</div></figure>
-  <figure><img src="/images/2026-11/net-setup/fig06-imported.webp" alt="图6 导入成功"><div class="fig-cap">图6｜导入成功：配置卡片出现，节点列表从空变满</div></figure>
-</div>
-
 订阅链接**永远只从你的服务商后台复制**——别人发你的"现成链接"不要用。二手链接被大量转发后，节点被墙、账号被停的案例都见过（⚠️未测）。
 
 ### 第 4 步：选节点、连接
 
 节点列表先看地区再看名字——先随便选一个近地区的，延迟是测速出来的，连上之后再拿它比才准。单击选中节点，点底部连接按钮。
 
-<figure><img src="/images/2026-11/net-setup/fig07-node-list.webp" alt="图7 节点列表"><div class="fig-cap">图7｜节点列表：还没连，先看地区；右边数字是测速结果，连上之后再拿它比</div></figure>
-
 第一次连接会弹系统级"**VPN 连接请求**"，点确定。这个弹窗只出现一次，误点了"取消"要去系统设置里找回（设置页顶部搜索框搜"VPN"就能找到）——弹窗里那句"在 VPN 处于活动状态时，您的屏幕顶部会显示钥匙图标"，其实已经把验收标准写在上面了。
 
-连接成功的标志有两个，缺一不可：App 内状态翻转（底部按钮从 ▶ 变成 ■、文字变成"已连接"）+ 状态栏出现 VPN 小钥匙图标。
+连接成功的标志有两个，缺一不可：App 内状态翻转（底部按钮从 ▶ 变成 ■、文字变成"已连接"）+ 状态栏出现 VPN 小钥匙图标。从导入到弹授权，四屏连看：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/net-setup/fig08-vpn-request.webp" alt="图8 VPN 连接请求弹窗"><div class="fig-cap">图8｜系统级 VPN 连接请求弹窗：只出现一次，误点了要去设置里找回</div></figure>
-  <figure><img src="/images/2026-11/net-setup/fig09-connected.webp" alt="图9 连接成功"><div class="fig-cap">图9｜连接成功：App 内状态翻转 + 通知栏的 VPN 小钥匙，两个标志齐了才算数</div></figure>
-</div>
+<figure><img src="/images/2026-11/net-setup/fig05-08-import.webp" alt="图5-8 导入连接四屏"><div class="fig-cap">图5-8｜导入与连接四屏：① 首次打开空状态 ② 导入成功·节点列表变满 ③ 节点列表·先看地区再看延迟 ④ 系统级 VPN 连接请求弹窗</div></figure>
 
 ### 第 5 步：验收
 
-手机浏览器打开 [ip.sb](https://ip.sb)，显示的应该是节点所在地区，不再是你的本地运营商。
+手机浏览器打开 [ip.sb](https://ip.sb)，显示的应该是节点所在地区，不再是你的本地运营商。连接成功与验收，两屏对照：
 
-<figure><img src="/images/2026-11/net-setup/fig10-verify-ip.webp" alt="图10 验收"><div class="fig-cap">图10｜验收：浏览器里看到的已经是节点地区的 IP，不再是本地运营商</div></figure>
+<figure><img src="/images/2026-11/net-setup/fig09-10-verify.webp" alt="图9-10 连接成功与验收"><div class="fig-cap">图9-10｜连接成功与验收：① 状态翻转 + 通知栏 VPN 小钥匙 ② 出口已是节点地区 IP</div></figure>
 
 到这里能上网了。但能上网不等于环境干净——干不干净怎么查，第 5 节验收完再说。
 
@@ -125,20 +109,16 @@ v2rayNG 的安装包只在它的 [GitHub releases 页](https://github.com/2dust/
 
 > 前置：**外区 Apple ID**（什么叫外区，锚点表里有定义）+ 一份可用订阅 + 约 3 美元（美区标价 2.99，一次买断；各区略有差异，以商店页面为准）
 > 耗时：约 10 分钟（不含注册 ID 的时间）
-> 卡住看哪张图：图14 / 图16（两道授权）
+> 卡住看哪张图：图11-14 的④ / 图15-17 的②（两道授权）
 > 最常卡的一步：全局路由默认停在"配置"，要改成"代理"（第 4 步）
 
 ### 第 1 步：把 App 买下来——这道门槛绕不过
 
-Shadowrocket 是付费 App（美区标价 2.99 美元，一次买断；各区定价略有差异，本文这单是繁体中文区账号，以你商店页面标价为准），而且**你的 App Store 里搜不到它**——买它需要一个外区的 Apple ID。还没有的话，先去把 ID 办了，注册流程见[《美区 Apple ID 注册实测》](/p/appleid/)。美区商店页面：[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)——直链开的是美区页，你登录哪个区的 ID 就显示哪个区的标价。
+Shadowrocket 是付费 App（美区标价 2.99 美元，一次买断；各区定价略有差异，本文这单是繁体中文区账号，以你商店页面标价为准），而且**你的 App Store 里搜不到它**——买它需要一个外区的 Apple ID。还没有的话，先去把 ID 办了，注册流程见[《美区/外区 Apple ID 注册教程》](/p/appleid/)，+86 全程能收码。美区商店页面：[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)——直链开的是美区页，你登录哪个区的 ID 就显示哪个区的标价。
 
-已经买过的账号最省事：App Store 里显示云朵图标，点一下免费重装，一个账号全家设备通用。
+已经买过的账号最省事：App Store 里显示云朵图标，点一下免费重装，一个账号全家设备通用。搜索页顶部三张是第三方买的搜索词广告，不是官方推荐——认开发者那一行写着 Shadow Launch Technology 的才是。从商店到添加订阅，前四屏连看（授权题见后图）：
 
-<figure><img src="/images/2026-11/net-setup/fig11-appstore.webp" alt="图11 App Store 搜 shadowrocket"><div class="fig-cap">图11｜App Store 搜 shadowrocket：这单是繁体中文区商店，顶部三张是第三方买的搜索词广告，不是官方推荐</div></figure>
-
-注意：搜索页顶部那三张（截图里是 relyvpn.com 的"保護隱私""福利模式 無限流量""優質專線一鍵即達"）是第三方买的搜索词广告，不是 Apple 推荐，也不是 Shadowrocket 官方——它们投的就是"shadowrocket"这个词，点进去是另一家的产品。往下滑，认开发者那一行写着 Shadow Launch Technology 的才是。
-
-<figure><img src="/images/2026-11/net-setup/fig12-cloud-icon.webp" alt="图12 详情页右上角是云朵图标"><div class="fig-cap">图12｜详情页右上角是云朵图标：已购账号点它直接重装，不再收费</div></figure>
+<figure><img src="/images/2026-11/net-setup/fig11-14-iphone.webp" alt="图11-14 Shadowrocket 起步四屏"><div class="fig-cap">图11-14｜Shadowrocket 起步四屏：① 搜索页·广告与官方同屏 ② 云朵·已购重装 ③ Subscribe·贴链接 ④ 首道授权</div></figure>
 
 **先说不选谁**：
 
@@ -151,11 +131,9 @@ Shadowrocket 是付费 App（美区标价 2.99 美元，一次买断；各区定
 
 ### 第 2 步：导入订阅
 
-打开 Shadowrocket → 右上角 **➕** → 类型选 **Subscribe** → 粘贴链接 → 右上角保存。配置出现在首页列表即成功，和安卓的逻辑一模一样。
+打开 Shadowrocket → 右上角 **➕** → 类型选 **Subscribe** → 粘贴链接 → 右上角保存。配置出现在首页列表即成功，和安卓的逻辑一模一样（③帧）。
 
-<figure><img src="/images/2026-11/net-setup/fig13-add-subscribe.webp" alt="图13 添加节点表单"><div class="fig-cap">图13｜添加节点表单：类型选 Subscribe，粘贴从服务商后台复制的链接（订阅链接已打码）</div></figure>
-
-列表里如果混着"打不开网站请从官网跳转""无法订阅请重新复制导入"这种名字的条目（图18 左图底部就有两条）——那不是线路，是服务商塞进订阅的引导项，协议标注看着和真节点一样是 VLESS，选它只会把你导回某个网页。真节点长"香港 1""香港 2"这样。
+列表里如果混着"打不开网站请从官网跳转""无法订阅请重新复制导入"这种名字的条目（图18-19 的①帧底部就有两条）——那不是线路，是服务商塞进订阅的引导项，协议标注看着和真节点一样是 VLESS，选它只会把你导回某个网页。真节点长"香港 1""香港 2"这样。
 
 ### 第 3 步：两道授权，都只出现一次
 
@@ -164,32 +142,15 @@ iPhone 的授权比安卓多一道，共两道：
 1. 首次启动弹"**允许 Shadowrocket 使用无线数据**"——允许；
 2. 第一次点连接，先弹 App 内的"**安装 VPN 配置文件**"，紧接着弹系统级的 **"Shadowrocket"想添加 VPN 配置**——都点允许。
 
-两道授权误点了任何一个，都要去 **设置 → 通用 → VPN 与设备管理** 手动找回，别习惯性点"不允许"。
+两道授权误点了任何一个，都要去 **设置 → 通用 → VPN 与设备管理** 手动找回，别习惯性点"不允许"。第二道两屏加误点后的找回入口，三屏连看：
 
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-11/net-setup/fig14-wireless-data.webp" alt="图14 允许使用无线数据"><div class="fig-cap">图14｜第一道：允许使用无线数据（首次启动弹出）</div></figure>
-  <figure><img src="/images/2026-11/net-setup/fig15-profile-app.webp" alt="图15 App 内安装 VPN 配置文件"><div class="fig-cap">图15｜第二道之一：App 内的"安装 VPN 配置文件"提示</div></figure>
-  <figure><img src="/images/2026-11/net-setup/fig16-profile-system.webp" alt="图16 系统级想添加 VPN 配置"><div class="fig-cap">图16｜第二道之二：系统级"想添加 VPN 配置"——两道都只出现一次</div></figure>
-</div>
-
-误点后的找回入口长这样：
-
-<figure><img src="/images/2026-11/net-setup/fig17-vpn-settings.webp" alt="图17 误点授权后的找回入口"><div class="fig-cap">图17｜误点授权后的找回入口：设置 → VPN 与设备管理，VPN 状态就显示在这页</div></figure>
+<figure><img src="/images/2026-11/net-setup/fig15-17-auth.webp" alt="图15-17 两道授权与找回入口"><div class="fig-cap">图15-17｜两道授权与找回入口：① App 内「安装 VPN 配置文件」 ② 系统级「想添加 VPN 配置」 ③ 找回入口·VPN 与设备管理</div></figure>
 
 ### 第 4 步：连上
 
-首页**全局路由**默认是"配置"——✅ 实测：要手动改成"**代理**"才能正常用，保持默认连不上（右边那张顶部显示的"代理"就是改完后的状态）。改完点顶部连接开关。开关变蓝 + 状态栏出现 VPN 徽标 = 连上了。首页顶部"全局路由"下面那行"**连通性测试**"，点一下等数字出全——数字只是参考，能通就行。
+首页**全局路由**默认是"配置"——✅ 实测：要手动改成"**代理**"才能正常用，保持默认连不上（②帧顶部显示的"代理"就是改完后的状态）。改完点顶部连接开关。开关变蓝 + 状态栏出现 VPN 徽标 = 连上了。首页顶部"全局路由"下面那行"**连通性测试**"，点一下等数字出全——数字只是参考，能通就行，延迟明显离谱的（如图中的 2062ms）直接换掉。改前/改后/验收三屏连看：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/net-setup/fig18-before-config.webp" alt="改前：全局路由默认停在配置"><div class="fig-cap">左：改前｜全局路由默认停在"配置"，保持默认连不上——这就是要动手改的那一栏，列表里还能看到两条引导条目（第 2 步讲过）</div></figure>
-  <figure><img src="/images/2026-11/net-setup/fig18-after-proxy.webp" alt="改后：全局路由已改到代理"><div class="fig-cap">右：改后｜全局路由已改到"代理"，开关变蓝、状态栏有 VPN 徽标；列表里延迟明显离谱的（如图中 2062ms）直接换掉</div></figure>
-</div>
-
-### 第 5 步：验收
-
-同安卓：浏览器开 [ip.sb](https://ip.sb)，看到的应该是节点地区。
-
-<figure><img src="/images/2026-11/net-setup/fig19-verify-iphone.webp" alt="图19 验收"><div class="fig-cap">图19｜验收：iPhone 上的出口已经变成节点地区</div></figure>
+<figure><img src="/images/2026-11/net-setup/fig18-19-connect.webp" alt="图18-19 改路由与验收三屏"><div class="fig-cap">图18-19｜改全局路由与验收三屏：① 改前·全局路由停在「配置」 ② 改后·已到「代理」·开关变蓝 ③ 验收·出口已是节点地区</div></figure>
 
 到这里能上网了。但能上网不等于环境干净——干不干净怎么查，第 5 节见。
 

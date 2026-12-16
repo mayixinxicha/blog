@@ -55,11 +55,9 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 下载与入口
 
-<figure><img src="/images/2026-12/dito/fig01-appstore.webp" alt="图1 App Store 搜 DITO"><div class="fig-cap">图1｜App Store 搜 DITO（实测）：认准 DITO Telecommunity 官方开发者条目。安卓走 Google Play，鸿蒙走 AppGallery（✓官方口径）。</div></figure>
+App Store 搜 DITO，认准 DITO Telecommunity 官方开发者条目（安卓走 Google Play，鸿蒙走 AppGallery，✓官方口径）；装好后第一次打开，先过一个 What's New 默认弹窗——划掉即可，登录页先放着，买号码不需要先登录：
 
-装好后第一次打开，先过一个默认弹窗：
-
-<figure><img src="/images/2026-12/dito/fig02-launch.webp" alt="图2 首次启动弹窗"><div class="fig-cap">图2｜首次启动（实测）：What's New 弹窗划掉即可，登录页先放着——买号码不需要先登录。</div></figure>
+<figure><img src="/images/2026-12/dito/fig01-02-install.webp" alt="图1-2 下载与首次启动两连"><div class="fig-cap">图1-2｜下载与首次启动两连（实测）：① App Store·认准 DITO Telecommunity ② 首启·What's New 弹窗划掉</div></figure>
 
 装好打开，先认准官方入口：
 
@@ -67,51 +65,29 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 选商品：先认清价格这件事
 
-<figure><img src="/images/2026-12/dito/fig04-product.webp" alt="图4 商品页 ₱99"><div class="fig-cap">图4｜商品页（实测）：「DITO eSIM Level-up 99 Prepaid 9GB with UNLI TikTok」，标价 ₱99，页面显示 24.8K 已售。**11 月 23 日我下单时就是这个价，实付 ¥10.68。**</div></figure>
+商品页常态位：「DITO eSIM Level-up 99 Prepaid 9GB with UNLI TikTok」，标价 ₱99，页面显示 24.8K 已售——**11 月 23 日我下单时就是这个价，实付 ¥10.68**。同一屏还有个促销位：同款商品 ₱89（划线 ₱99），带倒计时和「75% Sold」进度条，**和 ₱99 常态位同时并存**，两个入口交付的是同一个套餐。这是本文想教你的比价动作：**下单前把商品区滑完，两个位对比一下再付款**——我下单那天恰好走了常态位，多花了 ₱10（约 ¥1.1），这就是没滑完的学费。不管从哪个位进，规格弹窗认一下——₱99.00、Buy Now、库存 8082、套餐要点都在这一屏，**认准 eSIM 商品**，商城里也有要邮寄的实体 SIM，别点错：
 
-常态位看完，同一屏还有个促销位：
+<figure><img src="/images/2026-12/dito/fig04-06-price.webp" alt="图4-6 商品与规格三连"><div class="fig-cap">图4-6｜商品与规格三连（实测）：① 商品页·₱99 常态位 ② 促销位·₱89 划线 ₱99 同屏并存 ③ 规格弹窗·认准 eSIM 商品</div></figure>
 
-<figure><img src="/images/2026-12/dito/fig05-promo.webp" alt="图5 促销位 ₱89"><div class="fig-cap">图5｜促销位实拍（12-08 补拍）：同一款商品，商城里另有一个促销位在卖——₱89（划线 ₱99），带倒计时和「75% Sold」进度条，**和 ₱99 常态位同时并存**。两个入口交付的是同一个套餐。这是本文想教你的比价动作：**下单前把商品区滑完，两个位对比一下再付款**——我下单那天恰好走了常态位，多花了 ₱10（约 ¥1.1），这就是没滑完的学费。</div></figure>
+点进商品前还有一道免费检查：页面会跑设备兼容检查，给出「Good news! iPhone 17 Pro supports eSIM」——支持原生 eSIM 的设备这条提示是绿的。我的 17 Pro 就是国行：设置里有 eSIM 入口，但海外码装不进去，这正是我最后走卡托的原因（卡托那条路的完整实测在 X7 篇）；用卡托的读者这页照样能过，装法不同而已（图7）：
 
-不管从哪个位进，交付的都是同一个套餐，规格弹窗认一下：
-
-<figure><img src="/images/2026-12/dito/fig06-spec.webp" alt="图6 规格弹窗"><div class="fig-cap">图6｜规格弹窗（实测）：₱99.00、Buy Now、库存 8082、套餐要点都在这一屏。**认准 eSIM 商品**——商城里也有要邮寄的实体 SIM，别点错。</div></figure>
-
-点进商品前还有一道免费检查：
-
-<figure><img src="/images/2026-12/dito/fig07-compat.webp" alt="图7 设备兼容检查"><div class="fig-cap">图7｜设备兼容检查（实测）：进入商品后先跑兼容检查，页面给出「Good news! iPhone 17 Pro supports eSIM」——支持原生 eSIM 的设备这条提示是绿的。我的 17 Pro 就是国行：设置里有 eSIM 入口，但海外码装不进去，这正是我最后走卡托的原因（卡托那条路的完整实测在 X7 篇）。用卡托的读者这页照样能过，装法不同而已。</div></figure>
+<figure><img src="/images/2026-12/dito/fig07-compat.webp" alt="图7 设备兼容检查"><div class="fig-cap">图7｜设备兼容检查（实测）：Good news! iPhone 17 Pro supports eSIM·绿色通过</div></figure>
 
 ### 结账与付款
 
-<figure><img src="/images/2026-12/dito/fig08-checkout.webp" alt="图8 结账页"><div class="fig-cap">图8｜结账页（实测）：Delivery Details 填收件邮箱——**安装信息发到这个邮箱，拼错就收不到**。下方支付方式一排选项，页面支持微信支付。</div></figure>
+结账页 Delivery Details 填收件邮箱——**安装信息发到这个邮箱，拼错就收不到**；下方支付方式一排选项，页面支持微信支付。提交订单前，邮箱先验一道：提交后邮箱收验证码，填入完成验证，邮箱旁出现 Verified 才算验过，再往下走支付：
 
-提交订单前，邮箱先验一道：
+<figure><img src="/images/2026-12/dito/fig08-10-checkout.webp" alt="图8-10 结账与邮箱验证三连"><div class="fig-cap">图8-10｜结账与邮箱验证三连（实测）：① 结账页·收件邮箱别拼错 ② 邮箱验证码 ③ Verified 才算验过</div></figure>
 
-<figure><img src="/images/2026-12/dito/fig09-emailcode.webp" alt="图9 邮箱验证码"><div class="fig-cap">图9｜邮箱验证码（实测）：提交后邮箱收验证码，填入完成验证。</div></figure>
+邮箱过了就回到订单提交：核对订单信息，Payment Method 选 WeChat Pay 提交；拉起微信支付——实付 ¥10.68（标价 $1.59 的汇率换算，金额随汇率浮动）；付款完成，订单进入交付流程：
 
-填完提交，状态会告诉你过没过：
-
-<figure><img src="/images/2026-12/dito/fig10-verified.webp" alt="图10 邮箱 Verified"><div class="fig-cap">图10｜邮箱 Verified（实测）：邮箱旁出现 Verified 才算验过，再往下走支付。</div></figure>
-
-邮箱过了就回到订单提交：
-
-<figure><img src="/images/2026-12/dito/fig11-order.webp" alt="图11 订单确认"><div class="fig-cap">图11｜订单确认（实测）：核对订单信息，Payment Method 选 WeChat Pay，提交订单。</div></figure>
-
-提交订单，拉起微信支付：
-
-<figure><img src="/images/2026-12/dito/fig12-wechatpay.webp" alt="图12 微信支付 ¥10.68"><div class="fig-cap">图12｜微信支付（实测）：实付 ¥10.68（标价 $1.59 的汇率换算，金额随汇率浮动）。</div></figure>
-
-付完款，订单状态刷新：
-
-<figure><img src="/images/2026-12/dito/fig13-paid.webp" alt="图13 支付成功"><div class="fig-cap">图13｜支付成功（实测）：付款完成，订单进入交付流程。</div></figure>
-
-付款完成后，订单状态随时回看：
-
-<figure><img src="/images/2026-12/dito/fig14-orders.webp" alt="图14 My Orders"><div class="fig-cap">图14｜My Orders（实测）：订单列表可随时回看——**后面万一二维码没收到，先来这里查交付状态，别急着重复下单**。同一个需求买两次，就是两个号、两份实名，退起来都麻烦。下单日期也在这页（Placed Order 23/11/26），后面核时间线就靠它。</div></figure>
+<figure><img src="/images/2026-12/dito/fig11-13-pay.webp" alt="图11-13 下单支付三连"><div class="fig-cap">图11-13｜下单支付三连（实测）：① 订单确认·选 WeChat Pay ② 微信支付·实付 ¥10.68 ③ 支付成功·进入交付流程</div></figure>
 
 ## 三、交付页：号码、二维码和三条须知 <a id="sec-deliver"></a>
 
-<figure><img src="/images/2026-12/dito/fig15-delivery.webp" alt="图15 交付页三条须知"><div class="fig-cap">图15｜交付页（实测）：付款完成后回到订单，eSIM 交付信息都在这页——**DITO 号码、安装二维码、ICCID**（图中全部打码）。比信息本身更重要的是页面那三条官方须知，逐条抄给你：</div></figure>
+付款完成后回到订单——订单列表可随时回看，**后面万一二维码没收到，先来这里查交付状态，别急着重复下单**，同一个需求买两次就是两个号、两份实名；下单日期也在这页（Placed Order 23/11/26），后面核时间线就靠它。eSIM 交付信息都在同一页——**DITO 号码、安装二维码、ICCID**（图中全部打码）。比信息本身更重要的是页面那三条官方须知，逐条抄给你：
+
+<figure><img src="/images/2026-12/dito/fig14-15-deliver.webp" alt="图14-15 订单与交付页两连"><div class="fig-cap">图14-15｜订单与交付页两连（实测）：① My Orders·订单列表与下单日期 ② 交付页·号码/二维码/ICCID 与三条官方须知</div></figure>
 
 1. **一年内不激活会过期**——买完别搁着，尽快走完安装和实名；
 2. **二维码仅限单次扫描，安装后即失效**——先备份再扫；扫之前确认相册里有原图；
@@ -124,15 +100,9 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 卡托路线：把 DITO 码写进 X7（四步）
 
-我的载体是 Xesim X7 蓝牙卡托——插在手机 SIM 卡槽里，用 Xesim App 通过蓝牙把 DITO 这张码写进卡。卡的开通、EID 关联这些**一次性开箱设置**不占本文篇幅，见 X7 篇[第四节](/p/xesim/#sec-link)；号码怎么装进去，全程实拍四步：
+我的载体是 Xesim X7 蓝牙卡托——插在手机 SIM 卡槽里，用 Xesim App 通过蓝牙把 DITO 这张码写进卡。卡的开通、EID 关联这些**一次性开箱设置**不占本文篇幅，见 X7 篇[第四节](/p/xesim/#sec-link)；号码怎么装进去，全程实拍四步：添加入口先备份再扫、识别约 30 秒保持前台亮屏、核对识别出 DITO 再点下载、下载完成开关拨 ON 走完 iOS 向导：
 
-<figure><img src="/images/2026-12/dito/fig15a-addentry.webp" alt="图15a X7 App 添加 eSIM 入口"><div class="fig-cap">图15a｜第 1 步·添加入口（实测）：Xesim App「管理 eSIM」页，先确认左上蓝牙「已连接」，点「添加 eSIM」——扫码/相册/手动输入/兑换码四个入口，拿图15 的 DITO 安装二维码选「扫码」或「相册」。**先备份再扫**，纪律来自上面三条须知。</div></figure>
-
-<figure><img src="/images/2026-12/dito/fig15b-recognizing.webp" alt="图15b 下载信息识别中"><div class="fig-cap">图15b｜第 2 步·识别（实测）：提交后进入「下载信息识别中」，预计 30 秒——**保持本页前台亮屏，别锁屏别切走**，App 要和卡保持蓝牙通信。</div></figure>
-
-<figure><img src="/images/2026-12/dito/fig15c-ditosim.webp" alt="图15c 识别结果确认为 DITO"><div class="fig-cap">图15c｜第 3 步·核对再下载（实测）：识别出的「当前 eSIM 信息」——供应商 **DITO**、ICCID（打码）。**确认识别出的是 DITO 再点下载**，扫错码这步就会露馅；下载约 1 分钟，Wi-Fi 在线、蓝牙别断。</div></figure>
-
-<figure><img src="/images/2026-12/dito/fig15d-enabled.webp" alt="图15d 启用完成 DITO 开关 ON"><div class="fig-cap">图15d｜第 4 步·启用（实测）：下载完成后 eSIM 列表出现 DITO_51566_004，开关拨 ON；iOS 会弹「添加蜂窝号码」向导，标签和数据选择照默认继续（每一步的长相见 X7 篇[第六节](/p/xesim/#sec-enable)）。开关 ON、向导走完，这个号就装进卡托了——回本篇第四节实名。</div></figure>
+<figure><img src="/images/2026-12/dito/fig15a-d-writecard.webp" alt="图15a-d 写卡四步四连"><div class="fig-cap">图15a-d｜写卡四步四连（实测）：① 添加入口·蓝牙已连 ② 识别·30 秒保持前台 ③ 核对·DITO/ICCID ④ 启用·开关 ON 走完向导</div></figure>
 
 装好、启用完，接下来才是 DITO 真正的门槛：实名。
 
@@ -142,23 +112,13 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 入口：从「inactive」弹窗进
 
-<figure><img src="/images/2026-12/dito/fig16-login.webp" alt="图16 SMS OTP 登录"><div class="fig-cap">图16｜登录页（实测）：打开 DITO App，输入你的 DITO 号码登录（本地格式 09xx 开头；页面带 +63 前缀的别重复输国家码）。</div></figure>
+打开 DITO App，输入你的 DITO 号码登录（本地格式 09xx 开头，页面带 +63 前缀的别重复输国家码）；登进去先弹出来的不是主页——「Your SIM card appears to be inactive」，**这不是出错，是新号还没实名的正常状态**，点「Register Now」进注册；注册入口这一步很轻：Register my DITO number，点 Proceed：
 
-登进去，先弹出来的不是主页：
+<figure><img src="/images/2026-12/dito/fig16-18-login.webp" alt="图16-18 实名入口三连"><div class="fig-cap">图16-18｜实名入口三连（实测）：① 登录页·09xx 本地格式 ② inactive 弹窗·未实名的正常状态 ③ 注册入口·点 Proceed</div></figure>
 
-<figure><img src="/images/2026-12/dito/fig17-inactive.webp" alt="图17 inactive 弹窗"><div class="fig-cap">图17｜inactive 弹窗（实测）：新号第一次登录大概率弹「Your SIM card appears to be inactive」——**这不是出错，是新号还没实名的正常状态**。点「Register Now」进注册。</div></figure>
+点 Proceed 进到注册主页，向导第一步先分身份类型——五个选项，定义都写在下面对应的小字里：Filipino Individual 是「住在菲律宾的菲律宾人」，Foreigner 分旅游签和非旅游签两个入口。我选的是第一个，理由和风险见下面这段：
 
-注册入口这一步很轻：
-
-<figure><img src="/images/2026-12/dito/fig18-register.webp" alt="图18 注册入口"><div class="fig-cap">图18｜注册入口（实测）：Register my DITO number，点 Proceed。</div></figure>
-
-点 Proceed 进到注册主页：
-
-<figure><img src="/images/2026-12/dito/fig19-simreg.webp" alt="图19 SIM Registration 主页"><div class="fig-cap">图19｜SIM Registration 向导（实测）：注册主页面，Start Registration 开始。</div></figure>
-
-向导第一步先分身份类型：
-
-<figure><img src="/images/2026-12/dito/fig20-idtype.webp" alt="图20 注册类型五选项"><div class="fig-cap">图20｜注册类型页（实测）：五个选项，定义都写在下面对应的小字里——Filipino Individual 是「住在菲律宾的菲律宾人」，Foreigner 分旅游签和非旅游签两个入口。我选的是第一个，理由和风险见下面这段。</div></figure>
+<figure><img src="/images/2026-12/dito/fig19-20-regentry.webp" alt="图19-20 注册入口两连"><div class="fig-cap">图19-20｜注册入口两连（实测）：① 向导主页·Start Registration ② 注册类型页·五选项按定义选</div></figure>
 
 这一步我如实交代：**我选的是第一个 Filipino Individual，系统没拦，护照和自拍也都过了。**
 
@@ -175,55 +135,35 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 验证号码与 OTP
 
-<figure><img src="/images/2026-12/dito/fig21-step1.webp" alt="图21 STEP 1 输号码"><div class="fig-cap">图21｜STEP 1 输号码（实测）：填自己的 DITO 号，点 Verify。</div></figure>
+向导 STEP 1 填自己的 DITO 号，点 Verify；OTP 是第一道坎——短信验证码发到这个号本身，**这里是我实测卡得最久的一步**：当时号码刚写进卡托、还没注册上网络，OTP 迟迟不到。解法按顺序：先确认 SIM 注册上网络（信号格有数了）→ 开关一次飞行模式踢它注册 → 再等——我的是延迟到达，不是没发。**验证码有效期不长，别连着点重发**，点太频反而被限流。延迟到达后验证一次通过，进证件环节：
 
-点 Verify 之后，OTP 就是第一道坎：
-
-<figure><img src="/images/2026-12/dito/fig22-otp.webp" alt="图22 OTP 验证（已打码）"><div class="fig-cap">图22｜OTP 验证（实测）：短信验证码发到这个号本身。**这里是我实测卡得最久的一步**：当时号码刚写进卡托、还没注册上网络，OTP 迟迟不到。解法按顺序：先确认 SIM 注册上网络（信号格有数了）→ 开关一次飞行模式踢它注册 → 再等——我的是延迟到达，不是没发。**验证码有效期不长，别连着点重发**，点太频反而被限流。</div></figure>
-
-延迟到达后，验证一次通过：
-
-<figure><img src="/images/2026-12/dito/fig23-numberok.webp" alt="图23 号码 Verified"><div class="fig-cap">图23｜号码 Verified（实测）：验证通过，进证件环节。</div></figure>
+<figure><img src="/images/2026-12/dito/fig21-23-otp.webp" alt="图21-23 OTP 验证三连"><div class="fig-cap">图21-23｜OTP 验证三连（实测）：① STEP 1·填号点 Verify ② OTP 延迟到达·别连点重发 ③ Verified·进证件环节</div></figure>
 
 卡托读者补一句**验证码从哪收**：OTP 短信到达在**手机自带的短信 App**——X7 是实体 SIM 形态插在卡槽里，蓝牙只负责写卡和管理，收短信不经过 Xesim App；写卡启用还没做的，这个号没有载体，OTP 等再久也不会来，先回[第三节](#sec-deliver)把卡托路线四步走完。第五节的账户短信（图29、图30）就是到达在短信 App 里的实拍，可以先看一眼心里有数。
 
 ### 护照与自拍
 
-<figure><img src="/images/2026-12/dito/fig24-idupload.webp" alt="图24 证件上传入口"><div class="fig-cap">图24｜证件上传入口（实测）：Select Type of ID 选 Passport，Upload your Passport 传护照资料页，Take a Selfie 完成本人自拍。拍摄要点：证件边缘拍完整、姓名证件号有效期清晰可读、避免反光；**自拍现场拍，别拿证件照代替**。</div></figure>
+证件上传入口：Select Type of ID 选 Passport，Upload your Passport 传护照资料页，Take a Selfie 完成本人自拍——拍摄要点：证件边缘拍完整、姓名证件号有效期清晰可读、避免反光，**自拍现场拍，别拿证件照代替**。传完页面显示两项都传完的状态（图中已打码），上传前拍清楚一点，识别错了后面还要手改；随后系统自动识别出一版资料——姓名、性别、生日和地址（图中已打码），**自动识别错的字符先改对再继续**，英文姓名以护照拼写为准：
 
-传完之后，页面长这样：
-
-<figure><img src="/images/2026-12/dito/fig25-uploaded.webp" alt="图25 护照自拍已上传"><div class="fig-cap">图25｜护照与自拍已上传（实测）：两项都传完的状态（图中已打码）。上传前拍清楚一点，识别错了后面还要手改。</div></figure>
-
-传完之后，系统自动识别出一版资料：
-
-<figure><img src="/images/2026-12/dito/fig26-profile.webp" alt="图26 资料核对"><div class="fig-cap">图26｜资料核对（实测）：系统自动识别出姓名、性别、生日和地址（图中已打码）——**自动识别错的字符先改对再继续**，英文姓名以护照拼写为准。</div></figure>
+<figure><img src="/images/2026-12/dito/fig24-26-upload.webp" alt="图24-26 证件上传三连"><div class="fig-cap">图24-26｜证件上传三连（实测）：① 上传入口·Passport + Selfie ② 护照与自拍已上传 ③ 资料核对·识别错误先改再继续</div></figure>
 
 ### 地址与提交
 
 地址是实名环节最容易卡的一页：字段是 Floor/Unit No.、Bldg. Name/Village Name、`Region, Province, City, and Barangay`（一个组合下拉，逐层选下去）、Postal Code，看着不多，**难在 Barangay 是菲律宾的基层行政区，不能拿省名市名凑数**。我的做法：把表单字段发给 AI（ChatGPT / Claude 都行），让它按「Floor/Unit → Bldg. Name → Barangay → City → Province → Region → Postal」的层级现生成一套地址——我实测这套表单能过。也有现成的第三方地址生成工具（如 [address.333186.xyz](https://address.333186.xyz/)）可选；不管哪条路来的地址，真实性自己斟酌。Region→Province→City 一层层展开选、邮编跟所选地址对应，拿不准就发我，我帮你对着官方口径看。
 
-自动识别错的改对，剩下的就是确认条款：
+自动识别错的改对，剩下的就是确认条款和提交：条款确认页把 RA 11934 注册条款逐条勾完——菲律宾 SIM 注册法的依据就在这页原文里；提交成功页出现「SIM Card Registration has been completed!」——**这页的 Registration Number 单独记下来**（图中已打码），后面查进度、找客服都用得上，底部 `Login to My Account` 直接进账户：
 
-<figure><img src="/images/2026-12/dito/fig27-terms.webp" alt="图27 条款确认页"><div class="fig-cap">图27｜条款确认页（实测）：提交前最后一页，RA 11934 注册条款逐条确认——菲律宾 SIM 注册法的依据就在这页原文里。</div></figure>
-
-逐条勾完提交，成功页长这样：
-
-<figure><img src="/images/2026-12/dito/fig28-done.webp" alt="图28 注册完成页"><div class="fig-cap">图28｜注册完成（实测）：页面出现「SIM Card Registration has been completed!」——实名提交成功。**这页的 Registration Number 单独记下来**（图中已打码），后面查进度、找客服都用得上；底部 `Login to My Account` 直接进账户。</div></figure>
+<figure><img src="/images/2026-12/dito/fig27-28-submit.webp" alt="图27-28 条款与提交两连"><div class="fig-cap">图27-28｜条款与提交两连（实测）：① 条款确认页·RA 11934 逐条勾选 ② 注册完成·记下 Registration Number</div></figure>
 
 注册提交完，等的是短信——同一批到达的还有这组通知：
 
 ## 五、等短信：账户开通与临时密码 <a id="sec-sms"></a>
 
-实名提交完不是马上能用——账户开通和短信下发有个队列，我实测从提交到短信全量到达**不到半小时**。这段时间别慌、别重复提交，等就是了。
+实名提交完不是马上能用——账户开通和短信下发有个队列，我实测从提交到短信全量到达**不到半小时**。这段时间别慌、别重复提交，等就是了。两条短信的原文都值得看一眼：初始密码短信带 Initial password 和「Your DITO # xxx is now active!」激活确认；注册与激活通知里写着两个 OTP 3 分钟内有效、套餐激活 LEVEL-UP 99（图29-30）：
 
-<figure><img src="/images/2026-12/dito/fig29-passwordsms.webp" alt="图29 初始密码短信"><div class="fig-cap">图29｜初始密码短信（实测）：DITO 发来的账户短信里有 Initial password（图中已打码）——**用它走「Sign In with Password」登录，完全绕开再收一条 OTP**。同一张截图里还有「Your DITO # xxx is now active!」，号码激活的官方原文，见着它才算彻底落地。登录后 App 会提示改密码，按提示设一个自己的。</div></figure>
+<figure><img src="/images/2026-12/dito/fig29-30-sms.webp" alt="图29-30 账户短信两连"><div class="fig-cap">图29-30｜账户短信两连（实测）：① 初始密码短信 ② 注册与激活通知</div></figure>
 
-密码之外，同一批短信里还有这组官方原文：
-
-<figure><img src="/images/2026-12/dito/fig30-notices.webp" alt="图30 注册激活通知"><div class="fig-cap">图30｜注册与激活通知（实测）：同一时刻的另一屏——两个 OTP（写明 3 分钟内有效）、注册成功、套餐激活通知（LEVEL-UP 99，promo 有效期到 2026-12-23）。这几条一起说明短信通道本身是通的：**OTP 不是没发，是延迟到了**——卡点在漫游没开、号码还没注册上网络。</div></figure>
-
-拿着初始密码走密码登录：
+拿着初始密码走密码登录——**用它走「Sign In with Password」，完全绕开再收一条 OTP**；登录后 App 会提示改密码，按提示设一个自己的：
 
 <figure><img src="/images/2026-12/dito/fig31-pwlogin.webp" alt="图31 密码登录"><div class="fig-cap">图31｜密码登录页（实测）：Sign In with Password 入口在这，输入号码+初始密码登录成功。</div></figure>
 
@@ -231,15 +171,13 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ## 六、漫游与信号：横幅亮了不等于能用 <a id="sec-roam"></a>
 
-<figure><img src="/images/2026-12/dito/fig32-homezero.webp" alt="图32 首页充值前 ₱0.00"><div class="fig-cap">图32｜App 首页（实测）：登录后首页信息全齐——数据环 11GB（套餐 9GB + 登录 bonus 2GB）、Load 余额 ₱0.00（还没充）、`Valid until Dec 08, 2027`。这一页是**充值前**的状态，和图38 的到账页对照着看。</div></figure>
+登录后先看一眼首页——数据环 11GB（套餐 9GB + 登录 bonus 2GB）、Load 余额 ₱0.00（还没充）、`Valid until Dec 08, 2027`，信息全齐。这一页是**充值前**的状态，和图38 的到账页对照着看。
 
-漫游这件事，官方规则原文先看：
+漫游这件事，官方规则原文先看，四条各自有用：第一条 **Prepaid 用户需 ≥₱1 余额**；第二条**漫游要提前至少 1 小时激活**——是个坑，现开要等生效，急着收码的提前开；第三条**激活后收短信 FREE**——就是「这个号在国内收码不花钱」的官方依据；第四条**上网要在 DITO 侧订漫游流量包（promo）**——正面坐实了「收码行、上网不行」：本地套餐的流量漫游用不了，想漫游上网得另订 promo（第八节的白屏实测有官方出处了）。
 
-<figure><img src="/images/2026-12/dito/fig33-roamingrules.webp" alt="图33 漫游规则四条"><div class="fig-cap">图33｜漫游规则原文（实测）：DITO Roaming 的 Activation 页，官方规则原文四条——**Prepaid 用户需 ≥₱1 余额、漫游要提前至少 1 小时激活、激活后收短信 FREE、上网要在 DITO 侧订漫游流量包（promo）**。第三条就是「这个号在国内收码不花钱」的官方依据；第四条正面坐实了「收码行、上网不行」：本地套餐的流量漫游用不了，想漫游上网得另订 promo（第八节的白屏实测有官方出处了）；第二条是个坑：现开漫游要等生效，急着收码的提前开。</div></figure>
+开完漫游，首页会挂横幅。**横幅亮了只代表账户侧开关开了，不代表手机注册上网络了**——这是官方 FAQ 点名澄清的事。反过来也成立：我 OTP 卡在 17:32，那时候漫游根本还没开（18:31 才开），所以那半小时收不到码，原因很清楚（图32-34）：
 
-开完漫游，首页会挂横幅：
-
-<figure><img src="/images/2026-12/dito/fig34-roamingon.webp" alt="图34 ROAMING IS ON 横幅"><div class="fig-cap">图34｜ROAMING IS ON 横幅（实测）：漫游开启后首页挂横幅。**横幅亮了只代表账户侧开关开了，不代表手机注册上网络了**——这是官方 FAQ 点名澄清的事。反过来也成立：我 OTP 卡在 17:32，那时候漫游根本还没开（18:31 才开），所以那半小时收不到码，原因很清楚。</div></figure>
+<figure><img src="/images/2026-12/dito/fig32-34-roam.webp" alt="图32-34 漫游准备三连"><div class="fig-cap">图32-34｜漫游准备三连（实测）：① App 首页·充值前 ② 漫游规则原文·四条 ③ ROAMING IS ON 横幅</div></figure>
 
 信号层面的排障归手机侧：开关飞行模式、线路关开、网络选择里手动固定运营商，具体步骤和截图在[《代理连上了还是用不了：排查表分清 DNS、时区、指纹、风控（2026 版）》](/p/net-faq/)和 X7 篇第七节都有，不重复。一句话判据：**「设置 → 蜂窝网络」里这条线路挂上了运营商网络（国内显示漫游伙伴），才算真的通了。**
 
@@ -247,19 +185,9 @@ DITO Telecommunity 是菲律宾的持牌电信运营商（不是虚拟号商）�
 
 ### 充值
 
-<figure><img src="/images/2026-12/dito/fig35-paymethods.webp" alt="图35 充值支付方式"><div class="fig-cap">图35｜选支付方式（实测）：充值金额 ₱50 已定，这一页选怎么付——App 内充值标了 **3% off**（-₱1.50），应付 ₱48.50。支付方式一共七个：GCash、Card、Maya、GrabPay、WeChat Pay、ShopeePay、DITO Points，我走微信。</div></figure>
+充值金额 ₱50 已定，选怎么付——App 内充值标了 **3% off**（-₱1.50），应付 ₱48.50，支付方式一共七个：GCash、Card、Maya、GrabPay、WeChat Pay、ShopeePay、DITO Points，我走微信；实付 ¥5.16（₱50 档，汇率口径，最低 ₱5 起也可自定义金额）；付款成功的凭证——订单完成，交易参考号（Ref#）已打码，交易日期 `Dec 08, 2026, 06:35PM`，这笔钱确实到了 DITO 账上；到账后的首页一目了然——Load 显示 ₱50.00，`Valid until Dec 08, 2027`。有一件事我没查清：充值前那一页（图32，Load 还是 ₱0.00）显示的也是同一个日期，所以这个「一年」到底是不是这笔充值带来的，我给不出结论——**以你 App 里显示的 Valid until 为准，规则会变，别拿我这天的截图当长期承诺**：
 
-选好方式就付款：
-
-<figure><img src="/images/2026-12/dito/fig36-wechattopup.webp" alt="图36 微信充值 ¥5.16"><div class="fig-cap">图36｜微信支付（实测）：实付 ¥5.16（₱50 档，汇率口径）。最低 ₱5 起，也可自定义金额。</div></figure>
-
-付款成功的凭证：
-
-<figure><img src="/images/2026-12/dito/fig37-topupdone.webp" alt="图37 充值成功"><div class="fig-cap">图37｜充值成功（实测）：订单完成，交易参考号（Ref#）已打码，交易日期 `Dec 08, 2026, 06:35PM`——这笔钱确实到了 DITO 账上。</div></figure>
-
-到账后的首页一目了然：
-
-<figure><img src="/images/2026-12/dito/fig38-balance.webp" alt="图38 余额到账 ₱50"><div class="fig-cap">图38｜余额到账（实测）：充值后首页 Load 显示 ₱50.00，`Valid until Dec 08, 2027`。有一件事我没查清：充值前那一页（图32，Load 还是 ₱0.00）显示的也是同一个日期，所以这个「一年」到底是不是这笔充值带来的，我给不出结论——**以你 App 里显示的 Valid until 为准，规则会变，别拿我这天的截图当长期承诺**。</div></figure>
+<figure><img src="/images/2026-12/dito/fig35-38-topup.webp" alt="图35-38 充值四连"><div class="fig-cap">图35-38｜充值四连（实测）：① 选支付方式·3% off ② 微信支付·¥5.16 ③ 充值成功·Ref# 打码 ④ 到账·Load ₱50.00</div></figure>
 
 ### 保号规则（✓官方条款）
 

@@ -27,7 +27,7 @@ description: Saily 美国号码办理实测：包年 $6.99（约 ¥50）拿下 +
 ## 先看三个数
 
 - **$6.99**——一次性拿下一年期 +1 号（包年 $11.99 − 优惠码 $5.00；Roogoo 卡实际扣款 $7.06 含 $0.07 交易费），此后 $11.99/年 自动续订；
-- **约 2 分钟**——iDenfy 身份验证，中国身份证可选、护照也可以（图23~28）；
+- **约 2 分钟**——iDenfy 身份验证，中国身份证可选、护照也可以（图23~26）；
 - **分钟级**——Telegram 验证码当场到（对比乌龟卡「最长 72 小时启用」的官方口径，图49~51）。
 
 三个数都 ✅ 实测。它是「美国服务收码」的最低门槛路线，成本比养一个实体美国号低一个量级；更多「你可能关心」的细账，正文和 FAQ 接得住。
@@ -40,7 +40,7 @@ Saily 是 Nord Security 旗下的旅行 eSIM 品牌——就是做 NordVPN 的�
 
 ## 二、下单：网页端买号码
 
-我的购买路径是**电脑网页端**（手机 App 里同样能买，按你顺手的来）。**动手前，手上要有这几样**：①**外区 Apple ID**——装 App 用（图14），国区能不能装 ⚠️ 未测；②**一张能付美元的卡**——虚拟卡即可，我用 Roogoo 卡实付通过（图11~13）；③**一个代理节点**——只在 Google 授权登录那一步用（图19），登录后就关；④**国行机备一张 Xesim X7 卡托**（原生 eSIM 无锁机不用这项）。缺哪样先补哪样，再往下走。
+我的购买路径是**电脑网页端**（手机 App 里同样能买，按你顺手的来）。**动手前，手上要有这几样**：①**外区 Apple ID**——装 App 用（图14），国区能不能装 ⚠️ 未测，还没有外区 ID 的先跟着[《美区/外区 Apple ID 注册教程》](/p/appleid/)注册一个（+86 全程能收码）；②**一张能付美元的卡**——虚拟卡即可，我用 Roogoo 卡实付通过（图11~13）；③**一个代理节点**——只在 Google 授权登录那一步用（图18），登录后就关；④**国行机备一张 Xesim X7 卡托**（原生 eSIM 无锁机不用这项）。缺哪样先补哪样，再往下走。
 
 ### 打开官网：从号码产品页进
 
@@ -48,29 +48,29 @@ Saily 是 Nord Security 旗下的旅行 eSIM 品牌——就是做 NordVPN 的�
 
 <figure><img src="/images/2026-12/saily/fig01-officialsite.webp" alt="图1 Saily 官网首页"><div class="fig-cap">图1｜Saily 官网首页（实测）：「经济实惠，适合国际旅行的 eSIM 流量」，开发团队标注 NordVPN——品牌的来路一眼可见，不是无名小站。</div></figure>
 
-首页确认完来路，产品入口在顶部菜单里：
+首页确认完来路，产品入口在顶部菜单里——「电话号码——使用美国电话号码拨打电话、发送短信并接听来电」单独占一栏，和「超级套餐」「商务 eSIM」并列，号码是独立订阅，不搭在流量套餐里卖（图2）：
 
-<figure><img src="/images/2026-12/saily/fig02-productmenu.webp" alt="图2 官网产品菜单"><div class="fig-cap">图2｜官网产品菜单（实测）：「电话号码——使用美国电话号码拨打电话、发送短信并接听来电」单独占一栏，和「超级套餐」「商务 eSIM」并列——号码是独立订阅，不搭在流量套餐里卖。</div></figure>
+<figure><img src="/images/2026-12/saily/fig02-productmenu.webp" alt="图2 官网产品菜单"><div class="fig-cap">图2｜官网产品菜单（实测）：「电话号码」独立成栏·与超级套餐/商务 eSIM 并列</div></figure>
 
-点进去，就是号码产品页：
+点进去，就是号码产品页——「一个号码，全球畅通」，起价 US$0.99/月，「获取电话号码」「设备兼容性」两个按钮；下方提示「购买后，需要在 Saily 应用中进行身份验证」，实名门槛官网就写明了，不藏（图3）：
 
-<figure><img src="/images/2026-12/saily/fig03-numberpage.webp" alt="图3 号码产品页"><div class="fig-cap">图3｜号码产品页（实测）：「一个号码，全球畅通」，起价 US$0.99/月；「获取电话号码」「设备兼容性」两个按钮；下方提示「购买后，需要在 Saily 应用中进行身份验证」——实名门槛官网就写明了，不藏。</div></figure>
+<figure><img src="/images/2026-12/saily/fig03-numberpage.webp" alt="图3 号码产品页"><div class="fig-cap">图3｜号码产品页（实测）：起价 US$0.99/月·购买后需 App 内身份验证</div></figure>
 
 ### 选套餐：先认清价格这件事
 
-点「获取电话号码」进套餐弹窗，三档并列（图4）：**包年**——每月 US$0.99、每年 US$11.99，标「立省 49%」；**包季**——每月 US$1.66、每季 US$4.99，立省 16%；**包月**——每月 US$1.99。我选了包年：号码这种长期持有的东西，年付摊到每月不到 ¥6，但前提是你认这个平台能活一年——拿不准的先包月试。弹窗底部还有「只获取号码」按钮——本篇路线就是它：不带任何通话/短信加量包，纯号。
+点「获取电话号码」进套餐弹窗，三档并列（图4）：**包年**——每月 US$0.99、每年 US$11.99，标「立省 49%」；**包季**——每月 US$1.66、每季 US$4.99，立省 16%；**包月**——每月 US$1.99。我选了包年：号码这种长期持有的东西，年付摊到每月不到 ¥6，但前提是你认这个平台能活一年——拿不准的先包月试。弹窗底部还有「只获取号码」按钮——本篇路线就是它：不带任何通话/短信加量包，纯号。每档都带「3% Saily 抵用金」角标；弹窗下方官方条款原文「订阅将自动续订，直至您取消。只要您续订，您的号码将保持不变」——自动续费的官方出处就在这（图4）：
 
-<figure><img src="/images/2026-12/saily/fig04-plans.webp" alt="图4 套餐选择弹窗"><div class="fig-cap">图4｜套餐选择弹窗（实测）：心动优选包年 $11.99/年（立省49%）、包季 $4.99、包月 $1.99 三档同屏，每档带「3% Saily 抵用金」角标；下方官方条款原文「订阅将自动续订，直至您取消。只要您续订，您的号码将保持不变」——自动续费的官方出处就在这。</div></figure>
+<figure><img src="/images/2026-12/saily/fig04-plans.webp" alt="图4 套餐选择弹窗"><div class="fig-cap">图4｜套餐选择弹窗（实测）：包年 $11.99/包季 $4.99/包月 $1.99 三档同屏</div></figure>
 
 ### 账单与优惠码：$6.99 逐行看
 
-付款页右侧是订单汇总（图5），每一行都对得上：电话号码订阅、类型「电话号码」、续订「包年」、纳税国家/地区「中国」、小计 US$11.99、**优惠券 XIEXIAOER −US$5.00**、今日总计 **US$6.99**、下一次收费 US$11.99/年；下面还有一行「Saily 抵用金 +US$0.21」——3% 返点，下单后进你自己的抵用金账户，和优惠码是两笔账。优惠码在「有优惠码？」一栏展开填入，填完**盯着明细看**：**出现 −US$5.00 才算码生效**，没出现减免就是码没吃上，别硬付款。
+我用的是[《Roogoo 乐享卡 0 开卡费，美国 Visa 虚拟卡完整申请教程（2026 版）》](/p/roogoo/)的虚拟卡（Visa），付款页右侧是订单汇总（图5），每一行都对得上：电话号码订阅、类型「电话号码」、续订「包年」、纳税国家/地区「中国」、小计 US$11.99、**优惠券 XIEXIAOER −US$5.00**、今日总计 **US$6.99**、下一次收费 US$11.99/年；下面还有一行「Saily 抵用金 +US$0.21」——3% 返点，下单后进你自己的抵用金账户，和优惠码是两笔账。优惠码在「有优惠码？」一栏展开填入，填完**盯着明细看**：**出现 −US$5.00 才算码生效**，没出现减免就是码没吃上，别硬付款。**判读：下次收费回到 US$11.99，$5 是首单优惠，续费价不吃码**（图5）：
 
-<figure><img src="/images/2026-12/saily/fig05-checkout.webp" alt="图5 付款页与订单汇总"><div class="fig-cap">图5｜付款页与订单汇总（实测）：小计 $11.99、优惠券 XIEXIAOER −$5.00、今日总计 $6.99、下一次收费 $11.99/年、抵用金 +$0.21——$6.99 的每一行都有出处。判读：下次收费回到 $11.99，$5 是首单优惠，续费价不吃码。</div></figure>
+<figure><img src="/images/2026-12/saily/fig05-checkout.webp" alt="图5 付款页与订单汇总"><div class="fig-cap">图5｜付款页与订单汇总（实测）：小计 $11.99·码 −$5.00·总计 $6.99·抵用金 +$0.21</div></figure>
 
-你省的 $5、我得的 $5，是平台分配页写明的双向数字：
+你省的 $5、我得的 $5，是平台分配页写明的双向数字——官方原文「每次推荐可获得 US$5，您的粉丝也能获得 US$5!」：买家 $5、推荐 $5，平台规则钉死，不玩模糊（图6）：
 
-<figure><img src="/images/2026-12/saily/fig06-referral.webp" alt="图6 返佣分配页"><div class="fig-cap">图6｜返佣分配页（实测）：平台推荐码设置页，官方原文「每次推荐可获得 US$5，您的粉丝也能获得 US$5!」——你结账立减的 $5.00 就是这页写明的双向数字：买家 $5、推荐 $5，平台规则钉死，不玩模糊。</div></figure>
+<figure><img src="/images/2026-12/saily/fig06-referral.webp" alt="图6 返佣分配页"><div class="fig-cap">图6｜返佣分配页（实测）：买家立减 $5·推荐返 $5·官方原文</div></figure>
 
 付款方式支持信用卡/借记卡、Google Pay、Apple Pay（图5 左侧）。我用的是[《Roogoo 乐享卡 0 开卡费，美国 Visa 虚拟卡完整申请教程（2026 版）》](/p/roogoo/)的虚拟卡（Visa），卡信息填完点继续，弹出「订单确认中」（图7）——这一步别关页面。
 
@@ -84,118 +84,65 @@ Saily 是 Nord Security 旗下的旅行 eSIM 品牌——就是做 NordVPN 的�
 
 跳转过去，验证页长这样：
 
-<figure><img src="/images/2026-12/saily/fig09-3dsverify.webp" alt="图9 3D Secure 验证页"><div class="fig-cap">图9｜3D Secure 验证页（实测）：「You are paying merchant SSSAILY the amount of $ 6.99 on 12/10/2026」，安全码发往注册邮箱，CONFIRM 确认——金额、商户、日期三要素在这里能对最后一遍账。</div></figure>
+<figure><img src="/images/2026-12/saily/fig09-3dsverify.webp" alt="图9 3D Secure 验证页"><div class="fig-cap">图9｜3D Secure 验证页（实测）：金额/商户/日期三要素·安全码发注册邮箱·CONFIRM 确认</div></figure>
 
 填码确认，回到处理订单状态：
 
 <figure><img src="/images/2026-12/saily/fig10-processing.webp" alt="图10 正在处理订单"><div class="fig-cap">图10｜正在处理订单（实测）：验证通过后回到「正在处理订单…请不要关闭此页面」。</div></figure>
 
-扣款核对两份凭证互证（图11、图13）：Roogoo 卡 App 消费明细 6.99 USD + 交易费 0.07 USD = 扣款 7.06 USD，支付邮件向商户 SS.SAILY^SAILYNUMBE（USA）支付 7.06 USD，金额一致、时间也对得上——App 明细 13:49:09（本机时区），邮件 05:49:10（UTC+0），换算成北京时间 13:49:10，秒级互证——**实际扣款比订单多的 $0.07 是卡端交易费，不是 Saily 收的**。订单端（图12）显示成功：「您的订单已成功」，电话号码 包年订阅 US$6.99；「接下来的事项」三步：下载应用 → 设置您的 eSIM → 验证您的身份——后面几节就按这三件走。
+订单端（图12）显示成功：「您的订单已成功」，电话号码 包年订阅 US$6.99；「接下来的事项」三步：下载应用 → 设置您的 eSIM → 验证您的身份——后面几节就按这三件走：
 
-<figure><img src="/images/2026-12/saily/fig11-roogoodetail.webp" alt="图11 Roogoo 卡消费明细"><div class="fig-cap">图11｜Roogoo 卡消费明细（实测）：消费 6.99 USD、交易费 0.07 USD、扣款合计 7.06 USD、交易后余额 10.58 USD、商户 SS.SAILY* SAILYNUMBE——卡端账单与订单页 $6.99 对上，差的一笔是卡费。</div></figure>
+<figure><img src="/images/2026-12/saily/fig12-ordersuccess.webp" alt="图12 订单成功页"><div class="fig-cap">图12｜订单成功页（实测）：「您的订单已成功」·包年订阅 US$6.99·后续三步指引</div></figure>
 
-订单端的结果同屏核对：
+扣款核对两份凭证互证（图11、图13）：Roogoo 卡 App 消费明细 6.99 USD + 交易费 0.07 USD = 扣款 7.06 USD，支付邮件向商户 SS.SAILY^SAILYNUMBE（USA）支付 7.06 USD，金额一致、时间也对得上——App 明细 13:49:09（本机时区），邮件 05:49:10（UTC+0），换算成北京时间 13:49:10，秒级互证——**实际扣款比订单多的 $0.07 是卡端交易费，不是 Saily 收的**（图11-13）：
 
-<figure><img src="/images/2026-12/saily/fig12-ordersuccess.webp" alt="图12 订单成功页"><div class="fig-cap">图12｜订单成功页（实测）：「您的订单已成功」，电话号码 包年订阅 US$6.99、下一次收费 US$11.99/年；「接下来的事项」三步：下载应用 → 设置您的 eSIM → 验证您的身份——后面几节就按这三步走。</div></figure>
-
-第三方凭证再证一遍——Roogoo 的支付邮件：
-
-<figure><img src="/images/2026-12/saily/fig13-roogoopaymail.webp" alt="图13 Roogoo 支付邮件"><div class="fig-cap">图13｜Roogoo 支付邮件（实测）：尾号 *6719 卡片 2026-12-10 05:49:10（UTC+0，即北京时间 13:49:10）向商户 SS.SAILY^SAILYNUMBE（USA）支付 7.06 USD——第三方扣款凭证，与图11 互证。</div></figure>
+<figure><img src="/images/2026-12/saily/fig11-13-pair.webp" alt="图11-13 扣款凭证两连：Roogoo 消费明细、Roogoo 支付邮件"><div class="fig-cap">图11-13｜扣款凭证两连（实测）：① Roogoo 消费明细·7.06 USD ② Roogoo 支付邮件·7.06 USD·秒级互证</div></figure>
 
 ## 三、装 App 与登录
 
 ### 外区 Apple ID 与首启
 
-App Store 搜「saily」，认准开发者 Nordvpn S.A. 的「Saily：旅行用 eSIM」安装（图14）。**我是用外区 Apple ID 装的**——国区能不能搜到我没测，不想赌的直接切外区账号，装完切回来不影响使用。
+App Store 搜「saily」，认准开发者 Nordvpn S.A. 的「Saily：旅行用 eSIM」安装——评分 1.5 万，点安装；**我是用外区 Apple ID 装的**，国区能不能搜到我没测，不想赌的直接切外区账号——还没有外区 ID 的，注册到绑卡全流程见[《美区/外区 Apple ID 注册教程》](/p/appleid/)，装完切回来不影响使用。装完第一次打开，先过两个弹窗：iOS 问「允许"Saily"使用无线数据?」——选「无线局域网与蜂窝网络」（顶部「未联网」红条就是权限没给的状态，拍脏不拍好），选了「不允许」App 会卡在未联网；然后是隐私同意页，接受或自定义。进首页能看到旅行流量的卖场（美国套餐起价 $3.99），这是它家主线；我们要的电话号码要从「抵用金」和账户体系里走登录：
 
-<figure><img src="/images/2026-12/saily/fig14-appstore.webp" alt="图14 App Store 搜索页"><div class="fig-cap">图14｜App Store 搜索页（实测）：「Saily：旅行用 eSIM」、开发者 Nordvpn S.A.、评分 1.5 万，点安装——外区 Apple ID 下载。</div></figure>
-
-装完第一次打开，先过两个弹窗（图15~图16）：iOS 问「允许"Saily"使用无线数据?」——选「无线局域网与蜂窝网络」，选了「不允许」App 会卡在未联网；然后是隐私同意页，接受或自定义。进首页能看到旅行流量的卖场（美国套餐起价 $3.99），这是它家主线；我们要的电话号码要从「抵用金」和账户体系里走登录（图17）。
-
-<div class="fig-row">
-  <figure><img src="/images/2026-12/saily/fig15-networkperm.webp" alt="图15 联网权限弹窗"><div class="fig-cap">图15｜联网权限弹窗（实测）：「允许"Saily"使用无线数据?」三个选项——选「无线局域网与蜂窝网络」；顶部「未联网」红条就是权限没给的状态（拍脏不拍好）。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig16-privacy.webp" alt="图16 隐私同意页"><div class="fig-cap">图16｜隐私同意页（实测）：「我们重视您的隐私」，接受/拒绝/自定义三选。</div></figure>
-</div>
-
-两个弹窗过完进首页：
-
-<figure><img src="/images/2026-12/saily/fig17-home.webp" alt="图17 App 首页·未登录态"><div class="fig-cap">图17｜App 首页·未登录态（实测）：「计划去哪里呢?」目的地卖场，美国套餐起价 US$3.99；底部 tab：主页/抵用金/帮助/配置文件；右上「登录」入口。</div></figure>
+<figure><img src="/images/2026-12/saily/fig14-17-install.webp" alt="图14-17 装 App 四连"><div class="fig-cap">图14-17｜装 App 四连（实测）：① App Store·认准 Nordvpn S.A. ② 联网权限弹窗·选无线局域网与蜂窝网络 ③ 隐私同意页 ④ App 首页·未登录态、右上「登录」入口</div></figure>
 
 ### Google 授权：挂一次代理，登录后就关
 
-登录页三选：Google/Apple/Microsoft（图18）。我用 Google——这一步是国内环境唯一走不通的地方：**Google 账号授权（accounts.google.com）直连访问不了，需要挂代理**。
+登录页三选：Google/Apple/Microsoft——「注册或登录，以访问您的 eSIM」，下方带条款提示原文。我用 Google——这一步是国内环境唯一走不通的地方：**Google 账号授权（accounts.google.com）直连访问不了，需要挂代理**。这一步我开的是小火箭代理，订阅里备着美国「专属纯净静态住宅 IP」线路（延迟 155~158ms，顶部 VPN 角标）——Google 授权登录这一步用的网络环境，登录完成后即关闭：
 
-<figure><img src="/images/2026-12/saily/fig18-login.webp" alt="图18 登录页"><div class="fig-cap">图18｜登录页（实测）：「注册或登录，以访问您的 eSIM」，通过 Google/Apple/Microsoft 继续三个入口；下方条款提示原文。</div></figure>
+<figure><img src="/images/2026-12/saily/fig18-proxy.webp" alt="图18 小火箭代理"><div class="fig-cap">图18｜小火箭代理（实测）：美国「专属纯净静态住宅 IP」·延迟 155~158ms·顶部 VPN 角标</div></figure>
 
-这一步我开的是小火箭代理（图19），订阅里备着美国「专属纯净静态住宅 IP」线路（延迟 155~158ms）。为什么登录授权这种敏感操作建议配住宅档、以及日常看剧和做账号分别该怎么配预算，站内两篇专门写过：[《看剧、刷视频、查资料：日常访问海外网站，不订 AI，三档预算哪档够用（2026 版）》](/p/budget/)管你花多少钱订，[《独享 IP 不等于住宅 IP：要订 AI、做账号，一张对照表别买错档（2026 版）》](/p/ip-type/)管你订的「独享」「住宅」到底是不是住宅——登录 Google、过 iDenfy 这类有风控的服务，出口档位值得讲究一点。**配置客户端本身的完整教程在[《Clash、小火箭（Shadowrocket）、v2rayNG 配置教程：安卓、iPhone、Win、Mac四端图文（2026 版）》](/p/net-setup/)，这里不重复。**
+为什么登录授权这种敏感操作建议配住宅档、以及日常看剧和做账号分别该怎么配预算，站内两篇专门写过：[《看剧、刷视频、查资料：日常访问海外网站，不订 AI，三档预算哪档够用（2026 版）》](/p/budget/)管你花多少钱订，[《独享 IP 不等于住宅 IP：要订 AI、做账号，一张对照表别买错档（2026 版）》](/p/ip-type/)管你订的「独享」「住宅」到底是不是住宅——登录 Google、过 iDenfy 这类有风控的服务，出口档位值得讲究一点。**配置客户端本身的完整教程在[《Clash、小火箭（Shadowrocket）、v2rayNG 配置教程：安卓、iPhone、Win、Mac四端图文（2026 版）》](/p/net-setup/)，这里不重复。**
 
-<figure><img src="/images/2026-12/saily/fig19-proxy.webp" alt="图19 代理节点页"><div class="fig-cap">图19｜代理节点页（实测）：小火箭代理开启（顶部 VPN 角标），订阅组里的美国「专属纯净静态住宅 IP」线路延迟 155~158ms——Google 授权登录这一步用的网络环境，登录完成后即关闭。</div></figure>
+授权链四屏：登录页（Google/Apple/Microsoft 三选）点「通过 Google 继续」→ Google 选择账号 → reCAPTCHA 人机验证 → 登录完成，落「验证您的身份」入口页——实名验证的入口，下一节就从这进。**挂了代理还多了道 reCAPTCHA，这是代理出口 IP 的额外验证**，照做过掉就行：
 
-授权链三张（图20~图22）：iOS 系统弹窗「"Saily"想要使用 accounts.google.com 登录」→ Google 选择账号 → reCAPTCHA 人机验证。**挂了代理还多了道 reCAPTCHA，这是代理出口 IP 的额外验证**，照做过掉就行。
-
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-12/saily/fig20-systemauth.webp" alt="图20 系统授权弹窗"><div class="fig-cap">图20｜系统授权弹窗（实测）：「"Saily"想要使用"accounts.google.com"登录」——取消/继续。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig21-googleaccount.webp" alt="图21 Google 选择账号"><div class="fig-cap">图21｜Google 选择账号（实测）：继续前往 Saily，选账号授权。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig22-recaptcha.webp" alt="图22 reCAPTCHA 人机验证"><div class="fig-cap">图22｜reCAPTCHA 人机验证（实测）：「验证身份——进行人机身份验证」已通过——代理出口下 Google 的额外验证关，做了一遍就过。</div></figure>
-</div>
+<figure><img src="/images/2026-12/saily/fig19-22-auth.webp" alt="图19-22 授权链四连"><div class="fig-cap">图19-22｜授权链四连（实测）：① 登录页·Google/Apple/Microsoft 三选 ② Google 选择账号 ③ reCAPTCHA 人机验证·已通过 ④ 「验证您的身份」入口页</div></figure>
 
 **登录完成，代理就可以关了。** 我后面所有操作——身份验证、号码分配、写卡、收码——全部国内直连，没再开过代理。App 里那条官方黄条（图29）说的访问限制，我的实测版本是登录后直连可用；你若撞上打不开的页面，再按黄条口径处理。
 
 ## 四、身份验证：中国身份证可选，约两分钟过
 
-登录后点「验证您的身份」（图23），进入 iDenfy 验证流程——第三方身份验证服务商，App 内数据保护页写明四条：安全&加密、有限访问、从不出售或共享、仅用于验证（图24）。
+登录后点「验证您的身份」进入 iDenfy 验证流程——第三方身份验证服务商：入口页写明「验证您的身份以使用电话号码——这有助于防止身份盗用和欺诈」（入口页截图见图19-22④），下方「探索流量套餐」可以跳过稍后再验；验证前，iDenfy 的数据保护页先给你交底——安全&加密/有限访问/从不出售或共享/仅用于验证四项，底部还有人脸环节的告知原文。
 
-<figure><img src="/images/2026-12/saily/fig23-kycentry.webp" alt="图23 KYC 入口"><div class="fig-cap">图23｜KYC 入口（实测）：「验证您的身份以使用电话号码——这有助于防止身份盗用和欺诈」；下方「探索流量套餐」可以跳过稍后再验。</div></figure>
+流程四步：**选签发国家**——搜「中国」选中 China；**选证件类型**——**身份证、护照二选一**，这就是「没有护照也能办美国号」的实拍落点；上传证件照 + 人脸（此环节涉及证件与人脸，我未拍屏，按 iDenfy 页面提示操作即可）；**等待验证**——「正在验证您的身份……」转一圈到「身份已验证」，前后约两分钟：
 
-验证前，iDenfy 的数据保护页先给你交底：
-
-<figure><img src="/images/2026-12/saily/fig24-idenfyprivacy.webp" alt="图24 iDenfy 数据保护页"><div class="fig-cap">图24｜iDenfy 数据保护页（实测）：安全&加密/有限访问/从不出售或共享/仅用于验证四项；底部「通过点击下方，您同意服务提供商 „iDenfy" 隐私政策并确认您的生物识别数据将被处理用于此验证」——人脸环节的告知原文。</div></figure>
-
-流程四步：**选签发国家**——搜「中国」选中 China（图25）；**选证件类型**——**身份证、护照二选一**（图26），这就是「没有护照也能办美国号」的实拍落点；上传证件照 + 人脸（此环节涉及证件与人脸，我未拍屏，按 iDenfy 页面提示操作即可）；**等待验证**——「正在验证您的身份……」（图27）到「身份已验证」（图28），前后约两分钟。
-
-<div class="fig-row">
-  <figure><img src="/images/2026-12/saily/fig25-idcountry.webp" alt="图25 选择签发国家"><div class="fig-cap">图25｜选择签发国家（实测）：搜索「中国」，选中 China（中国）——KYC 第一眼就确认中国证件可选。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig26-idtype.webp" alt="图26 选择文件"><div class="fig-cap">图26｜选择文件（实测）：「您想识别哪种证件类型?」身份证/护照两个选项——**身份证可选**，这是本篇比护照实名路线门槛低的关键。</div></figure>
-</div>
-
-证件传完、人脸过完，等结果的两屏：
-
-<div class="fig-row">
-  <figure><img src="/images/2026-12/saily/fig27-verifying.webp" alt="图27 正在验证"><div class="fig-cap">图27｜正在验证（实测）：「正在验证您的身份……这可能需要一点时间。」</div></figure>
-  <figure><img src="/images/2026-12/saily/fig28-verified.webp" alt="图28 身份已验证"><div class="fig-cap">图28｜身份已验证（实测）：绿勾「身份已验证」，点继续——从提交到通过约两分钟，没有人工排队。</div></figure>
-</div>
+<figure><img src="/images/2026-12/saily/fig23-26-idenfy.webp" alt="图23-26 iDenfy 验证全链四连"><div class="fig-cap">图23-26｜iDenfy 验证全链四连（实测）：① 数据保护页·四项承诺+人脸告知原文 ② 选签发国家·搜「中国」选中 China ③ 选择文件·身份证/护照二选一 ④ 身份已验证·绿勾，约两分钟无人工排队</div></figure>
 
 ## 五、号码分配与安装选项
 
-验证一过回到首页，顶部状态变成「eSIM #1 · 未安装 正在分配号码」（图29）——号码是买完后由平台分配的，不用自己挑。这一页还有那条官方黄条：**「由于当地限制，您在阿拉伯联合酋长国、中国和土耳其可能无法访问 Saily 应用。如果已设置 eSIM，套餐仍可正常使用。」**——官方原文照录，我的实测是登录后直连可用，但这条摆在这，遇到问题先想到它。
+验证一过回到首页，顶部状态变成「eSIM #1 · 未安装 正在分配号码」——号码是买完后由平台分配的，不用自己挑。这一页还有那条官方黄条：**「由于当地限制，您在阿拉伯联合酋长国、中国和土耳其可能无法访问 Saily 应用。如果已设置 eSIM，套餐仍可正常使用。」**——官方原文照录，我的实测是登录后直连可用，但这条摆在这，遇到问题先想到它。等分配完成，点「设置 eSIM」进入安装引导：「您想要为哪台设备安装 eSIM？」——**「在此设备上」**（最热门，原生 eSIM 手机选这个）或**「在别人的设备上」**（在另一台设备安装并管理）。我的 iPhone 是国行、没有原生 eSIM，选「在别人的设备上」——这个选项的官方解释是「在另一台设备上安装 eSIM，并管理它的数据流量和安全设置——通常适用于儿童或不愿创建新账号的用户」，本质就是**给没有 App 的设备出一张可扫的码**，国行卡托路线的关键步。选完出二维码安装页：三步指引——另一台设备扫码、在那台设备完成 eSIM 设置、回来点继续；下方提示「安装过程中，请确保两台设备均保持在线状态」。**二维码就是号码的全部凭据，别外发：**
 
-<figure><img src="/images/2026-12/saily/fig29-assigning.webp" alt="图29 首页·分配中"><div class="fig-cap">图29｜首页·分配中（实测）：顶部「eSIM #1 · 未安装 正在分配号码」，下方黄条为访问限制官方原文——中国就在所列地区里，实测登录后直连可用。</div></figure>
-
-等分配完成，点「设置 eSIM」进入安装引导（图30）：「您想要为哪台设备安装 eSIM？」——**「在此设备上」**（最热门，原生 eSIM 手机选这个）或**「在别人的设备上」**（在另一台设备安装并管理）。我的 iPhone 是国行、没有原生 eSIM，选「在别人的设备上」——这个选项的官方解释是「在另一台设备上安装 eSIM，并管理它的数据流量和安全设置——通常适用于儿童或不愿创建新账号的用户」，本质就是**给没有 App 的设备出一张可扫的码**，国行卡托路线的关键步。
-
-<figure><img src="/images/2026-12/saily/fig30-devicechoice.webp" alt="图30 设备选择"><div class="fig-cap">图30｜设备选择（实测）：「在此设备上」（iPhone 17 Pro，最热门）与「在别人的设备上」两个单选——国行卡托用户选后者。</div></figure>
-
-选完出二维码安装页（图31）：三步指引——另一台设备扫码、在那台设备完成 eSIM 设置、回来点继续；下方提示「安装过程中，请确保两台设备均保持在线状态」。**二维码就是号码的全部凭据，别外发。**
-
-<figure><img src="/images/2026-12/saily/fig31-qrinstall.webp" alt="图31 其他设备安装页"><div class="fig-cap">图31｜其他设备安装页（实测）：三步指引 + 安装二维码——扫码方拿到的就是这张码，截图别外发。</div></figure>
+<figure><img src="/images/2026-12/saily/fig29-31-assign.webp" alt="图29-31 号码分配三连"><div class="fig-cap">图29-31｜号码分配三连（实测）：① 首页·分配中、黄条为访问限制官方原文 ② 设备选择·国行卡托选「在别人的设备上」 ③ 其他设备安装页·三步指引与安装二维码</div></figure>
 
 ## 六、写进卡托：X7 写卡与切号
 
-我的手机是国行 iPhone，这张码写进 Xesim X7 蓝牙卡托——卡托是什么、怎么选型号、蓝牙配对，完整背景在[《国行手机如何用上境外 eSIM？Xesim X7 蓝牙 eSIM 卡托实测：写卡收验证码，免拔卡切换，iPhone/安卓/鸿蒙通用（2026 版）》](/p/xesim/)，本节不重复背景，**只走写卡本身**，从扫码到三号切换一步不省。
+我的手机是国行 iPhone，这张码写进 Xesim X7 蓝牙卡托——卡托是什么、怎么选型号、蓝牙配对，完整背景在[《国行手机如何用上境外 eSIM？Xesim X7 蓝牙 eSIM 卡托实测：写卡收验证码，免拔卡切换，iPhone/安卓/鸿蒙通用（2026 版）》](/p/xesim/)，本节不重复背景，**只走写卡本身**，从扫码到三号切换一步不省。X7 App 的 eSIM 列表里已有菲律宾 DITO 和爱沙尼亚两张号，点「添加eSIM」弹出四选：扫码/相册/手动输入/兑换码——用「扫码」对准图31 的二维码；识别、下载两步，盯紧前台亮屏——识别约 30 秒，识别结果显示供应商 Saily 和 ICCID，核对无误点「下载」：
 
-<figure><img src="/images/2026-12/saily/fig32-addentry.webp" alt="图32 X7 App 添加入口"><div class="fig-cap">图32｜X7 App 添加入口（实测）：eSIM 列表里已有菲律宾 DITO 和爱沙尼亚两张号，点「添加eSIM」弹出四选：扫码/相册/手动输入/兑换码——用「扫码」对准图31 的二维码。</div></figure>
+<figure><img src="/images/2026-12/saily/fig32-34-recognize.webp" alt="图32-34 写卡前三连"><div class="fig-cap">图32-34｜写卡前三连（实测）：① X7 添加入口·四选菜单 ② 识别中·30 秒保持前台亮屏 ③ 识别结果·供应商 Saily</div></figure>
 
-识别、下载两步，盯紧前台亮屏：
+下载完成，线路落地：新线路默认名 WEBBING、备注「Saily 美国」，顺手把备注改了，日后再加号不至于认错：
 
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-12/saily/fig33-recognizing.webp" alt="图33 下载信息识别中"><div class="fig-cap">图33｜下载信息识别中（实测）：预计 30 秒内完成，保持前台亮屏、别锁屏别切走。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig34-recognizeresult.webp" alt="图34 识别结果"><div class="fig-cap">图34｜识别结果（实测）：供应商 Saily、ICCID——核对无误点「下载」。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig35-downloading.webp" alt="图35 正在下载 eSIM"><div class="fig-cap">图35｜正在下载 eSIM（实测）：已用时 2 秒、约 1~3 分钟，同样别锁屏。</div></figure>
-</div>
-
-下载完成，线路落地：
-
-<figure><img src="/images/2026-12/saily/fig36-downloadok.webp" alt="图36 下载成功"><div class="fig-cap">图36｜下载成功（实测）：新线路默认名 WEBBING、备注「Saily 美国」；顺手把备注改了，日后再加号不至于认错。</div></figure>
+<figure><img src="/images/2026-12/saily/fig35-36-download.webp" alt="图35-36 下载两连"><div class="fig-cap">图35-36｜下载两连（实测）：① 正在下载·约 1~3 分钟别锁屏 ② 下载成功·默认名 WEBBING、备注「Saily 美国」</div></figure>
 
 ### 三号同框与切号
 
@@ -203,57 +150,33 @@ App Store 搜「saily」，认准开发者 Nordvpn S.A. 的「Saily：旅行用 
 
 <figure><img src="/images/2026-12/saily/fig37-threesims.webp" alt="图37 三卡同框"><div class="fig-cap">图37｜三卡同框（实测）：DITO_51566（OFF）、Top_Connect_eSIM 爱沙尼亚（ON）、WEBBING Saily 美国（OFF），三张海外号并排。</div></figure>
 
-切号按禁用→启用的顺序走：
+切号按禁用→启用的顺序走：先禁用在用的爱沙尼亚（倒计时 6 秒、约 15~40 秒，保持 App 前台）→ 三卡全 OFF 的过渡态（禁用完成后、启用前的瞬间，卡托切号的必经中间态）→ 启用 Saily（倒计时 3 秒，WEBBING 开关打到 ON）→ 切换完成，DITO OFF、爱沙尼亚 OFF、Saily ON，写卡、启用全链完成，接下来去 App 侧确认：
 
-<div class="fig-row cols-3">
-  <figure><img src="/images/2026-12/saily/fig38-disabling.webp" alt="图38 正在禁用 eSIM"><div class="fig-cap">图38｜正在禁用 eSIM（实测）：倒计时 6 秒、约 15~40 秒，保持 App 前台。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig39-alloff.webp" alt="图39 三卡全 OFF 过渡态"><div class="fig-cap">图39｜三卡全 OFF 过渡态（实测）：禁用完成后、启用前的瞬间——卡托切号的必经中间态。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig40-enabling.webp" alt="图40 正在启用 eSIM"><div class="fig-cap">图40｜正在启用 eSIM（实测）：倒计时 3 秒，WEBBING 开关已打到 ON。</div></figure>
-</div>
-
-切换完成，卡托里只剩 Saily 亮着：
-
-<figure><img src="/images/2026-12/saily/fig41-switched.webp" alt="图41 切换完成"><div class="fig-cap">图41｜切换完成（实测）：DITO OFF、爱沙尼亚 OFF、Saily ON——写卡、启用全链完成，接下来去 App 侧确认。</div></figure>
+<figure><img src="/images/2026-12/saily/fig38-41-switch.webp" alt="图38-41 三号切换四连"><div class="fig-cap">图38-41｜三号切换四连（实测）：① 正在禁用·爱沙尼亚 OFF 中 ② 三卡全 OFF 过渡态 ③ 正在启用·WEBBING ON 中 ④ 切换完成·只剩 Saily 亮着</div></figure>
 
 ## 七、App 侧确认与收码实测：Telegram 验证码当场到
 
-写卡成功后回 Saily App 点继续，它会问你「Saily eSIM 已安装在另一台设备上」（图42）→「您是在哪台设备上安装的？」选 iPhone、iPad（图43）→ 出两页官方指引。
+写卡成功后回 Saily App 点继续，它会问你「Saily eSIM 已安装在另一台设备上——要开始使用套餐，请再完成几个步骤」，点继续；下一问「您是在哪台设备上安装的？」——iPhone、iPad / Samsung / Pixel / 其他 Android 四选，选了 iPhone、iPad：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-12/saily/fig42-installconfirm.webp" alt="图42 安装确认"><div class="fig-cap">图42｜安装确认（实测）：「Saily eSIM 已安装在另一台设备上——要开始使用套餐，请再完成几个步骤」，点继续。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig43-devicetype.webp" alt="图43 设备类型选择"><div class="fig-cap">图43｜设备类型选择（实测）：iPhone、iPad / Samsung / Pixel / 其他 Android 设备四选——选了 iPhone、iPad。</div></figure>
-</div>
+<figure><img src="/images/2026-12/saily/fig42-43-confirm.webp" alt="图42-43 App 侧确认两连"><div class="fig-cap">图42-43｜App 侧确认两连（实测）：① 安装确认·已装在另一台设备 ② 设备类型·选 iPhone、iPad</div></figure>
 
-指引第 1/2 页讲**启用线路**（图44）：打开设备的蜂窝网络，在 SIM 卡部分选择 Saily eSIM——「如果您未重命名 Saily eSIM，默认名称通常为"旅行 – Webbing"、"副号"或"商务"」。我的 iOS 里这条线路实际显示为「个人」（图45），旁边还留着一条空白的「作为"旅行"使用」槽位。
+指引第 1/2 页讲**启用线路**：打开设备的蜂窝网络，在 SIM 卡部分选择 Saily eSIM——「如果您未重命名 Saily eSIM，默认名称通常为"旅行 – Webbing"、"副号"或"商务"」，两步图解；默认线路名是官方原文。
 
-<figure><img src="/images/2026-12/saily/fig44-guide1.webp" alt="图44 官方指引 1/2"><div class="fig-cap">图44｜官方指引 1/2（实测）：「在新安装 eSIM 的设备上：启用 eSIM 线路」，两步图解；默认线路名「旅行 – Webbing」「副号」「商务」为官方原文。</div></figure>
+我的 iOS 里这条线路实际长这样：SIM 卡区三条线路——主号 +86（打开）、**个人 +1**（打开）、作为"旅行"使用（无 SIM 卡）。线路详情页值得停一下：网络选择显示「**中国移动**」——这就是这个号在国内漫游时落地的运营商；「启用此号码」开着；**数据漫游关着**——收验证码只需要语音网络注册，不需要数据，保持关闭更省心（这个号定位不是流量卡，别让它偷跑数据）：
 
-我的 iOS 里这条线路实际长这样：
+<figure><img src="/images/2026-12/saily/fig44-46-lineup.webp" alt="图44-46 启用线路与实况三连"><div class="fig-cap">图44-46｜启用线路与实况三连（实测）：① 官方指引 1/2·启用 eSIM 线路·两步图解 ② iOS 蜂窝网络·三条线路「个人 +1」 ③ 线路详情·中国移动落地、数据漫游关</div></figure>
 
-<figure><img src="/images/2026-12/saily/fig45-ioscellular.webp" alt="图45 iOS 蜂窝网络"><div class="fig-cap">图45｜iOS 蜂窝网络（实测）：SIM 卡区三条线路——主号 +86（打开）、**个人 +1**（打开）、作为"旅行"使用（无 SIM 卡）——Saily 这条线在 iOS 里叫「个人」。</div></figure>
+指引第 2/2 页讲**选数据线路**——「选择 Saily eSIM 以使用数据流量」，那是把 Saily 当流量卡用的人才需要做的，纯收码的读者直接跳过；最后「太棒了！您的部分已完成」：eSIM 名称 eSIM #1 可重命名，提示「激活可能需要几分钟，如果耗时较长，请开启再关闭飞行模式。如果仍然无法使用，请联系客服」：
 
-线路详情页（图46）值得停一下：网络选择显示「**中国移动**」——这就是这个号在国内漫游时落地的运营商；「启用此号码」开着；**数据漫游关着**——收验证码只需要语音网络注册，不需要数据，保持关闭更省心（这个号定位不是流量卡，别让它偷跑数据）。
-
-<figure><img src="/images/2026-12/saily/fig46-linettings.webp" alt="图46 Webbing 线路设置"><div class="fig-cap">图46｜Webbing 线路设置（实测）：蜂窝号码标签「个人」、启用此号码 ON、网络选择「中国移动」、本机号码 +1、数据漫游关——漫游落中国移动是收码能到的网络基础。</div></figure>
-
-指引第 2/2 页讲**选数据线路**（图47）——那是把 Saily 当流量卡用的人才需要做的；纯收码的读者直接跳过。最后「太棒了！您的部分已完成」（图48）：eSIM 名称可重命名，提示「激活可能需要几分钟，如果耗时较长，请开启再关闭飞行模式。如果仍然无法使用，请联系客服」。
-
-<div class="fig-row">
-  <figure><img src="/images/2026-12/saily/fig47-guide2.webp" alt="图47 官方指引 2/2"><div class="fig-cap">图47｜官方指引 2/2（实测）：「选择 Saily eSIM 以使用数据流量」——流量路线才用的设置，纯收码读者跳过。</div></figure>
-  <figure><img src="/images/2026-12/saily/fig48-setupdone.webp" alt="图48 设置完成"><div class="fig-cap">图48｜设置完成（实测）：「太棒了！您的部分已完成」，eSIM 名称 eSIM #1 可重命名；激活提示原文「激活可能需要几分钟……开启再关闭飞行模式」。</div></figure>
-</div>
+<figure><img src="/images/2026-12/saily/fig47-48-guidedone.webp" alt="图47-48 指引与完成两连"><div class="fig-cap">图47-48｜指引与完成两连（实测）：① 官方指引 2/2·选数据线路（收码党跳过） ② 设置完成·eSIM #1 可重命名</div></figure>
 
 回到首页，顶部显示 eSIM #1 和分配好的 +1 号码（图49）——从下单到这里，号码完整到手。首页还有个「推荐好友」卡：推荐好友双方每人最多可获得 US$10，那是另一码事，不展开。
 
 <figure><img src="/images/2026-12/saily/fig49-numberready.webp" alt="图49 号码到手"><div class="fig-cap">图49｜号码到手（实测）：App 首页顶部 eSIM #1 显示 +1 号码，「全球 0 分钟 0 条短信」——号码分配完成，可进入使用。</div></figure>
 
-收码实测选 Telegram 起手：注册页选美国、填入 +1 号码（图50），提交后回到 iOS——**验证码短信到了**：顶部横幅 +85474「Telegram code: 89711」，键盘上方同时浮出「来自"信息" 89711」的一键填入条（图51）。**从网页下单到收到这条验证码，全程约一小时，其中短信从发送到到达是分钟级**——对比乌龟卡「短信功能最长需要激活后 72 小时才能启用」的官方口径，这张号的开机即收是它最实用的差异点。
+收码实测选 Telegram 起手（注册环节卡壳的排查——收不到码、SMS Fee 收费墙——站内[《Telegram（电报）注册收不到验证码、「发送到其他设备」怎么办？+86/+852/eSIM 号码免付 SMS Fee 短信费用，从下载安装到登录成功完整教程（2026 版）》](/p/telegram/)专门写过）：注册页「新号码」选美国、填入 +1 号码点继续发送验证码，提交后回到 iOS——**验证码短信到了**：顶部横幅 +85474「Telegram code: 89711」，键盘上方同时浮出「来自"信息" 89711」的一键填入条。**从网页下单到收到这条验证码，全程约一小时，其中短信从发送到到达是分钟级**——对比乌龟卡「短信功能最长需要激活后 72 小时才能启用」的官方口径，这张号的开机即收是它最实用的差异点：
 
-<figure><img src="/images/2026-12/saily/fig50-tgregister.webp" alt="图50 Telegram 注册"><div class="fig-cap">图50｜Telegram 注册（实测）：「新号码」页，美国 +1 号码填入，点继续发送验证码。</div></figure>
-
-到达那一刻，横幅和键盘上方同时提示：
-
-<figure><img src="/images/2026-12/saily/fig51-tgcode.webp" alt="图51 TG 验证码到达"><div class="fig-cap">图51｜TG 验证码到达（实测）：横幅 +85474「Telegram code: 89711」+ 键盘上方「来自"信息" 89711」一键填入——收码实测成功的核心图证。</div></figure>
+<figure><img src="/images/2026-12/saily/fig50-51-tg.webp" alt="图50-51 TG 收码两连"><div class="fig-cap">图50-51｜TG 收码两连（实测）：① Telegram 注册·+1 号码填入 ② 验证码到达·横幅 +85474 与一键填入条</div></figure>
 
 判读两句：**收码走的是 iOS 信息 App，卡托线路在线就能收**——卡托用户切到这张号、信号格出来，就是收码就绪状态。Telegram 只是第一站，⚠️ 其他平台的判定我未逐个测，绑重要账号前先拿不重要的服务试一发。
 
@@ -298,7 +221,7 @@ App Store 搜「saily」，认准开发者 Nordvpn S.A. 的「Saily：旅行用 
 
 {% folding Q：没有护照能办吗？ %}
 
-能。身份验证环节证件类型是身份证、护照二选一（图26），签发国家选中国——我用身份证全程走通。这和 DITO（护照实名）是最大的门槛差异；比乌龟卡（零实名）多一道 iDenfy 验证，换来的是美国号本身。
+能。身份验证环节证件类型是身份证、护照二选一（图23-26③），签发国家选中国——我用身份证全程走通。这和 DITO（护照实名）是最大的门槛差异；比乌龟卡（零实名）多一道 iDenfy 验证，换来的是美国号本身。
 
 {% endfolding %}
 
@@ -340,7 +263,7 @@ App Store 搜「saily」，认准开发者 Nordvpn S.A. 的「Saily：旅行用 
 
 {% folding Q：国区 Apple ID 能装吗？ %}
 
-我用外区 Apple ID 装的（图14），国区 App Store 能不能搜到 ⚠️ 未测。卡在下载这一步的，切外区账号装完再切回，不影响登录使用——登录走的是 Google 授权，和 Apple ID 无关（用「通过 Apple 继续」登录的除外）。
+我用外区 Apple ID 装的（图14），国区 App Store 能不能搜到 ⚠️ 未测。卡在下载这一步的，切外区账号装完再切回（外区 ID 还没办的，跟着[《美区/外区 Apple ID 注册教程》](/p/appleid/)走一遍注册），不影响登录使用——登录走的是 Google 授权，和 Apple ID 无关（用「通过 Apple 继续」登录的除外）。
 
 {% endfolding %}
 

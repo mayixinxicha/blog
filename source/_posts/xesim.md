@@ -43,9 +43,9 @@ description: 国行手机如何用上境外 eSIM？Xesim X7 蓝牙 eSIM 卡托�
 
 Xesim 是一家做「eSIM 实体卡」的厂商。它家的产品长得像一张普通 SIM 卡，插进手机卡槽，配合手机上的 Xesim App，把买来的 eSIM 号码写进卡里——**手机本身支不支持 eSIM 功能，无所谓**。
 
-前代 X1、X2 只能在安卓手机上用；X7 在卡里加了蓝牙（蓝牙 5.0），App 直接蓝牙操作卡内的 eSIM，**绕开了苹果和鸿蒙「不允许 App 通过卡槽读写 eSIM」的限制**——这就是 X7 存在的理由，也是 iPhone 用户以前用卡托最折腾的一环：要么在「SIM 卡应用程序」里靠卡内自带的流量下号，要么借一台安卓写好再插回来。
+前代 X1、X2 只能在安卓手机上用；X7 在卡里加了蓝牙（蓝牙 5.0），App 直接蓝牙操作卡内的 eSIM，**绕开了苹果和鸿蒙「不允许 App 通过卡槽读写 eSIM」的限制**——这就是 X7 存在的理由，也是 iPhone 用户以前用卡托最折腾的一环：要么在「SIM 卡应用程序」里靠卡内自带的流量下号，要么借一台安卓写好再插回来。官网商品列表页把 X7、X1、X2 三个版本同屏陈列，价格一眼对齐——**X7 贵出来的钱，买的就是「iPhone/鸿蒙也能用」**（图1；下载次数与存储容量见下表）：
 
-<figure><img src="/images/2026-12/xesim/fig01-catalog.webp" alt="图1 官网商品列表"><div class="fig-cap">图1｜官网商品列表页（实测）：X7、X1、X2 三个版本同屏陈列，价格一眼对齐；下载次数与存储容量见下表。X7 贵出来的钱，买的就是「iPhone/鸿蒙也能用」。**这张图里没有 X2 Pro**——它在下单页的版本选项里，参数见下表。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig01-catalog.webp" alt="图1 官网商品列表"><div class="fig-cap">图1｜官网商品列表页（实测）：X7/X1/X2 三版本同屏·价格一眼对齐</div></figure>
 
 | 版本 | 价格 | 下载次数 | 最多存 | 平时怎么管 | 适合谁 |
 |---|---|---|---|---|---|
@@ -93,9 +93,9 @@ X7 的几个官方硬参数和特性，下单前值得知道（✓官方）：
 
 ## 二、官网购买：注册、选卡、优惠码、付款 <a id="sec-buy"></a>
 
-官网入口（含我的返佣）：[https://xesim.cc/?DIST=Q05FHV8%3D](https://xesim.cc/?DIST=Q05FHV8%3D)——**进官网后先确认右下角价格与优惠正常显示，再往下走。**
+官网入口（含我的返佣）：[https://xesim.cc/?DIST=Q05FHV8%3D](https://xesim.cc/?DIST=Q05FHV8%3D)——**进官网后先确认右下角价格与优惠正常显示，再往下走。**买卡托要在官网注册账号——和后面 App 里「关联卡片不用登录」是两回事，别搞混（图2）：
 
-<figure><img src="/images/2026-12/xesim/fig02-home.webp" alt="图2 官网首页登录入口"><div class="fig-cap">图2｜官网首页与登录入口（实测）：右上角人像图标弹出登录框，新用户走「从这里开始」进注册。买卡托要在官网注册账号——和后面 App 里「关联卡片不用登录」是两回事，别搞混。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig02-home.webp" alt="图2 官网首页登录入口"><div class="fig-cap">图2｜官网首页与登录入口（实测）：右上角人像·弹出登录框·「从这里开始」进注册</div></figure>
 
 登录框里没有账号，点「从这里开始」进注册页：
 
@@ -103,80 +103,68 @@ X7 的几个官方硬参数和特性，下单前值得知道（✓官方）：
 
 ### 选卡与下单
 
-登录后进商品页：
+登录后进商品页——Pro 版标价 $38.00，蓝牙直连、约 30 个 eSIM、无限次下载这些参数都在这一屏；看一眼「立即购买」上方的版本名，别在 X1/X2/X7 之间点串门（图4）：
 
-<figure><img src="/images/2026-12/xesim/fig04-product.webp" alt="图4 X7 商品详情"><div class="fig-cap">图4｜X7 商品详情（实测）：Pro 版标价 $38.00，蓝牙直连、约 30 个 eSIM、无限次下载这些参数都在这一屏。看一眼「立即购买」上方的版本名，别在 X1/X2/X7 之间点串门。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig04-product.webp" alt="图4 X7 商品详情"><div class="fig-cap">图4｜X7 商品详情（实测）：标价 $38.00·蓝牙直连·约 30 个 eSIM·无限次下载</div></figure>
 
-选好版本加购，到结账页别忘了优惠码：
+选好版本加购，到结账页别忘了优惠码——优惠码框填 `xiexiaoer` → 点「验证」→ 显示减 $3.80、总计 $34.20，**看到减免数字才算生效**；左侧填收货地址（写到区县街道门牌）、送货方式选大陆包邮、付款选微信或支付宝（图5）：
 
-<figure><img src="/images/2026-12/xesim/fig05-promo.webp" alt="图5 优惠码生效"><div class="fig-cap">图5｜结账页优惠码生效（实测）：优惠码框填 `xiexiaoer` → 点「验证」→ 显示减 $3.80、总计 $34.20，**看到减免数字才算生效**。左侧填收货地址（写到区县街道门牌）、送货方式选大陆包邮、付款选微信或支付宝。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig05-promo.webp" alt="图5 优惠码生效"><div class="fig-cap">图5｜结账页优惠码生效（实测）：填 xiexiaoer 验证·减 $3.80·总计 $34.20</div></figure>
 
 后面就是常规的支付三件套：
 
-<figure><img src="/images/2026-12/xesim/fig06-pay.webp" alt="图6 微信支付"><div class="fig-cap">图6｜微信支付页（实测）：实付 ¥235.98（2026-11-23 汇率口径）。人民币金额随汇率浮动，**以你付款那一刻的页面为准**。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig06-pay.webp" alt="图6 微信支付"><div class="fig-cap">图6｜微信支付页（实测）：实付 ¥235.98（2026-11-23 汇率口径）。人民币金额随汇率浮动，<strong>以你付款那一刻的页面为准</strong>。</div></figure>
 
 扫完码付完款，回到官网确认订单状态：
 
-<figure><img src="/images/2026-12/xesim/fig07-paid.webp" alt="图7 支付完成页"><div class="fig-cap">图7｜支付完成页（实测）：付款成功，订单进入待发货状态。**别重复付款**——刷新订单页确认状态，而不是再买一份。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig07-paid.webp" alt="图7 支付完成页"><div class="fig-cap">图7｜支付完成页（实测）：付款成功，订单进入待发货状态。<strong>别重复付款</strong>——刷新订单页确认状态，而不是再买一份。</div></figure>
 
 ### 物流
 
-<figure><img src="/images/2026-12/xesim/fig08-shipped.webp" alt="图8 发货状态"><div class="fig-cap">图8｜发货状态（实测）：官网订单页显示已发货，物流单号已出。官方发货口径：工作日 17:30 前付款当日发、之后次日发，周末 17:00 前付款当日发（✓官方），法定节假日以官网公告为准。</div></figure>
+付款完回订单页看发货状态——官网订单页显示已发货、物流单号已出（发货时效口径见[第一节](#sec-choose)收束段，法定节假日以官网公告为准；图8）：
 
-发货之后就是等快递，物流全程可查：
+<figure><img src="/images/2026-12/xesim/fig08-shipped.webp" alt="图8 发货状态"><div class="fig-cap">图8｜发货状态（实测）：订单页已发货·物流单号已出</div></figure>
 
-<figure><img src="/images/2026-12/xesim/fig09-delivered.webp" alt="图9 签收 Delivered"><div class="fig-cap">图9｜签收（实测）：17TRACK 显示 `Delivered (2 Days)`，2026-11-26 10:50 送到家门口——11-23 下单、11-26 签收，大陆地址两天到。运输时效官方没承诺，这两天是实测样本，别当时效保证。</div></figure>
+发货之后就是等快递，物流全程可查——17TRACK 显示 `Delivered (2 Days)`，2026-11-26 10:50 送到家门口：11-23 下单、11-26 签收，大陆地址两天到；运输时效官方没承诺，这两天是实测样本，别当时效保证（图9）：
 
-盒子里就两样，开箱见：
+<figure><img src="/images/2026-12/xesim/fig09-delivered.webp" alt="图9 签收 Delivered"><div class="fig-cap">图9｜签收（实测）：17TRACK Delivered (2 Days)·11-26 10:50 送达</div></figure>
 
 ## 三、开箱与装卡 <a id="sec-install"></a>
 
-<figure><img src="/images/2026-12/xesim/fig10-unbox.webp" alt="图10 开箱全景"><div class="fig-cap">图10｜开箱全景（实测）：包装盒、大卡板（小卡还嵌在上面）、卡针摊开。说明书上的四步——插卡、下载 App、蓝牙连 X7、管理 eSIM——就是本文第四节到第六节的主线。**大卡先别撕**：背面印着 32 位 EID 条形码，第四节关联卡片要用，撕下来就不好扫了。</div></figure>
+盒子里就两样，开箱见——包装盒、大卡板（小卡还嵌在上面）、卡针摊开；说明书上的四步——插卡、下载 App、蓝牙连 X7、管理 eSIM——就是本文第四节到第六节的主线。**大卡先别撕**：背面印着 32 位 EID 条形码，第四节关联卡片要用，撕下来就不好扫了（图10）：
 
-装卡没有玄学，和装普通 SIM 一样：
+<figure><img src="/images/2026-12/xesim/fig10-unbox.webp" alt="图10 开箱全景"><div class="fig-cap">图10｜开箱全景（实测）：包装盒·大卡板·卡针</div></figure>
 
-<figure><img src="/images/2026-12/xesim/fig11-sim.webp" alt="图11 装卡"><div class="fig-cap">图11｜装卡（实测）：沿断点撕下小卡（nano 卡那格），放进 iPhone 的 SIM 卡托插回手机。**主卡不用拔**——X7 占副卡位，双卡共存，这正是它的日常形态。</div></figure>
+装卡没有玄学，和装普通 SIM 一样——沿断点撕下小卡（nano 卡那格），放进 iPhone 的 SIM 卡托插回手机，**主卡不用拔**：X7 占副卡位、双卡共存，这正是它的日常形态。
 
 ### 插卡后马上遇到的第一件事
 
-<figure><img src="/images/2026-12/xesim/fig12-wizard1.webp" alt="图12 首轮向导默认号码页"><div class="fig-cap">图12｜首轮向导的默认号码页（实测）：插卡几秒后，iPhone 自己弹「添加蜂窝号码」向导，走到「默认号码」这一页——**卡里出厂预置了一张演示配置**（运营商名不在这页显示），iOS 把它当成了新线路。一路点「继续」走完向导即可，不影响后面写自己的号码，也不占你的名额。第一次看到别慌，这不是买错了货。</div></figure>
+插卡几秒后，iPhone 自己弹「添加蜂窝号码」向导，走到「默认号码」这一页——**卡里出厂预置了一张演示配置**（运营商名不在这页显示），iOS 把它当成了新线路。一路点「继续」走完向导即可，不影响后面写自己的号码，也不占你的名额，第一次看到别慌，这不是买错了货：
+
+<figure><img src="/images/2026-12/xesim/fig11-12-install.webp" alt="图11-12 装卡两连：装卡、首轮向导默认号码页"><div class="fig-cap">图11-12｜装卡两连（实测）：① 装卡·小卡入托、主卡不拔 ② 首轮向导·默认号码页，出厂演示配置不是买错了货</div></figure>
 
 ## 四、App 关联：从装 App 到「已连接」 <a id="sec-link"></a>
 
 ### 装 App
 
-<figure><img src="/images/2026-12/xesim/fig13-appstore.webp" alt="图13 App Store 搜索 Xesim"><div class="fig-cap">图13｜App Store 搜索「Xesim」（实测）：认准开发者 `Beijing Yilian Qixing Technology Co., Ltd.`——一家北京公司，不是海外皮包。安卓走 Google Play 或官网安装包；鸿蒙装官方安卓 APK，**打开 App 若提示需要「卓易通」，按提示下载使用**（✓官方口径；⚠️ 未测，界面以实机为准）。</div></figure>
+App Store 搜「Xesim」，认准开发者 `Beijing Yilian Qixing Technology Co., Ltd.`——一家北京公司，不是海外皮包。安卓走 Google Play 或官网安装包；鸿蒙装官方安卓 APK，**打开 App 若提示需要「卓易通」，按提示下载使用**（✓官方口径；⚠️ 未测，界面以实机为准）。装好后第一次打开，先过权限关——无线数据等权限按提示允许，引导页划到底都是常规流程；权限放完，落到 App 首页，「关联 Xesim 卡」大按钮就是入口：
 
-装好后第一次打开，先过权限关：
+<figure><img src="/images/2026-12/xesim/fig13-15-app.webp" alt="图13-15 装 App 三连：搜索页、权限弹窗、App 首页"><div class="fig-cap">图13-15｜装 App 四连（实测）：① App Store 搜索·北京开发者 ② 无线数据权限弹窗 ③ 引导第二屏 ④ App 首页·关联入口</div></figure>
 
-<figure><img src="/images/2026-12/xesim/fig14-launch.webp" alt="图14 首次启动权限"><div class="fig-cap">图14｜首次启动权限弹窗（实测）：无线数据等权限按提示允许。引导页划到底，都是常规流程。</div></figure>
-
-权限放完，落到 App 首页：
-
-<figure><img src="/images/2026-12/xesim/fig15-apphome.webp" alt="图15 App 首页"><div class="fig-cap">图15｜App 首页（实测）：「关联 Xesim 卡」大按钮就是入口。两个顺带的观察，都值得展开一句：</div></figure>
+两个顺带的观察，都值得展开一句：
 
 - **右上角有 STK 入口**——STK 就是「SIM 卡应用程序」那条老管理路线（iPhone 的入口在「设置 → 蜂窝网络 → 对应线路 → SIM 卡应用程序」）。X1/X2/X2 Pro 在 iPhone/鸿蒙上只能走这条路，X7 两条都支持，但蓝牙 App 是主打——官网原话是「想使用 App 扫码下载与切换 eSIM，优先考虑 X7」。两条路线的区别见[常见问题](#sec-faq)；
 - **首页自带套餐商城**，App 里也能直接买 eSIM——本文不展开，写卡材料还是自己找运营商买更稳。
 
 ### 关联卡片（全程不用登录账号）
 
-<figure><img src="/images/2026-12/xesim/fig16-eidguide.webp" alt="图16 EID 填写页"><div class="fig-cap">图16｜EID 填写页（实测）：点「关联 Xesim 卡」进来，App 自带一张「EID 印在卡背面哪里」的示意图——找不到 EID 的看这张就够了。扫码对准**大卡背面的条形码**，或者手动输 32 位数字。</div></figure>
+点「关联 Xesim 卡」进来，App 自带一张「EID 印在卡背面哪里」的示意图——找不到 EID 的看这张就够了，扫码对准**大卡背面的条形码**，或者手动输 32 位数字；识别出的 EID 自动回填（图中数字已打码），核对无误后点输入框旁的箭头提交。32 位手输容易错位，能扫还是扫码；提交 EID 后系统紧接着要蓝牙权限，系统原话「Xesim 需要使用蓝牙连接 X7 卡片并管理 eSIM」，点「允许」——这步弹窗出现时机短，手慢没截到就杀掉 App 重来一次：
 
-32 位手输容易错位，能扫还是扫码。
+<figure><img src="/images/2026-12/xesim/fig16-18-eid.webp" alt="图16-18 EID 关联三连：填写页、识别确认、蓝牙权限"><div class="fig-cap">图16-18｜EID 关联三连（实测）：① EID 填写页·已回填（打码） ② 蓝牙权限弹窗·点「允许」 ③ 关联卡片·授权蓝牙待搜</div></figure>
 
-<figure><img src="/images/2026-12/xesim/fig17-eidfill.webp" alt="图17 EID 识别确认"><div class="fig-cap">图17｜EID 识别确认（实测）：识别出的 EID 自动回填（图中数字已打码）。核对无误后点输入框旁的箭头提交。</div></figure>
+授权之后，App 自动搜到这张卡（设备名显示 `Xesim` 加一串编号），点「连接」进入连接转场——**蓝牙只在关联和管理 eSIM 时用**，日常通信走手机蜂窝网络，不占蓝牙。连接成功首页立刻有反馈：X7 卡片出现，下面是 EID 尾号和「管理eSIM」入口。值得写一句的是：**到这一步全程没要求登录任何账号**——官网注册是买卡用的，App 关联免登录，卡片认 EID 不认账号（首页那行「Hi, Xesim-xxxx」是本地默认昵称，不是账号）：
 
-核对无误提交 EID，系统紧接着会要蓝牙权限：
-
-<figure><img src="/images/2026-12/xesim/fig18-btperm.webp" alt="图18 蓝牙权限弹窗"><div class="fig-cap">图18｜蓝牙权限弹窗（实测）：系统原话——「Xesim 需要使用蓝牙连接 X7 卡片并管理 eSIM」。点「允许」。这步弹窗出现时机短，手慢没截到就杀掉 App 重来一次。</div></figure>
-
-授权之后，App 开始搜卡：
-
-<figure><img src="/images/2026-12/xesim/fig19-connect.webp" alt="图19 搜到设备连接"><div class="fig-cap">图19｜搜到设备点连接（实测）：App 自动搜到这张卡（设备名显示 `Xesim` 加一串编号），点「连接」，进入连接转场。**蓝牙只在关联和管理 eSIM 时用**，日常通信走手机蜂窝网络，不占蓝牙。</div></figure>
-
-连接成功，首页立刻有反馈：
-
-<figure><img src="/images/2026-12/xesim/fig20-linked.webp" alt="图20 关联成功"><div class="fig-cap">图20｜关联成功（实测）：首页出现 X7 卡片，下面是 EID 尾号和「管理eSIM」入口。值得写一句的是：**到这一步全程没要求登录任何账号**——官网注册是买卡用的，App 关联免登录，卡片认 EID 不认账号（首页那行「Hi, Xesim-xxxx」是本地默认昵称，不是账号）。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig19-20-linked.webp" alt="图19-20 连接与关联成功两连"><div class="fig-cap">图19-20｜连接与关联三连（实测）：① 已找到设备·Xesim-xxx ② 正在连接转场 ③ 关联成功·X7 卡片与「管理eSIM」入口</div></figure>
 
 ## 五、写入 eSIM：把号码装进卡里 <a id="sec-write"></a>
 
@@ -189,53 +177,31 @@ X7 的几个官方硬参数和特性，下单前值得知道（✓官方）：
 
 ### 添加与识别
 
-<figure><img src="/images/2026-12/xesim/fig21-addentry.webp" alt="图21 添加 eSIM 入口"><div class="fig-cap">图21｜添加 eSIM 入口（实测）：「管理eSIM → 添加eSIM」弹出方式菜单——扫码、相册、手动输入、兑换码四个入口都在画面里。二维码存在自己手机相册里的（大多数人的情况），用「相册」导入最顺——相机对着同一块屏幕是扫不成的。</div></figure>
+「管理eSIM → 添加eSIM」弹出方式菜单——扫码、相册、手动输入、兑换码四个入口都在画面里；二维码存在自己手机相册里的（大多数人的情况），用「相册」导入最顺——相机对着同一块屏幕是扫不成的。这个二维码哪来的？它就是 DITO 篇走完交付页拿到的那张码（[《菲律宾 DITO eSIM 申请教程：约 10 元开卡、一年 5 元保号，护照实名+国内收验证码全程实测（2026 版）》](/p/dito/)），调出来之前先看一眼交付页的三条官方须知：一年内不激活过期、**二维码仅限单次扫描**、换设备安装要找客服——这三条决定了你该怎么对待这张码：备份、别乱扫、别乱删：
 
-这个二维码哪来的？它就是 [《菲律宾 DITO eSIM 申请教程：约 10 元开卡、一年 5 元保号，护照实名+国内收验证码全程实测（2026 版）》](/p/dito/)走完交付页拿到的那张码。调出来之前，先看一眼交付页的三条官方须知：
+<figure><img src="/images/2026-12/xesim/fig21-22-prepare.webp" alt="图21-22 写卡准备两连：添加入口、DITO 交付页须知"><div class="fig-cap">图21-22｜写卡准备两连（实测）：① 添加 eSIM 入口·四种方式菜单 ② DITO 交付页·三条官方须知（已打码）</div></figure>
 
-<figure><img src="/images/2026-12/xesim/fig22-ditopage.webp" alt="图22 DITO 交付页须知"><div class="fig-cap">图22｜写卡材料就位（实测）：DITO 交付页——号码、二维码、ICCID 全部打码，重要的是那三条官方须知：一年内不激活过期、**二维码仅限单次扫描**、换设备安装要找客服。这三条决定了你该怎么对待这张码：备份、别乱扫、别乱删。</div></figure>
+材料就位，相册导入，识别和下载是接力跑的两个阶段：识别约 30 秒，页面中下部的警示条原文——「请保持本页面前台亮屏显示，不要锁屏，不要切换应用或退出」，这段时间手机就搁桌上别动；等进度走完画面自动跳转，显示供应商 DITO 和 ICCID（已打码），确认信息后点「下载」；「下载」点下去还没完——第二个阶段约 1~3 分钟，同款警示条还挂着，别在「识别完成」就以为结束了，看到「下载成功」才算落地：
 
-材料就位，相册导入，识别开始：
+<figure><img src="/images/2026-12/xesim/fig23-26-write.webp" alt="图23-26 识别与下载四连"><div class="fig-cap">图23-26｜识别与下载四连（实测）：① 识别中·前台亮屏警示 ② 识别完成·供应商与 ICCID ③ 下载中 ④ 下载成功·默认名生成</div></figure>
 
-<figure><img src="/images/2026-12/xesim/fig23-recognize.webp" alt="图23 识别中警示条"><div class="fig-cap">图23｜识别中（实测）：相册导入后 App 开始识别 eSIM，页面中下部的警示条原文——「请保持本页面前台亮屏显示，不要锁屏，不要切换应用或退出」。预计 30 秒，**这段时间手机就搁桌上别动**。</div></figure>
-
-等进度走完，画面自动跳转：
-
-<figure><img src="/images/2026-12/xesim/fig24-recognized.webp" alt="图24 识别完成"><div class="fig-cap">图24｜识别完成（实测）：显示供应商 DITO 和 ICCID（已打码），确认信息后点「下载」。</div></figure>
-
-「下载」点下去还没完：
-
-<figure><img src="/images/2026-12/xesim/fig25-downloading.webp" alt="图25 下载中"><div class="fig-cap">图25｜下载中（实测）：第二个阶段，约 1~3 分钟，同款警示条还挂着。**识别和下载是两个阶段，别在「识别完成」就以为结束了**——看到「下载成功」才算落地。</div></figure>
-
-落地之后，列表里多出一张卡：
-
-<figure><img src="/images/2026-12/xesim/fig26-noteempty.webp" alt="图26 下载成功备注空"><div class="fig-cap">图26｜下载成功（实测）：DITO 卡片入卡，默认名称是 DITO_51566_004 这类自动编号，备注还是空的——**这是改之前的状态**。在「备注」里改成自己认得的名字（我改成「DITO菲律宾」，改完的样子在图31）再保存。以后卡里号多了，备注就是你的通讯录。</div></figure>
+落地之后列表里多出一张卡，默认名称是自动编号、备注还是空的——**这是改之前的状态**。在「备注」里改成自己认得的名字（我改成「DITO菲律宾」，改完的样子见图27-29③）再保存；以后卡里号多了，备注就是你的通讯录。
 
 ## 六、启用：App 开关 + iOS 向导 <a id="sec-enable"></a>
 
-<figure><img src="/images/2026-12/xesim/fig27-preenable.webp" alt="图27 启用前 OFF"><div class="fig-cap">图27｜启用前（实测）：eSIM 列表里 DITO 卡片开关 OFF。确认一下手机 Wi-Fi 在线、蓝牙连着——启用的十几秒里 App 要和卡保持通信。</div></figure>
+启用前先确认两个条件：eSIM 列表里 DITO 卡片开关 OFF——手机 Wi-Fi 在线、蓝牙连着，启用的十几秒里 App 要和卡保持通信。条件都满足，拨开关：提示约 15~40 秒，保持 App 前台，别反复点开关，等它自己走完。启用动作本身十几秒，之后 iPhone 还会再弹一次「添加蜂窝号码」向导——**卡内每启用一条新配置，iOS 都会弹一次**，和插卡那次（图12）长得一模一样，区别只是这次弹的是你自己的号码，别慌，正常流程：
 
-条件都满足，拨开关：
+<figure><img src="/images/2026-12/xesim/fig27-29-enable.webp" alt="图27-29 启用三连：启用前、启用中、启用完成"><div class="fig-cap">图27-29｜启用三连（实测）：① 启用前·开关 OFF ② 启用中·约 15~40 秒保持前台 ③ 启用完成·开关 ON、备注名生效</div></figure>
 
-<figure><img src="/images/2026-12/xesim/fig28-enabling.webp" alt="图28 启用中"><div class="fig-cap">图28｜启用中（实测）：提示约 15~40 秒，保持 App 前台。别反复点开关，等它自己走完。</div></figure>
+向导一共四屏（图30-31），里头唯一要停一下的是数据线路那页（实拍见图32-32c③），官方说明文字全在画面里——**「允许切换蜂窝数据」保持关闭**：开着它，iPhone 会「根据信号覆盖和可用情况」在两个号码之间自由选数据线路，你以为在用海外流量，实际可能走了另一条。只收短信、不上网的，数据线路保持主卡即可，这页选主号直接跳过。向导走完，回头确认列表状态：DITO 开关 ON、备注名生效（图27-29③），卡和号码都就位了——接下来验证它到底能不能用：
 
-启用动作本身十几秒，之后 iPhone 还会再弹一次向导：
-
-<figure><img src="/images/2026-12/xesim/fig29-wizard2.webp" alt="图29 iOS 第二轮向导"><div class="fig-cap">图29｜iOS 第二轮向导（实测）：启用后 iPhone 再次弹「添加蜂窝号码」——**卡内每启用一条新配置，iOS 都会弹一次**。和插卡那次（图12）长得一模一样，区别只是这次弹的是你自己的号码。别慌，正常流程。</div></figure>
-
-向导里唯一要停一下的是数据线路那页：
-
-<figure><img src="/images/2026-12/xesim/fig30-cellulardata.webp" alt="图30 蜂窝数据选择"><div class="fig-cap">图30｜蜂窝数据选择（实测）：向导里的关键一页，官方说明文字全在画面里——**「允许切换蜂窝数据」保持关闭**。开着它，iPhone 会「根据信号覆盖和可用情况」在两个号码之间自由选数据线路，你以为在用海外流量，实际可能走了另一条。只收短信、不上网的，数据线路保持主卡即可，这页选主号直接跳过。</div></figure>
-
-向导走完，回头确认列表状态：
-
-<figure><img src="/images/2026-12/xesim/fig31-enabled.webp" alt="图31 启用完成"><div class="fig-cap">图31｜启用完成（实测）：列表里 DITO 开关 ON，备注名生效。到这里，卡和号码都就位了——接下来验证它到底能不能用。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig30-31-wizard.webp" alt="图30-31 iOS 向导四连"><div class="fig-cap">图30-31｜iOS 向导四连（实测）：① 添加蜂窝号码·检测到新号 ② 蜂窝号码标签·主号/数据流量 ③ 默认号码·保持主号 ④ 联系人首选·稍后</div></figure>
 
 ## 七、信号与判读：标签不等于号码 <a id="sec-signal"></a>
 
-启用完去「设置 → 蜂窝网络」，大概率会遇到一个反直觉的画面：
+启用完去「设置 → 蜂窝网络」，大概率会遇到一个反直觉的画面——这条新线路的运营商显示名是「**vf nl**」（Vodafone 荷兰），那是卡内配置文件里写的身份字段（这页看不到号码国籍）；「网络选择」保持自动（全程没手动挑过），实际挂上的是**中国联通**（DITO 在大陆的漫游伙伴），是它自己注册上的。**第一次看到别怀疑买错了卡**：这是卡内配置文件里写的运营商身份字段，不是你的号码国籍。号码是不是菲律宾的，看三处——实名绑定在 DITO 体系里、短信是 DITO 官方号发来的、本机号码国家码 +63（DITO App 账户页可核）。标签随它写，注册才是事实（图32-32c）：
 
-<figure><img src="/images/2026-12/xesim/fig32-linedetail.webp" alt="图32 线路详情判读"><div class="fig-cap">图32｜线路详情（实测）：这条新线路的运营商显示名是「**vf nl**」——Vodafone 荷兰，是卡内配置文件里写的身份字段（这页看不到号码国籍）；「网络选择」保持自动（全程没手动挑过），实际挂上的是**中国联通**（DITO 在大陆的漫游伙伴），是它自己注册上的。**第一次看到别怀疑买错了卡**：这是卡内配置文件里写的运营商身份字段，不是你的号码国籍。号码是不是菲律宾的，看三处——实名绑定在 DITO 体系里、短信是 DITO 官方号发来的、本机号码国家码 +63（DITO App 账户页可核）。标签随它写，注册才是事实。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig32-32c-linedetail.webp" alt="图32-32c 蜂窝网络实况三连"><div class="fig-cap">图32-32c｜蜂窝网络实况三连（实测）：① SIM 卡三条线路 ② vf nl 线路详情·网络选择中国联通 ③ 蜂窝数据选择·「允许切换」关闭</div></figure>
 
 这套「别看标签、看实际注册和实际出口」的判读原则，和[《IP 干不干净怎么看：四步自查，全用免费工具，查完知道要不要换（2026 版）》](/p/ip-check/)里查 IP 是同一个方法论：**自报的名称最不可信，交叉验证才是证据。**
 
@@ -245,19 +211,15 @@ X7 的几个官方硬参数和特性，下单前值得知道（✓官方）：
 
 ### 收验证码：✅ 实测通过
 
-<figure><img src="/images/2026-12/xesim/fig33-smsproof.webp" alt="图33 收码短信证据"><div class="fig-cap">图33｜收码证据（实测）：DITO 发来的账户短信——漫游状态下收短信免费（✓官方口径），OTP 验证码和账户短信都正常到达。**这就是这张卡的本职**：坐在国内，用一个菲律宾号收验证码。哪些平台能收、哪些收不到，得一个一个试，没人能给你打包票。</div></figure>
+证据是 DITO 发来的账户短信——漫游状态下收短信免费（✓官方口径），OTP 验证码和账户短信都正常到达。**这就是这张卡的本职**：坐在国内，用一个菲律宾号收验证码；哪些平台能收、哪些收不到，得一个一个试，没人能给你打包票（图33）：
+
+<figure><img src="/images/2026-12/xesim/fig33-smsproof.webp" alt="图33 收码短信证据"><div class="fig-cap">图33｜收码证据（实测）：DITO 账户短信到达·漫游收短信免费</div></figure>
 
 ### 上网：✗ 实测不通，但一分钱没扣
 
-<figure><img src="/images/2026-12/xesim/fig34-dataswitch.webp" alt="图34 切数据线路"><div class="fig-cap">图34｜切数据线路（实测）：实测前把「蜂窝数据」切到 X7 这条线路——它在系统里显示的名字是「数据流量」，是我给它起的标签；「允许切换蜂窝数据」保持关闭，条件干净，测的就是它。</div></figure>
+实测前先把「蜂窝数据」切到 X7 这条线路——它在系统里显示的名字是「数据流量」，是我给它起的标签；「允许切换蜂窝数据」保持关闭，条件干净，测的就是它。线路切过去，关掉 Wi-Fi，浏览器访问 `ip.sb`——**白屏**：状态栏 4G 满格，但请求就是没有响应。数据没通，扣没扣钱才是底线——回 DITO App 复核余额，**Load ₱50.00 分文未动**：不是烧话费失败，是数据承载根本没建立——DITO 这个套餐的流量是菲律宾国内流量，漫游状态下用不了，而且它没偷扣你的话费：
 
-数据线路切过去之后，实测上网是什么样：
-
-<figure><img src="/images/2026-12/xesim/fig35-whitepage.webp" alt="图35 ip.sb 白屏"><div class="fig-cap">图35｜上网结果（实测）：关掉 Wi-Fi，浏览器访问 `ip.sb`——**白屏**。状态栏 4G 满格，但请求就是没有响应。</div></figure>
-
-数据没通，扣没扣钱才是底线——回 App 看余额：
-
-<figure><img src="/images/2026-12/xesim/fig36-balance.webp" alt="图36 余额复核零扣费"><div class="fig-cap">图36｜零扣费证据（实测）：写卡完成后回 DITO App 复核余额——**Load ₱50.00 分文未动**。不是烧话费失败，是数据承载根本没建立：DITO 这个套餐的流量是菲律宾国内流量，漫游状态下用不了，而且它没偷扣你的话费。</div></figure>
+<figure><img src="/images/2026-12/xesim/fig34-36-data.webp" alt="图34-36 上网实测三连：切数据线路、ip.sb 白屏、零扣费证据"><div class="fig-cap">图34-36｜上网实测三连（实测）：① 切数据线路·指向卡托线路 ② ip.sb 白屏·4G 满格无响应 ③ 零扣费·Load ₱50.00 未动</div></figure>
 
 结论一句话：**DITO 号的本职是收码保号，不是上网**——想在国内用流量上网，那是流量卡的事。哪天真人在菲律宾了，这套套餐在当地照样跑，写卡的操作一点不白费。
 

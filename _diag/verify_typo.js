@@ -6,7 +6,7 @@ const puppeteer = require('puppeteer-core');
   });
   const p = await b.newPage();
   await p.setViewport({width: 1440, height: 1600});
-  const url = process.argv[2] || 'http://localhost:4000/2026/11/14/roogoo-enjoy-card/';
+  const url = process.argv[2] || 'http://localhost:4000/p/roogoo/';
   await p.goto(url, {waitUntil: 'networkidle2', timeout: 60000});
   await new Promise(r => setTimeout(r, 2500));
   const m = await p.evaluate(() => {

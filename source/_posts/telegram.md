@@ -73,7 +73,9 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 
 ### 下载：国区搜不到正版，别装错
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig01-cnstore.webp" alt="图1 国区 App Store 搜 Telegram"><div class="fig-cap">图1｜国区 App Store 搜 Telegram（实测）：只有 Telechat、纸飞机这类第三方套壳，没有官方版。</div></figure><figure><img src="/images/2026-12/telegram/fig02-usstore.webp" alt="图2 美区 App Store 详情页"><div class="fig-cap">图2｜美区 App Store 的 Telegram 详情页（实测）：开发者 Telegram FZ-LLC，版本 13.5.1。</div></figure></div>
+国区 App Store 搜「Telegram」，出来的是 Telechat、纸飞机这类第三方套壳，没有官方版；官方版港区、美区都行——开发者 Telegram FZ-LLC，实测时版本 13.5.1，港区搜索结果里它直接排在社交榜 #1，三屏对照放一起看：
+
+<figure><img src="/images/2026-12/telegram/fig01-02-download.webp" alt="图1-3 下载入口三连：国区搜索结果、港区官方版、美区详情页"><div class="fig-cap">图1-3｜下载入口三连（实测）：① 国区 App Store·只有第三方套壳 ② 港区 App Store·官方版 ③ 美区详情页·官方版</div></figure>
 
 国区搜出来的「Telechat - Direct Telegram」「纸飞机」名字都带 Telegram，开发者没有一个是 Telegram FZ-LLC——**核对开发者名是唯一靠谱的正版判据**。没有海外 Apple ID 的，先看[《美区/外区苹果手机 Apple ID 注册教程：付款方式没有「无」、验证码收不到、注册完下不了 App 怎么办？+86 秒收码，绑虚拟卡直付无需礼品卡，ChatGPT/小火箭正版下载（2026 版）》](/p/appleid/)，注册完回来本文继续。
 
@@ -91,13 +93,13 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 | ip.sb 纯净度 | **100/100**，未发现 VPN ✅ | **100/100**，未发现 VPN ✅ |
 | scamalytics 欺诈分 | 12，Low Risk（注记：商业服务器可能代理流量）✅ | 4，Low Risk，无注记 ✅ |
 
-美区节点的三项检测：
+美区节点的三项检测——ipinfo 看归属和 ASN、ip.sb 看纯净度、scamalytics 看欺诈分，三个工具三屏：
 
-<div class="fig-row cols-3"><figure><img src="/images/2026-12/telegram/fig03-ipinfo-us.webp" alt="图3 美区节点 ipinfo"><div class="fig-cap">图3｜美区节点 ipinfo（实测）：纽约，AS7922 Comcast（住宅）。</div></figure><figure><img src="/images/2026-12/telegram/fig04-ipsb-us.webp" alt="图4 美区节点 ip.sb"><div class="fig-cap">图4｜美区节点 ip.sb（实测）：纯净度 100/100，未发现 VPN。</div></figure><figure><img src="/images/2026-12/telegram/fig05-scamalytics-us.webp" alt="图5 美区节点 scamalytics"><div class="fig-cap">图5｜美区节点 scamalytics（实测）：Fraud Score 12，Low Risk。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig03-05-uscheck.webp" alt="图3-5 美区节点检测三连"><div class="fig-cap">图3-5｜美区节点检测三连（实测）：① ipinfo·归属与 ASN ② ip.sb·纯净度 ③ scamalytics·欺诈分</div></figure>
 
-香港家宽同一套流程，两项：
+香港家宽同一套流程跑两项，纯净度同样满分，欺诈分更低：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig06-ipsb-hk.webp" alt="图6 香港家宽 ip.sb"><div class="fig-cap">图6｜香港家宽 ip.sb（实测）：纯净度同样是 100/100。</div></figure><figure><img src="/images/2026-12/telegram/fig07-scamalytics-hk.webp" alt="图7 香港家宽 scamalytics"><div class="fig-cap">图7｜香港家宽 scamalytics（实测）：Fraud Score 4，Low Risk。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig06-07-hkcheck.webp" alt="图6-7 香港家宽检测两连"><div class="fig-cap">图6-7｜香港家宽检测两连（实测）：① ip.sb·纯净度 ② scamalytics·欺诈分</div></figure>
 
 这组图先记在心里，后面要用它推翻一个想当然的结论：**两套节点的主流检测分数几乎一样好，但注册行为完全不同**。「检测分数高」只是入场券，不是通行证。
 
@@ -114,17 +116,13 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 3. **注意：下一步不是验证码，而是 Add Email**——官方让你先绑一个邮箱「to keep access to your account」，我填了 iCloud 邮箱，邮箱验证码秒到；
 4. 邮箱过了，提交——**弹出来的不是验证码页，是 SMS Fee 墙**。
 
-填号和第一次撞网络错误，前两步的实拍：
+填号、第一次撞网络错误、Add Email、邮箱验证码——第一轮的前四步一屏看全：填号页已选 Hong Kong (China) +852；第一次点 Continue 直接弹网络错误「Please check your internet connection and try again.」，重试后过了——脏环境下的第一信号；下一步不是验证码而是 Add Email，官方让你先绑邮箱「to keep access to your account」，填 iCloud 邮箱后邮箱验证码秒到——邮箱层是通的：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig08-phone852.webp" alt="图8 填号页 Hong Kong +852"><div class="fig-cap">图8｜填号页（实测）：已选 Hong Kong (China) +852。</div></figure><figure><img src="/images/2026-12/telegram/fig09-neterror.webp" alt="图9 网络错误弹窗"><div class="fig-cap">图9｜第一次 Continue 的网络错误弹窗（实测）：脏环境下的第一信号。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig08-11-firsttry.webp" alt="图8-11 第一轮前四步四连"><div class="fig-cap">图8-11｜第一轮前四步四连（实测）：① 填号页·+852 ② 网络错误弹窗 ③ Add Email 页 ④ 邮箱验证码</div></figure>
 
-邮箱层先走一道：
+第四步撞上的墙页长这样——价格 $0.29 / 3 days，国家标注 Hong Kong (China)：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig10-addemail.webp" alt="图10 Add Email 页"><div class="fig-cap">图10｜Add Email 页（实测）：邮箱入口出现在验证码之前。</div></figure><figure><img src="/images/2026-12/telegram/fig11-emailcode.webp" alt="图11 邮箱验证码已收到"><div class="fig-cap">图11｜邮箱验证码已收到（实测）：邮箱层是通的。</div></figure></div>
-
-第四步撞上的墙页，长这样：
-
-<figure><img src="/images/2026-12/telegram/fig12-smsfeewall.webp" alt="图12 SMS Fee 墙页"><div class="fig-cap">图12｜SMS Fee 墙页（实测）：价格 $0.29 / 3 days，国家标注 Hong Kong (China)。</div></figure>
+<figure><img src="/images/2026-12/telegram/fig12-smsfeewall.webp" alt="图12 SMS Fee 墙页"><div class="fig-cap">图12｜SMS Fee 付费墙（实测）</div></figure>
 
 墙页原文照录，三段：
 
@@ -148,13 +146,17 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 | +372 爱沙尼亚 | 显示「已向您的手机号码发送了含有验证码的短信」，码始终没到 | TG 说发了 ≠ 真发了（见图14） |
 | +1 美国 | 提交后 20 分钟内，手机短信 App 真收到了 Telegram 的确认短信 | 唯一走通的组合（见图15） |
 
-三行结果，前两行的实拍：
+三行结果，三个号各有头有尾的实拍。先看 +852——填号继续后，弹的是「我们已经将验证码发送到该帐号其他设备上的 Telegram 应用」——可这个号从没在任何设备登录过，哪来的「其他设备」：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig13-fakelogin.webp" alt="图13 发到其他设备提示"><div class="fig-cap">图13｜「输入密码」页（实测）：提示验证码发到「其他设备上的 Telegram 应用」——但这个号没有任何已登录设备。</div></figure><figure><img src="/images/2026-12/telegram/fig14-et372-nosms.webp" alt="图14 +372 验证码页"><div class="fig-cap">图14｜+372 的「输入验证码」页（实测）：声称短信已发，实际没收到。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig13-852-bypass.webp" alt="图13 +852 旁路两连"><div class="fig-cap">图13｜+852 旁路两连（实测）：① 新号码页·填号点继续 ② 弹「发到其他设备」提示</div></figure>
 
-+1 那行是唯一走通的：
++372 的表现是另一种：填号继续后显示「已向您的手机号码发送了含有验证码的短信」，码始终没到——**TG 说发了 ≠ 真发了**：
 
-<figure><img src="/images/2026-12/telegram/fig15-us1-sms.webp" alt="图15 +1 号收到的确认短信"><div class="fig-cap">图15｜+1 号收到的 Telegram 确认短信（实测）：发件方 +85474。</div></figure>
+<figure><img src="/images/2026-12/telegram/fig14-372-bypass.webp" alt="图14 +372 旁路两连"><div class="fig-cap">图14｜+372 旁路两连（实测）：① 新号码页·填号点继续 ② 显示短信已发送·码始终没到</div></figure>
+
++1 那行是唯一走通的，从填号到收码有头有尾。先看一组时间差：② 帧显示 1:54 已发送、③ 帧的短信 2:17 才落地——这不是 TG 出码慢，这张 +1 是 eSIM，提交时卡还没启用，2:17 启用后才收到短信。**收码晚先查卡是否已启用，别急着判「码没发」**：
+
+<figure><img src="/images/2026-12/telegram/fig15-us1-flow.webp" alt="图15 +1 号旁路三连"><div class="fig-cap">图15｜+1 号旁路三连（实测）：① 新号码页·填号点继续 ② 验证码页·显示已发送 ③ 短信 App·实收 Telegram code</div></figure>
 
 三个号、同一个节点、同一台手机——**只有归属地和节点匹配的 +1 收到了码**。线索全部指向 IP 环境，而不是号码本身。
 
@@ -171,25 +173,17 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 3. 验证码出现在号商微信小程序的收件箱里，时间戳 02:51:44——从提交到出码 **44 秒**；
 4. 输码 → 注册成功，空账号主界面。
 
-重新填号和 Enter Code 两屏：
+四步一次走完的实拍：重新填号（同一个 +852 号）→ Enter Code 页这次明确说短信已发到你这个号 → 验证码出现在号商微信小程序的收件箱里，时间戳 02:51:44——从提交到出码 **44 秒** → 输码注册成功，空账号主界面：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig16-hk-refill.webp" alt="图16 香港家宽重新填号"><div class="fig-cap">图16｜香港家宽下重新填号（实测）：同一个 +852 号。</div></figure><figure><img src="/images/2026-12/telegram/fig17-entercode.webp" alt="图17 Enter Code 页"><div class="fig-cap">图17｜Enter Code 页（实测）：这次明确说短信已发到你这个号。</div></figure></div>
-
-码到达的实拍，收件箱时间戳就是 44 秒的证据：
-
-<figure><img src="/images/2026-12/telegram/fig18-uhb-inbox.webp" alt="图18 游惠宝小程序收件箱"><div class="fig-cap">图18｜游惠宝微信小程序收件箱（实测）：Telegram 码 02:51:44 到达——同屏的 LINE（12-11）、Facebook（12-12）两条历史码，是我在游惠宝篇实测时自己收的，同一个收件箱跨篇对上了。</div></figure>
+<figure><img src="/images/2026-12/telegram/fig16-19-hksuccess.webp" alt="图16-19 香港家宽注册四连"><div class="fig-cap">图16-19｜香港家宽注册四连（实测）：① 重新填号·+852 号 ② Enter Code 页 ③ 游惠宝收件箱·出码 ④ 注册成功·空账号主界面</div></figure>
 
 图18 有个要交代清楚的细节：同屏的 LINE、Facebook 两条历史码，是我在游惠宝篇实测时自己收的——**别拿收件箱里的历史码当「号被用过」的证据，那很可能就是你自己之前收的**。至于这个号本身，第四节旁路实验时它弹过「已发到其他设备」（图13），一度像是号有前史——后来换干净香港家宽 44 秒出码，实锤那是风控伪装，是环境问题不是号的问题（第七节有完整判读）。想知道自己的号干不干净，第四节那个换号流程就是零成本测号法。
 
-输码通过，注册落地：
-
-<figure><img src="/images/2026-12/telegram/fig19-success.webp" alt="图19 注册成功主界面"><div class="fig-cap">图19｜注册成功（实测）：空账号主界面「您还没有任何对话」。</div></figure>
-
 ### +86 加测：直接注册成功
 
-顺手用同一环境测了 +86——填号 → 确认 → **邮箱验证码**（qq.com 收码，页面还带「通过 Apple 登录」备选）→ 短信验证 → 注册成功。**全程没有墙、没有 SMS Fee。**
+顺手用同一环境测了 +86（04:32 实拍）——填号 → 确认弹窗 → **邮箱验证码**（qq.com 收码，页面还带「通过 Apple 登录」备选）→ 短信验证 → 注册成功。**全程没有墙、没有 SMS Fee。**四屏连看（同手机添加账号，+86 新注册）：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig20-cn86-emailcode.webp" alt="图20 +86 邮箱验证码页"><div class="fig-cap">图20｜+86 的邮箱验证码页（实测）：qq.com 收码，带「通过 Apple 登录」备选入口。</div></figure><figure><img src="/images/2026-12/telegram/fig21-cn86-success.webp" alt="图21 +86 注册成功"><div class="fig-cap">图21｜+86 注册成功（实测）：进主界面。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig19b-cn86-full.webp" alt="图19b +86 注册四连"><div class="fig-cap">图19b｜+86 注册四连（实测）：① 填号页·默认区号 +86 ② 确认弹窗 ③ 邮箱验证码·qq.com 收码 ④ 注册成功·进主界面</div></figure>
 
 ### 结论：环境三件套
 
@@ -276,13 +270,9 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 
 ## 八、注册成功的 10 分钟内，把这几件事做完
 
-新号到手先别急着用，照着下面的「目标状态图」把设置对齐——图是设置完成的样子，菜单路径在图注下方的文字里，照着点就行：
+新号到手先别急着用，照着下面的「目标状态图」把设置对齐——图是设置完成的样子，菜单路径在图注下方的文字里，照着点就行。目标状态三屏：隐私上半段的密码锁/两步验证/通行密钥全开、手机号码「不允许任何人」、最后上线同样收紧；下半段的头像与通话收到「我的联系人」；账号生死线——「自动删除我的账号」设到 24 个月最长档：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig22-privacy.webp" alt="图22 隐私和安全目标状态"><div class="fig-cap">图22｜隐私和安全目标状态（实测）：密码锁、两步验证、通行密钥全部开启；手机号码「不允许任何人」；最后上线同样收紧。</div></figure><figure><img src="/images/2026-12/telegram/fig23-privacy2.webp" alt="图23 隐私下半段"><div class="fig-cap">图23｜隐私下半段（实测）：头像「我的联系人」、通话「我的联系人」。</div></figure></div>
-
-账号生死线这一项，单独放大看：
-
-<figure><img src="/images/2026-12/telegram/fig24-autodelete.webp" alt="图24 自动删除账号 24 个月"><div class="fig-cap">图24｜自动删除我的账号（实测）：若离线达 24 个月——最长档。</div></figure>
+<figure><img src="/images/2026-12/telegram/fig22-24-privacy.webp" alt="图22-24 隐私与安全目标状态三连"><div class="fig-cap">图22-24｜隐私与安全目标状态三连（实测）：① 隐私上半段·密码锁/两步验证/通行密钥 ② 隐私下半段·头像与通话 ③ 自动删除账号·24 个月</div></figure>
 
 菜单路径（照着点）：设置 → 隐私和安全 → 两步验证（设密码 + 绑恢复邮箱）→ 通行密钥（创建）→ 手机号码 → 不允许任何人 → 谁能通过号码找到我 → 我的联系人 → 自动删除我的账号 → 24 个月。
 
@@ -298,13 +288,9 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 
 新号设置完，我用另一台手机（iPhone 17 Pro，注意：挂着美区节点）登录前面那台 iPhone 上注册的 +852 账号，把老号登录的完整链路实测了一遍：
 
-登录页与原设备收码两屏：
+登录与收码、2FA 与设备管理，四屏看全：新设备登录页提示「验证码已发到该帐号其他设备上的 Telegram 应用」，页面下方带「点击此处通过短信收取验证码」备选链接；原设备的 Telegram 服务对话（认证蓝勾）里 Login code + New login 通知带着设备型号、系统版本、Location 全部公开；2FA 密码页是换机时的正确出场姿势；设备管理页 iPhone 12 在线 + iPhone 17 Pro「1 分钟之前」双机并排：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig25-logincode-sms.webp" alt="图25 新设备登录收码页"><div class="fig-cap">图25｜新设备登录（实测）：提示「验证码已发到该帐号其他设备上的 Telegram 应用」，页面下方有「点击此处通过短信收取验证码」备选链接。</div></figure><figure><img src="/images/2026-12/telegram/fig26-servicechat.webp" alt="图26 服务对话 Login code"><div class="fig-cap">图26｜原设备 Telegram 服务对话（实测，认证蓝勾）：Login code + New login 通知——设备型号、系统版本、Location 全部公开。</div></figure></div>
-
-2FA 与设备管理两屏：
-
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig27-2fa.webp" alt="图27 两步验证密码页"><div class="fig-cap">图27｜两步验证密码页（实测）：2FA 在换机时的正确出场姿势。</div></figure><figure><img src="/images/2026-12/telegram/fig28-devices.webp" alt="图28 设备管理页双机在线"><div class="fig-cap">图28｜设备管理页（实测）：iPhone 12 在线 + iPhone 17 Pro「1 分钟之前」，双机并排。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig25-28-oldlogin.webp" alt="图25-28 老号换机登录四连"><div class="fig-cap">图25-28｜老号换机登录四连（实测）：① 新设备登录·码发到其他设备 ② 服务对话·Login code ③ 两步验证密码页 ④ 设备管理·双机在线</div></figure>
 
 这条链路信息量很大：
 
@@ -321,11 +307,11 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 
 新号别上来就猛发消息。社区的养号节奏是 0-3-7：第 0 天只完善资料，第 3 天开始少量互动，第 7 天再正常使用 ⚠️（社区口径，没有官方文档支持，但成本为零、没有坏处）。
 
-判断和自查账号状态，用官方机器人——认机器人与官方回复两屏：
+判断和自查账号状态，用官方机器人。先认对门：搜索 @SpamBot，认准带认证蓝勾的 Spam Info Bot（月活 35,529,663）——旁边那个「解除双向限制」的 @SpamBotFi 是山寨：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig29-spambot.webp" alt="图29 SpamBot 官方与山寨"><div class="fig-cap">图29｜搜索 @SpamBot 的结果页（实测）：认准带认证蓝勾的 Spam Info Bot（月活 35,529,663）——旁边那个「解除双向限制」的 @SpamBotFi 是山寨。</div></figure><figure><img src="/images/2026-12/telegram/fig30-spambot-reply.webp" alt="图30 SpamBot 官方回复"><div class="fig-cap">图30｜官方 Bot 的回复原文（实测）：通用警示段落 + 两个出口（申诉 / Premium）。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig29-spambot.webp" alt="图29 SpamBot 官方三连"><div class="fig-cap">图29｜SpamBot 官方三连（实测）：① 搜索结果页·认准蓝勾 ② 官方对话开始页 ③ /start 官方回复原文</div></figure>
 
-三个要点：
+官方回复原文见上图③帧，三个要点：
 
 1. **认准蓝勾**。搜 Spambot 会出来一堆仿冒的，名字一个字不差、没有认证标、简介写「解除双向限制」的都在骗——官方 Bot 只查状态和申诉，从不承诺「解除限制」收费服务；
 2. **官方原话照录**：「Unfortunately, some phone numbers may trigger a harsh response from our anti-spam systems. If you think this is the case with you, you can submit a complaint to our moderators or **subscribe to Telegram Premium to get less strict limits**.」——注意这是通用警示文案，不是「你的号被标记」的判定；怀疑被限就走申诉入口；
@@ -361,7 +347,11 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 
 下单与退款的余额对照：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig31-herosms-order.webp" alt="图31 HeroSMS 下单页"><div class="fig-cap">图31｜下单后的「我的购买」页（实测）：余额 $9.3697，订单等待短信中。</div></figure><figure><img src="/images/2026-12/telegram/fig32-herosms-refund.webp" alt="图32 HeroSMS 退款到账"><div class="fig-cap">图32｜20 分钟超时后（实测）：余额 10.0197 美元，正好退回 0.65 美元。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig31-herosms-order.webp" alt="图31 HeroSMS 下单页"><div class="fig-cap">图31｜下单后的「我的购买」页（实测）</div></figure>
+
+20 分钟超时后，同一个页面再截一张做对照：
+
+<figure><img src="/images/2026-12/telegram/fig32-herosms-refund.webp" alt="图32 HeroSMS 退款到账"><div class="fig-cap">图32｜20 分钟超时后退款到账（实测）</div></figure>
 
 丑话三条，一条都不能省：
 
@@ -384,13 +374,17 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 
 {% note info %}**现成 Telegram 账号**：accboy 商店（邀请链接：<https://acc15905938.acceboy.com>），TG 商品接码直登号 ¥37 起、注册满半年 ¥49~55、月会员 ¥79（原价 ¥150，网站自动折扣 -¥71），**促销码 xiexiaoer 每个账号限用一次**，在自动折扣上再减 ¥5。这是邀请性质的分发链接——你省 5 元，我拿对应邀请回报，除此之外无其他关联。买了号的同学：**下面的保全动作和第十四节红线表同样适用**，现成号不等于免疫号。{% endnote %}
 
-商品页如实拍：
+商品页如实拍——接码直登号 ¥37 起、直登+汉化包 ¥41、注册满半年 ¥49、满一年 ¥59、月会员 ¥79（原价 ¥150，网站自动折扣 -¥71），多 SKU 多价格，以下单页实价为准：
 
-<figure><img src="/images/2026-12/telegram/fig33-accboy-shop.webp" alt="图33 accboy 商品页"><div class="fig-cap">图33｜accboy 商品页（✓ 商品页实拍）：接码直登号 ¥37 起、直登+汉化包 ¥41、注册满半年 ¥49、满一年 ¥59、月会员 ¥79（原价 ¥150，自动折扣 -¥71）——多 SKU 多价格，以下单页实价为准。</div></figure>
+<figure><img src="/images/2026-12/telegram/fig33-accboy-shop.webp" alt="图33 accboy 商品页"><div class="fig-cap">图33｜accboy 商品页（✓ 商品页实拍）</div></figure>
 
-我自己的真实订单与号商自带提示：
+我自己的真实订单——2026-11-03 下单，接码直登号+汉化包 ¥49.2，已完成：
 
-<div class="fig-row"><figure><img src="/images/2026-12/telegram/fig34-accboy-order.webp" alt="图34 accboy 订单记录"><div class="fig-cap">图34｜我自己的真实订单（实测）：2026-11-03，接码直登号+汉化包 ¥49.2，已完成。</div></figure><figure><img src="/images/2026-12/telegram/fig35-accboy-credential.webp" alt="图35 账密弹窗提示"><div class="fig-cap">图35｜账密弹窗（✓ 商品页实拍）：号商自带提示「接码地址有期限，登录后请绑定相关邮箱账号」。</div></figure></div>
+<figure><img src="/images/2026-12/telegram/fig34-accboy-order.webp" alt="图34 accboy 订单记录"><div class="fig-cap">图34｜accboy 订单记录（实测）</div></figure>
+
+号商自带的账密提示弹窗也要看一眼——自带提示「接码地址有期限，登录后请绑定相关邮箱账号」：
+
+<figure><img src="/images/2026-12/telegram/fig35-accboy-credential.webp" alt="图35 账密弹窗提示"><div class="fig-cap">图35｜账密提示弹窗（✓ 商品页实拍）</div></figure>
 
 两个诚实提醒：
 
