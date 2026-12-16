@@ -150,6 +150,10 @@ description: 乌龟卡（eSIM.GG +372 爱沙尼亚号）办理实测：无需实
 
 <figure><img src="/images/2026-12/estonia/fig28-services.webp" alt="图28 官方后台·服务设置"><div class="fig-cap">图28｜官方后台·服务设置（实测）：四开关已启用·呼叫转移免费·黄条拦截警告</div></figure>
 
+服务设置整页也留一张档——上面费用控制区还有 GPRS 每日限额的「实验性功能」提示，四开关与呼叫转移全在这页（图28b）：
+
+<figure><img src="/images/2026-12/estonia/fig28b-services-full.webp" alt="图28b 官方后台·服务设置全页"><div class="fig-cap">图28b｜官方后台·服务设置全页（实测，12-16）：GPRS 限额实验性黄条·四开关已启用·呼叫转移免费·拦截警告</div></figure>
+
 排查侧还有个现成工具，收码实测前顺手跑了一遍（12-12 20:46）：平台「诊断」标签实时显示线路活动——收到短信、数据连接、位置更新（移动国家码/网络码 460/01，就是中国联通），右上角就是「发送测试短信」按钮。<strong>判读：收不到码先别慌，这页就是平台的「线路体检中心」</strong>（图29）：
 
 <figure><img src="/images/2026-12/estonia/fig29-diagnose.webp" alt="图29 线路诊断·发送测试短信"><div class="fig-cap">图29｜线路诊断·发送测试短信（实测）：线路活动实时流·460/01 联通落地·发送测试短信按钮</div></figure>
@@ -215,6 +219,10 @@ IP 是真塔林，接着验直连：Safari 直连打开 OpenAI 官网正常出�
 平台侧的用量统计兜底，这条线真实在跑（图46）：
 
 <figure><img src="/images/2026-12/estonia/fig46-usage.webp" alt="图46 用量统计"><div class="fig-cap">图46｜用量统计（实测）：已实跑 41.26 MB / 5.00 GB</div></figure>
+
+使用量页还能回答语音和短信两个问题：短信总数 1 条、扣 €0.24——是 +44 苹果 iMessage 激活时系统自动触发的，不是人工测试，人工收发未测；通话总数 0，与「直拨不可用」的官方口径互为印证；流量当期已实跑 692.6 MiB（图46b）：
+
+<figure><img src="/images/2026-12/estonia/fig46b-usage-sms.webp" alt="图46b 使用量页·短信通道旁证"><div class="fig-cap">图46b｜使用量页（实测）：流量 692.6 MiB 在跑·短信 1 条 €0.24·通话 0——iMessage 激活自动触发非人工</div></figure>
 
 ### 收码实测：全程不开代理，WhatsApp 两分钟注册成功
 
