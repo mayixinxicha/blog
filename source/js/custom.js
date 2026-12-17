@@ -613,14 +613,15 @@ function xeInitGrid6() {
   var top = document.querySelector("#home_top .swiper_container_card");
   var group = document.querySelector("#home_top .topGroup");
   if (!top || !group || document.querySelector(".xe-grid6")) return;
-  /* 前三格链接动态读电脑端「开卡/办号/订AI」聚合卡（categoryGroup 手机端仅 CSS 隐藏、DOM 仍在），两端永不脱钩 */
+  /* 前三格链接（2026-12-17 用户拍板）：开卡/办号静态指分类页——聚合页宽表格手机端信息不全，
+     分类页与导航菜单两端一致、URL 稳定零维护；订AI 仍动态读聚合卡（AI订阅分类尚无文章，撞守卫，有首篇后再切） */
   var agg = [];
   document.querySelectorAll(".categoryGroup .categoryItem a[href]").forEach(function (a) {
     agg.push(a.getAttribute("href"));
   });
   var items = [
-    { t: "开卡", s: "实测·费率对比", href: agg[0] || "/card/", bg: "linear-gradient(135deg,#4fc97e,#2f9e63)", ico: "💳" },
-    { t: "办号", s: "eSIM + AppleID", href: agg[1] || "/esim/", bg: "linear-gradient(135deg,#3fa9f5,#2f86c9)", ico: "🛂" },
+    { t: "开卡", s: "U 卡 · 实测", href: "/categories/虚拟卡库/", bg: "linear-gradient(135deg,#4fc97e,#2f9e63)", ico: "💳" },
+    { t: "办号", s: "eSIM + AppleID", href: "/categories/海外账号/", bg: "linear-gradient(135deg,#3fa9f5,#2f86c9)", ico: "🛂" },
     { t: "订AI", s: "GPT·Claude 等", href: agg[2] || "/ai-subscription/", bg: "linear-gradient(135deg,#ff5e7a,#e6455f)", ico: "🤖" },
     { t: "网络", s: "环境 · IP 验收", href: "/categories/网络环境/", bg: "linear-gradient(135deg,#ff9d42,#ef8325)", ico: "🌐" },
     { t: "项目", s: "实测 · 教程", href: "/categories/实测项目/", bg: "linear-gradient(135deg,#2e9bab,#237a88)", ico: "📝" },
