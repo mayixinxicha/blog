@@ -110,22 +110,12 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 - **居住地选「中国台湾」**（App 里显示为「台湾」）。这张卡的申请资格检查就认这个地区；
 - 用定位还是手选都行，选完核对一眼再点「创建账户」。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/bybit/step1-1.webp" alt="首页注册入口"><div class="fig-cap">左：首页｜橙色「注册」按钮</div></figure>
-  <figure><img src="/images/2026-11/bybit/step1-2.webp" alt="居住地选择"><div class="fig-cap">右：居住地｜选中国台湾（App 里显示为「台湾」）</div></figure>
-</div>
-
+<figure><img src="/images/2026-11/bybit/fig02-05-register.webp" alt="fig02-05-register"><div class="fig-cap">注册四连：① 首页注册入口 ② 居住地选中国台湾 ③ 手动填邀请码 ④ 设置密码</div></figure>
 接着填邮箱，邀请码一栏填 `6GJL7E6`，勾上服务条款，点「立即注册」。
 
 **填对了会有反馈**：右侧显示绿色小字「✓ 受邀好友奖励」——看到它才算生效。邮箱支持 Google / Apple / Telegram 一键注册，但后面一样要过身份认证，别想跳。
 
-![邀请码填写](/images/2026-11/bybit/step1-3.webp)
-<div class="fig-cap">邀请码：填 6GJL7E6，右侧亮「✓ 受邀好友奖励」才算生效。</div>
-
 最后设置登录密码：8-30 位，至少一个大写字母、一个小写字母、一个数字。几条要求全亮勾，按钮才会变亮（下图为未输入时的初始状态）。
-
-![设置密码](/images/2026-11/bybit/step1-4.webp)
-<div class="fig-cap">密码：8-30 位，大小写 + 数字，几条要求全亮勾按钮才亮（图为未输入时的状态）。</div>
 
 {% note info %}
 <span class="note-hd">卡住了怎么办</span>
@@ -142,28 +132,17 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 
 注册完登录，首页会出现「花几分钟完成身份认证」的引导，点「去认证」。
 
-![首页认证引导](/images/2026-11/bybit/step2-1.webp)
-<div class="fig-cap">首页引导：点「去认证」。</div>
-
+<figure><img src="/images/2026-11/bybit/fig06-09-verify.webp" alt="fig06-09-verify"><div class="fig-cap">身份认证四连：① 首页认证引导 ② 选择证件 ③ 审核中 ④ 已认证（标准）</div></figure>
 认证页有两个下拉，这里是第二个坑点：
 
 - **证件签发国家：选「中国」**；
 - **证件类型：选「身份证」**（页面上标了「推荐」）。
 
-![证件选择](/images/2026-11/bybit/step2-2.webp)
-<div class="fig-cap">选证件：签发国家选中国、类型选身份证。</div>
-
 > **这两处不是矛盾，是这么设计的**：居住地决定卡的开卡区，签发国家决定用什么证件认证。选反了会卡在资格检查。
 
 然后按提示拍身份证正反面、做人脸识别，提交。页面写「预计 5 分钟完成；高峰期可能略有延迟」。
 
-![审核中](/images/2026-11/bybit/step2-3.webp)
-<div class="fig-cap">审核中：页面标「预计 5 分钟」。</div>
-
 审核通过，状态变「已认证（标准）」。下方会弹「充值至少 $75，即享限时奖励」这类迎新活动——**活动随缘参与，别为凑奖励多充钱**，原则还是用多少充多少。
-
-![已认证](/images/2026-11/bybit/step2-4.webp)
-<div class="fig-cap">已认证（标准），下方是充值奖励活动入口。</div>
 
 {% note info %}
 <span class="note-hd">卡住了怎么办</span>
@@ -178,15 +157,8 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 
 认证通过后，先别急着申卡——手机号没绑，后面收不到交易通知。点左上角头像进用户中心。
 
-![图4｜用户中心](/images/2026-11/bybit/step3-user.webp)
-<div class="fig-cap">图4｜「Bybit Card 立即申请」的入口也在这张图里，第④步就是从这进的。</div>
-
+<figure><img src="/images/2026-11/bybit/fig10-12-phone.webp" alt="fig10-12-phone"><div class="fig-cap">绑定手机三连：① 用户中心（图4）② 手机号未设置 ③ 绑定完成（已打码）</div></figure>
 进「安全设置」，基础防护里点「手机号」，按提示绑定。
-
-<div class="fig-row">
-  <figure><img src="/images/2026-11/bybit/step3-phone-before.webp" alt="手机号未设置"><div class="fig-cap">左：手机号未设置</div></figure>
-  <figure><img src="/images/2026-11/bybit/step3-phone-after.webp" alt="手机号已绑定"><div class="fig-cap">右：绑定完成（号码已打码）</div></figure>
-</div>
 
 大陆 +86 号码直接能用，不用海外号。顺手把「谷歌身份验证器」也开了——后面大额操作要二次验证，提前开省得回头折腾。
 
@@ -203,13 +175,8 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 
 回到用户中心点「Bybit Card」，进入卡片页。
 
-![卡片入口](/images/2026-11/bybit/step4-entry.webp)
-<div class="fig-cap">卡片入口｜2%-10% 返现、免年费、每月前 $150 ATM 免手续费，橙色按钮右上角 <strong>Free = 0 开卡费</strong>。</div>
-
+<figure><img src="/images/2026-11/bybit/fig13-15-apply.webp" alt="fig13-15-apply"><div class="fig-cap">申请卡片三连：① 卡片入口 ② 资格检查 ③ 附加信息四个下拉</div></figure>
 进卡片页会先做一次资格检查，绿勾才算过——没有这个勾回第①步查居住地：
-
-![资格检查](/images/2026-11/bybit/step4-eligibility.webp)
-<div class="fig-cap">资格检查｜居住地 Taiwan，「您符合资格」绿勾。</div>
 
 接下来这页是附加信息（Additional Info），四个英文下拉——页面没中文提示，第一次来容易懵，直接照抄这组：
 
@@ -221,9 +188,6 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 | Your annual income?（年收入区间） | $10,000 – $99,999（如实选，区间不影响申卡） |
 
 **这几项里唯一会被挑的是第 2 和第 3 项**：就业状态选 Self-employed、收入来源却选 Salary，前后矛盾，等于自己给自己埋雷。两个一起改，或者都按受雇填。
-
-![附加信息四个下拉](/images/2026-11/bybit/step4-addinfo.webp)
-<div class="fig-cap">附加信息｜四个英文下拉照上表抄。</div>
 
 {% note warning %}
 <span class="note-hd">注意</span>｜**地址请填你能解释得清的那个**——真被风控问到，你得答得上来为什么住这儿。生成器只帮你把字段格式对齐，不替你解释。
@@ -241,18 +205,10 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 | Province | 同级行政区，如 Shalu District |
 | Postal Code | 生成器给的邮编 |
 
-![英文地址表单](/images/2026-11/bybit/step4-address.webp)
-<div class="fig-cap">英文地址表单｜生成器只对齐格式，地址要能说清来路。</div>
-
+<figure><img src="/images/2026-11/bybit/fig16-18-apply2.webp" alt="fig16-18-apply2"><div class="fig-cap">申请信息三连：① 英文地址表单 ② 确认信息 ③ 提交后审核中</div></figure>
 下一步确认信息页：核对 Email 和手机号，底部还有个「推荐码」，填 `6GJL7E6`——不影响你的任何权益，填上算对这篇教程的支持（为什么，开头利益披露说过）；然后勾两条条款，点「提交」。
 
-![确认信息](/images/2026-11/bybit/step4-confirm.webp)
-<div class="fig-cap">确认信息｜只有邮箱和手机号能改——地区在第①步已锁定，务必一次选对。</div>
-
 提交后进审核，「通常几分钟，特殊情况下最多 7 个工作日」，本单几分钟批完：
-
-![审核中](/images/2026-11/bybit/step4-review.webp)
-<div class="fig-cap">审核中｜「通常几分钟，特殊情况下最多 7 个工作日」，本单几分钟批完。</div>
 
 {% note info %}
 <span class="note-hd">卡住了怎么办</span>
@@ -268,11 +224,7 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 
 审核通过回到卡片页，卡面就出来了。申请记录里能看到这条通过凭证：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/bybit/step5-history.webp" alt="申请记录"><div class="fig-cap">左：Application History｜卡类型 Virtual、状态已激活、Approved，绿字见着就是成了</div></figure>
-  <figure><img src="/images/2026-11/bybit/step5-carddetail.webp" alt="虚拟卡详情"><div class="fig-cap">右：卡详情｜卡号、到期日、CVC、持卡人姓名全在这一页，点小眼睛图标显示（敏感字段已打码）</div></figure>
-</div>
-
+<figure><img src="/images/2026-11/bybit/fig19-21-card.webp" alt="fig19-21-card"><div class="fig-cap">开卡结果三连：① 申请记录 Approved ② 卡详情（敏感字段已打码） ③ 卡片页</div></figure>
 卡详情里有一样东西先给你打预防针：**「签发国家/地区」显示 Kazakhstan 不是开错区**——那是发卡机构的注册地，不是卡组织，也不决定苹果钱包支不支持。
 
 那到底按哪个计划发的卡？看两个地方，页面上都写着：
@@ -282,18 +234,10 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 | **卡面有效期** | 2029 年 10 月（**3 年期**） | 亚太区计划是 6 年期；3 年期对应哈萨克 / AIFC 计划 |
 | **卡片页按钮** | 有 `Add to Apple Wallet` | 有这个按钮 = 官方把它算作支持 Apple Pay 的卡 |
 
-![卡片页](/images/2026-11/bybit/step5-cardpage.webp)
-<div class="fig-cap">卡片页｜虚拟卡 ····6223、Spending Power 0.00（没充钱余额 0 正常）；「解锁 26 USDT 迎新奖励」<strong>要手动点报名</strong>，倒计时 14 天；上表说的那个按钮就在这页。</div>
-
-![图11｜限额与费率](/images/2026-11/bybit/step5-limits.webp)
-<div class="fig-cap">图11｜<strong>日限额 15,000 USD、ATM 日限额 1,000 USD；年费：免费；境外交易手续费 2%；国际交易手续费 2%。</strong>这四个数就是这张卡的成本底牌，<strong>截图存下来</strong>。注意「$150 免手续费」和「日限额 1,000 USD」是两件事：前者是每月免掉的 ATM 手续费额度，后者是每天最多能取多少。</div>
-
+<figure><img src="/images/2026-11/bybit/fig22-23-controls.webp" alt="fig22-23-controls"><div class="fig-cap">卡片管理两连：① 限额与费率（图11）② 更多操作（图12）</div></figure>
 **那两行 2% 不是要收两次**：卡片页并排列了「境外交易手续费 2%」和「国际交易手续费 2%」，看着像要收两笔。但第三节微信首刷那笔的明细（图19）里只有一条外币交易手续费 1.9%，没有第二笔——这两行大概率是同一个费的两个标签。会不会叠收，我只有一笔数据，不下结论——你刷第二笔时自己看一眼明细。
 
 最后看一眼「更多操作」，有几个开关跟你钱包安全直接相关：
-
-![图12｜更多操作](/images/2026-11/bybit/step5-controls.webp)
-<div class="fig-cap">图12｜底部三个交易控制开关：线上交易（<strong>默认开</strong>）、非 3DS 在线交易（<strong>默认开</strong>）、ATM 提现（默认关）。<strong>「非 3DS 在线交易」别顺手关掉</strong>——微信、部分境外订阅走的都是不走 3DS 的通道，关了这个开关它们会直接失败。这个开关同时也是欺诈风险的入口，自己权衡：<strong>绑了微信就别关</strong>。页面上还有 <code>CVC 解锁</code>、<code>Reset PIN</code>、<code>Lost/Stolen</code>、<code>终止</code> 四个入口，后面第五节会用到。</div>
 
 {% note info %}
 <span class="note-hd">卡住了怎么办</span>
@@ -308,13 +252,13 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 
 卡是 0 余额开的，充钱才刷卡。卡片页点「充值」。
 
-![图13｜选择支付方式](/images/2026-11/bybit/step6-paymethod.webp)
-<div class="fig-cap">图13｜充值三条路（图中先显示两条，点「查看更多」见第三条）：「存入加密货币」（推荐）——从链上钱包或其他交易所转入；「用 TWD 买币」要走台币通道，大陆用户直接选第一条；「从 Bybit 用户处收款」是用不上的。</div>
-
+<figure><img src="/images/2026-11/bybit/fig24-27-deposit.webp" alt="fig24-27-deposit"><div class="fig-cap">充值到账四连：① 选择支付方式（图13）② 币安提现记录 ③ Bybit 资产记录 ④ Spending Power（图16）</div></figure>
 选 USDT，接下来这页是**全文最不能出错的一步**。
 
 ![图14｜USDT 充值网络列表](/images/2026-11/bybit/deposit-networks.webp)
-<div class="fig-cap">图14｜<strong>一屏 8 个网络，往下还能滚</strong>：BSC(BEP20)、Ethereum(ERC20)、TRON(TRC20)、Mantle(USDT0)、APTOS、TON、Plasma(USDT0)、SOL。这里有两个数必须看：<strong>①「充值到账」后面的确认次数，越少到账越快</strong>——APTOS、TON 1 次，ERC20 6 次，TRC20 20 次，BSC 60 次，SOL 要 200 次；<strong>②最低充值 0.005 USDT</strong>，低于这个数别充，充了不到账。<strong>页顶那句话是官方写的</strong>：「请确保充值时所选的链类型与提币时所选的链类型一致。」选错了，钱不一定会退回来。</div>
+<div class="fig-cap">图14｜USDT 充值网络列表：一屏 8 个网络往下还能滚，看确认次数和最低充值——选错链钱不一定退回（官方原话在下方）。</div>
+
+这页两个数必须看：**①「充值到账」后面的确认次数，越少到账越快**——APTOS、TON 1 次，ERC20 6 次，TRC20 20 次，BSC 60 次，SOL 要 200 次；**②最低充值 0.005 USDT**，低于这个数别充，充了不到账。页顶那句官方原话照录：「请确保充值时所选的链类型与提币时所选的链类型一致。」选错了，钱不一定会退回来。
 
 我走的是 **BSC**（60 次确认），从币安提出来到 Bybit 入账两分钟级，和这个确认数对得上。
 
@@ -324,18 +268,9 @@ description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注�
 
 去你的交易所（币安 / OKX 都行）提币——两家开户、买入 USDT 的全流程实测见[《币安 Binance 买USDT 实测》](/p/binance/)与[《欧易 OKX 买USDT 实测》](/p/okx/)；**网络一定选和 Bybit 充值页一致的那个**。
 
-![币安提现记录](/images/2026-11/bybit/step6-binance.webp)
-<div class="fig-cap">币安提现｜4.99 USDT、BSC 网络、手续费 0.01、已完成（地址与哈希只留首尾）。</div>
-
 Bybit 侧看到这条才算落地：
 
-![Bybit 资产记录](/images/2026-11/bybit/step6-deposit.webp)
-<div class="fig-cap">Bybit 资产记录｜「充值 USDT +4.99」——到账见着这行才算落地。</div>
-
 回到卡片页看余额。
-
-![图16｜卡片 Spending Power](/images/2026-11/bybit/step6-balance.webp)
-<div class="fig-cap">图16｜入金 4.99，卡片可用 4.92——差的 0.07 是 USDT 折算成美元的损耗（约 1.4%），不是丢了，是换汇成本。另外注意：<strong>卡不设单独钱包，Spending Power 直接跟账户资金联动</strong>，账户里有多少就能刷多少，没有「钱充错地方」这回事。</div>
 
 {% note info %}
 <span class="note-hd">卡住了怎么办</span>
@@ -358,9 +293,7 @@ Bybit 侧看到这条才算落地：
 
 安卓党走 Google 钱包：设置 → 钱包和订阅 → 添加付款方式 → 输卡号 → 过验证。
 
-![图17｜Google 钱包](/images/2026-11/bybit/gpay-wallet.webp)
-<div class="fig-cap">图17｜Mastercard ••••6223 已经挂进支付方式列表，和本机原有卡并列。绑卡时 Google 会做一笔 <strong>0 美元</strong>预授权验证，交易列表里那条 <code>GOOGLE*TEMPORARY HOLD</code> 就是它，正常现象，过几天自己消失。</div>
-
+<figure><img src="/images/2026-11/bybit/fig28-30-bindpay.webp" alt="fig28-30-bindpay"><div class="fig-cap">绑卡支付三连：① Google 钱包（图17）② 微信绑卡成功 ③ 微信支付成功</div></figure>
 **这条和 Roogoo 那张卡不一样**：Roogoo 绑卡会扣 0.1 U 的「0 元授权」费，Bybit 是干干净净的 0 美元（图20 那两笔 `-0.00 USD`）。两篇连着看的人容易记混。
 
 ### 2. 微信 + 首刷：点了一单外卖
@@ -369,19 +302,11 @@ Bybit 侧看到这条才算落地：
 
 绑定成功后先看一眼银行卡列表：
 
-![微信绑卡成功](/images/2026-11/bybit/wechat-bind.webp)
-<div class="fig-cap">微信绑卡成功｜MASTERCARD ••••6223 出现在银行卡列表。</div>
-
 绑完我直接下了单外卖试试水：
-
-![微信支付成功](/images/2026-11/bybit/wechat-pay.webp)
-<div class="fig-cap">微信支付｜美团 ¥20.60 支付成功，「微信支付已免除国际卡手续费」——首绑 90 天内每天前 1000 元额度免微信手续费（活动到 2026-12-31）。</div>
 
 那 Bybit 侧到底扣了多少？这一页是全篇最值钱的一张图。
 
-![图19｜交易详情：这笔钱怎么算的](/images/2026-11/bybit/transaction-detail.webp)
-<div class="fig-cap">图19｜页面给的是四行数，一个都不多：<strong>本地金额 20.60 CNY</strong> ／ <strong>交易金额 3.09 USD</strong> ／ <strong>外币交易手续费 1.9%（0.06 USD）</strong> ／ <strong>合计 3.15 USD</strong>。3.09 + 0.06 = 3.15，加法对得上。20.60 换 3.09，隐含汇率约 6.67——<strong>页面没写按什么价换的，我也不反推</strong>，以你账单上的显示为准。手续费换算成钱是 <strong>0.06 USD，约四毛</strong>：小额感觉不出来，但它按比例走，金额越大越明显。页面标 2%、这一笔实收 1.9%，差的那点大概率是折算取整，<strong>别按「它比标称便宜」去理解</strong>。</div>
-
+<figure><img src="/images/2026-11/bybit/fig31-32-txn.webp" alt="fig31-32-txn"><div class="fig-cap">交易记录两连：① 交易详情（图19）② 交易列表（图20）</div></figure>
 这张图还有三个细节，值得单独讲：
 
 **① 状态是「进行中」，不是「已完成」。** 这时候钱已经从可用余额里划走，但还没真正结算给商户。所以看到「余额少了一笔、状态还挂着进行中」，是正常的，不是被盗刷。等商户结算，状态才会变。
@@ -391,9 +316,6 @@ Bybit 侧看到这条才算落地：
 **③ 商户名显示 `WEIXIN*Meituan platfor`**，这是走微信支付通道的标识（`platfor` 是 `platform` 被截断），不是记错了商户。
 
 交易列表里还有两笔 0.00：`tenpay` 是绑微信那次，`GOOGLE*TEMPORARY HOLD` 是加进 Google 钱包那次——都是验证用的临时授权，过几天自动消失。
-
-![图20｜交易列表：三笔，两笔记 0.00](/images/2026-11/bybit/transaction-list.webp)
-<div class="fig-cap">图20｜20:34 加进 Google 钱包 → 20:44 绑微信 → 20:56 刷出第一单。<strong>加卡那两笔都是 -0.00 USD</strong>——这就是「绑卡不收验证费」的证据，不是扣款失败。</div>
 
 **首刷小结**：¥20.60 的外卖，微信侧 0 手续费，Bybit 侧收 1.9%（约四毛），同时到账等额积分。**小额日常消费可用，成本可接受；大额消费记得它背后站着 2% 费率。**
 
@@ -406,7 +328,9 @@ Bybit 侧看到这条才算落地：
 - 实体卡页的 `Support` 栏，Apple Pay 和 G Pay 两个徽章都在（第四节「实体卡」图）。
 
 ![图21｜Apple Pay 引导弹窗](/images/2026-11/bybit/applepay-promo.webp)
-<div class="fig-cap">图21｜App 主动弹的「全新支持 Apple Pay」，是官方在推这个入口的直接证据。注意底下那行 <code>Base: 2% 返现</code>——返现的 Base 档就是从每笔消费里出的。</div>
+<div class="fig-cap">图21｜App 主动弹的「全新支持 Apple Pay」弹窗——官方在推这个入口的直接证据。</div>
+
+注意弹窗底下那行 `Base: 2% 返现`——返现的 Base 档就是从每笔消费里出的。
 
 **但我这次没走完绑定流程，所以不给「一定能绑上」的结论。** 想试的话：点那个按钮 → 选你的 Mastercard 虚拟卡 → 确认加入。
 
@@ -423,11 +347,7 @@ Bybit 侧看到这条才算落地：
 
 虚拟卡不是唯一选项，账户里还有两张可以申，按需选：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/bybit/physical-card.webp" alt="Mastercard 实体卡"><div class="fig-cap">左：实体卡｜美元卡，签发地 Kazakhstan，Support 栏 Apple Pay 和 G Pay 都在；工本费 5 USDT、需 Tier 2</div></figure>
-  <figure><img src="/images/2026-11/bybit/hk-visa.webp" alt="Visa Platinum Business"><div class="fig-cap">右：香港那张｜Visa Platinum Business，签发地 Hong Kong，免年费，日 10 万 / 月 35 万 / 年 90 万 USD；Support 栏只列 G Pay</div></figure>
-</div>
-
+<figure><img src="/images/2026-11/bybit/fig33-34-cards.webp" alt="fig33-34-cards"><div class="fig-cap">其他卡型两连：① 实体 Mastercard ② 香港 Visa Platinum Business</div></figure>
 | 卡种 | 卡组织 | 签发计划 | 开卡成本 | 数字钱包（App 界面） | 适合 |
 | --- | --- | --- | --- | --- | --- |
 | Mastercard 虚拟卡（本文主角） | Mastercard | 哈萨克 / AIFC，从台湾区入口申请 | 0 | Apple Pay ✓ / Google Pay ✓；微信 ✓（实测） | 订阅 + 日常小额，大多数人的答案 |

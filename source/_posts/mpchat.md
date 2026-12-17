@@ -68,7 +68,7 @@ description: 边做边截图的 MPChat 云影卡（USDT 卡）开卡实录：大
 1. 一个能收验证码的 +86 手机号；
 2. 身份证（一级认证用的证件）；
 3. 一个邮箱（Gmail、QQ 邮箱都行，开卡前必须绑定）；
-4. 至少 15 USDT（链上充值最低 15，见第⑥步）；还没有 USDT 的，买入流程见[《币安 Binance 买USDT 实测》](/p/binance/)与[《欧易 OKX 买USDT 实测》](/p/okx/)。
+4. 至少 15 USDT（链上充值最低 15，见第⑥步）。
 
 第五样不用你准备，我直接给你——**邀请链接 <https://mp.net/i/mp_fkrgj2>** 或邀请码 `12899331`，开卡返 5 USDT，两条路效果一样（第②步有详细位置）。
 
@@ -195,7 +195,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 充值方式二选一：
 
-- **链上充值**：TRC20 / BEP20 / ERC20 三条网络，**最低充值 15 USDT**——注意不是 10，低于 15 不入账；
+- **链上充值**：TRC20 / BEP20 / ERC20 三条网络，**最低充值 15 USDT**——注意不是 10，低于 15 不入账；还没有 USDT 的，买入流程见[《币安 Binance 买USDT 实测》](/p/binance/)与[《欧易 OKX 买USDT 实测》](/p/okx/)；
 - **Binance Pay**：1-5000 USDT，适合币安用户，即时到账。
 
 <div class="fig-row">
@@ -229,7 +229,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 - **影视与广告**：Netflix、Spotify、YouTube、PlayStation、Google Play、TikTok、Meta、Google Ads。
 
 <div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig32-scene-ai.webp" alt="钱包徽章与AI场景"><div class="fig-cap">左：钱包徽章行（Apple Pay/Google Pay/PayPal/Wise/支付宝/微信支付）+ AI 场景：ChatGPT/Claude/Cursor/Grok/Gemini/Kimi/Midjourney/TradingView</div></figure>
+  <figure><img src="/images/2026-11/mpchat/fig32-scene-ai.webp" alt="钱包徽章与AI场景"><div class="fig-cap">左：钱包徽章行与 AI 场景一屏，从 Apple Pay 到微信支付、ChatGPT 到 TradingView 全部在列</div></figure>
   <figure><img src="/images/2026-11/mpchat/fig33-scene-daily.webp" alt="日常与出行场景"><div class="fig-cap">中：日常与出行｜Starbucks、美团、Uber、Booking 一整屏</div></figure>
   <figure><img src="/images/2026-11/mpchat/fig34-scene-shop.webp" alt="购物与影视场景"><div class="fig-cap">右：购物与影视｜淘宝、京东、Netflix、Spotify 都印在官方清单里</div></figure>
 </div>

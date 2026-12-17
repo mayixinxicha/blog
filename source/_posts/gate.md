@@ -125,19 +125,14 @@ AI 卡另有一项常设权益：**AI 订阅每月最高 50% 返现，最高 10 
 ### 第①步 下载注册：App Store 直装，邀请码两条路
 
 ![图1｜Gate Card 邀请海报](/images/2026-11/gate/fig01-invite-poster.webp)
-<div class="fig-cap">图1｜Gate Card 邀请海报：「邀请好友一起领取 Gate Card 并解锁奖励！」，邀请码 LUWUAHNYEH + 二维码，右上角 Oracle Red Bull Racing 合作标识——官方物料，扫码直达。</div>
+<div class="fig-cap">图1｜Gate Card 邀请海报：邀请码 LUWUAHNYEH + 二维码，右上角 Oracle Red Bull Racing 标识，扫码直达。</div>
 
 **我的邀请链接**：<https://app.bxjddjt.com/card/redirect?key=invite&invite_code=LUWUAHNYEH>（手机点开自动带码注册，扫上面海报的二维码同理——这两样算一条路；习惯手动的，注册时在邀请码一栏填 `LUWUAHNYEH`，算另一条，两条路效果一样）
 
 App Store 直接搜「Gate」下载——开发者是 **GATE GLOBAL UAB**，认准这个名字，仿冒交易所 App 的太多。
 
-![图2｜App Store 下载页](/images/2026-11/gate/fig02-appstore.webp)
-<div class="fig-cap">图2｜App Store 下载页：Gate: 购买 BTC、ETH（全币种交易所），开发者 GATE GLOBAL UAB，5253 条评分。</div>
-
+<figure><img src="/images/2026-11/gate/fig02-03-download.webp" alt="fig02-03-download"><div class="fig-cap">图2-3｜下载与启动：① App Store 搜索下载 ② 首次打开欢迎页</div></figure>
 打开 App，欢迎页点「注册」。
-
-![图3｜App 欢迎页](/images/2026-11/gate/fig03-welcome.webp)
-<div class="fig-cap">图3｜App 欢迎页：「Gate 加密之门，全球数千万交易者的信赖首选」——注册 / 登录两个入口。</div>
 
 填邀请码两条路：手机点开上面**我的邀请链接**自动带上；习惯手动填的，注册时在邀请码一栏填 `LUWUAHNYEH`——效果一样，官方口径注册赢取 10,000+ USDT 奖励（领取条件以活动页为准）。
 
@@ -147,33 +142,17 @@ App Store 直接搜「Gate」下载——开发者是 **GATE GLOBAL UAB**，认�
 
 登录后首页会推认证奖励：**完成身份认证享 15 USDT 奖励**（倒计时活动，图4 里我的还剩 14 天）。点「立即认证」。
 
-![图4｜KYC 认证奖励页](/images/2026-11/gate/fig04-kyc-reward.webp)
-<div class="fig-cap">图4｜KYC 认证奖励页：「欢迎来到 Gate! 完成身份认证享 15 USDT 奖励」，倒计时 14 天 23:59——新人别拖，过期奖励就没了。</div>
-
+<figure><img src="/images/2026-11/gate/fig04-06-kyc-start.webp" alt="fig04-06-kyc-start"><div class="fig-cap">图4-6｜KYC 上半场：① 认证奖励页 ② 身份认证信息页 ③ 证件要求说明</div></figure>
 基本信息页：**「居住国」选中国、「国籍」选中国、证件类型选「身份证」（官方标 Recommended）**——大陆用户不需要护照。
 
 这里有两个「国家」，别混：**这一页的「居住国 / 国籍」选中国**；到第③步申卡页，地区要选「**其他**」，确认页就会显示「身份认证 其他（身份证）」（图13）。不是让你改国籍，是两个不同字段。
 
-![图5｜身份认证信息页](/images/2026-11/gate/fig05-kyc-info.webp)
-<div class="fig-cap">图5｜身份认证信息页：居住国=中国、国籍=中国、证件类型三选一（身份证 Recommended / 护照 / 驾驶证）。**大陆身份证是官方推荐路径，不用绕。**</div>
-
 上传身份证正反面。注意页面上的失败示例：裁剪、模糊、强光都会被打回——原件平拍、四个角齐全、别开闪光灯。
 
-![图6｜验证身份证要求页](/images/2026-11/gate/fig06-id-requirements.webp)
-<div class="fig-cap">图6｜验证身份证要求页：正确示例 ✓ vs 裁剪/模糊/强光三个 ❌ 示例，底下还有一句「使用非本人身份可能影响后续账户使用及提现」。</div>
-
-![图7｜上传身份证页](/images/2026-11/gate/fig07-id-upload.webp)
-<div class="fig-cap">图7｜上传身份证页（正反面已打码）。</div>
-
+<figure><img src="/images/2026-11/gate/fig07-09-kyc-submit.webp" alt="fig07-09-kyc-submit"><div class="fig-cap">图7-9｜KYC 下半场：① 上传身份证 ② 人脸验证准备 ③ 提交后审核中</div></figure>
 然后人脸验证：摘掉遮脸的东西、摘眼镜防眩光、光线充足的地方拍。
 
-![图8｜人脸验证准备页](/images/2026-11/gate/fig08-face-prep.webp)
-<div class="fig-cap">图8｜人脸验证准备页：三条要求 + 「后续账户安全验证（如提现）仍需由认证本人完成」——脸是绑死这张账号的，别找人代认证。</div>
-
 提交后等审核，页面明标「**预计时间：5-10 分钟**」，结果走邮件或站内信。
-
-![图9｜KYC 审核中页](/images/2026-11/gate/fig09-kyc-review.webp)
-<div class="fig-cap">图9｜审核中页：「审核完成后，我们将通过电子邮件或站内消息通知您审核结果。预计时间：5-10 分钟。」——机器审核，提交完刷新几下就出结果，不用干等。</div>
 
 > 卡住了怎么办：拍照被拒 → 原件重拍、别反光、四个角齐全；人脸失败 → 找光线好的地方素颜再过一遍；超过 1 小时没过 → App 内官方客服报账号，别重复提交。都试过还不行 → 别硬耗，文末「写在最后」有联系入口和付费陪跑。
 
@@ -181,18 +160,15 @@ App Store 直接搜「Gate」下载——开发者是 **GATE GLOBAL UAB**，认�
 
 回到 App 首页，功能栏里找 **Gate Card** 入口。
 
-![图10｜App 首页](/images/2026-11/gate/fig10-home.webp)
-<div class="fig-cap">图10｜App 首页：交易所/Money 双模式，功能栏 Gate Card 入口（旁边还有事件市场、CFD、理财）；顶部「充值 ≥100 USDT 立领 50 USDT 奖励」的活动 banner——活动归活动，本文只讲卡。</div>
-
+<figure><img src="/images/2026-11/gate/fig10-11-card-entry.webp" alt="fig10-11-card-entry"><div class="fig-cap">图10-11｜卡入口两连：① App 首页 ② Gate Card 主页</div></figure>
 进 Gate Card 主页，先看清三件事再点申请：**8% 返现（最高档）、0.9% 货币转换费、6 种支持的加密货币**，底下 Google Pay / Apple Pay 两个标识。
-
-![图11｜Gate Card 主页](/images/2026-11/gate/fig11-card-main.webp)
-<div class="fig-cap">图11｜Gate Card 主页：三张 Visa 卡面扇形排开，「8% 返现 / 0.9% 货币转换费 / 6 支持的加密货币」，Google Pay + Apple Pay 标识，「新卡上线」角标挂在申请按钮上——这个 8% 是 T5 等级的上限，新手默认 T0 是 1%、月度上限只有 5U（第一节第 3 小节有完整等级表）；主页那个 0.9% 货币转换费在费率页找不到同名项，实际非美元消费按 1.50%（AI 卡）收，美元消费两者都不触发。</div>
 
 点「立即申请」进选卡页。**这里的隐藏关键：地区选「其他」**——选中国大陆方向看不到本文这两张卡（或直接提示不支持），选「其他」才出 Blue Card / AI Card 两个免地址证明的选项。选卡对比回看第一节。
 
 ![图12｜申请新卡页（全文最值钱的一张）](/images/2026-11/gate/fig12-apply-cards.webp)
-<div class="fig-cap">图12｜申请新卡页：顶部地区选择器显示「其他」——大陆身份证用户的申卡路径就靠这个选择。两张卡并排：Blue Card 和 AI Card 的卡组、证件要求、地址证明「不需要」、电子钱包图标（AI Card 一栏**微信、支付宝、Google 三个图标同框**）、AI 订阅图标，底部「免费申卡」。第一节那张卡种对比表的证据就是这页——**开卡前把这页拍下来，权益以你打开那一刻为准。**</div>
+<div class="fig-cap">图12｜申请新卡页：地区选「其他」，Blue Card / AI Card 并排——第一节对比表的证据就是这页，拍下来存档，权益以打开那一刻为准。</div>
+
+AI Card 一栏**微信、支付宝、Google 三个电子钱包图标同框**，AI 订阅图标也在——绑支付方式的能力，页面就这么标。
 
 > 卡住了怎么办：申卡页一片空白/提示不支持 → 检查地区是不是选了「其他」；看不到 AI Card → 版本问题，App 更新到最新。都试过还不行 → 别硬耗，文末「写在最后」有联系入口和付费陪跑。
 
@@ -200,17 +176,7 @@ App Store 直接搜「Gate」下载——开发者是 **GATE GLOBAL UAB**，认�
 
 确认页先核对四样：**手机号、邮箱、身份认证地区**（显示「其他（身份证）」）、**邀请码**。手机没绑的先绑——**+86 大陆手机号直接支持**，收验证码验证即可；邀请码一栏填 `LUWUAHNYEH`，注册时没填的，申卡这一步是第二处入口。
 
-![图13｜确认你的信息页](/images/2026-11/gate/fig13-confirm-info.webp)
-<div class="fig-cap">图13｜确认你的信息页：手机号（绑定按钮）、邮箱（已打码）、身份认证=其他（身份证）、邀请码（选填）、**60 USDT 余额提示原文**——「去充值」按钮就在页底。</div>
-
-![图14｜验证邮箱](/images/2026-11/gate/fig14-email-verify.webp)
-<div class="fig-cap">图14｜验证邮箱：6 位验证码发到邮箱，有效期 10 分钟。</div>
-
-![图15｜绑定手机号](/images/2026-11/gate/fig15-phone-bind.webp)
-<div class="fig-cap">图15｜绑定手机号：+86 中国大陆区号直接可选，验证码有效期 10 分钟。</div>
-
-![图16｜成功绑定手机](/images/2026-11/gate/fig16-phone-done.webp)
-<div class="fig-cap">图16｜成功绑定手机。</div>
+<figure><img src="/images/2026-11/gate/fig13-16-bind.webp" alt="fig13-16-bind"><div class="fig-cap">图13-16｜绑定四连：① 确认信息 ② 验证邮箱 ③ 绑定手机号 ④ 绑定成功</div></figure>
 
 邀请码一栏标「选填」——不填不影响开卡和任何官方权益；但填 `LUWUAHNYEH` 才算走我的码，30 天内消费满 100 USD 可拿 2 USDT 开卡奖励（开篇利益段说过）。**想填就在提交前填好**——第三方教程提醒提交后改不了也补不了，这条我没实测，当提示看。
 
@@ -220,18 +186,10 @@ App Store 直接搜「Gate」下载——开发者是 **GATE GLOBAL UAB**，认�
 
 充值入口给三条路：**划转**（别的 Gate 账户余额转过来）、**链上充值**（从其他交易所/钱包提币进来）、**C2C 交易**（Gate 自家买 U，零手续费、400+ 支付方式）。
 
-![图17｜添加资金页](/images/2026-11/gate/fig17-add-funds.webp)
-<div class="fig-cap">图17｜添加资金页：划转（可转 0 USDT）/ 链上充值（将其他交易平台/钱包中的加密货币存入 Gate 账户）/ C2C 交易（零手续费，超 400 种支付方式，轻松买卖加密货币）。</div>
-
+<figure><img src="/images/2026-11/gate/fig17-19-recharge.webp" alt="fig17-19-recharge"><div class="fig-cap">图17-19｜充值三连：① 添加资金 ② 选择网络 ③ 卡充值页</div></figure>
 已经有 U 的走链上充值，选网络——9 条链可选：
 
-![图18｜选择网络页](/images/2026-11/gate/fig18-network-select.webp)
-<div class="fig-cap">图18｜选择网络页：PLASMA（≈4 分钟）、BNB Smart Chain BEP20（≈2 分钟）、Tron TRC20（≈2 分钟）、TON、Ethereum ERC20（≈3 分钟）、Solana（≈2 分钟）、OPTIMISM、Polygon、AVAX C-Chain——每条都标了到账时间和最低金额（最低 0.01 USDT）。**选哪条链记下来，交易所提币时必须一致；选 TON 那条要额外填备注（memo），不填可能不到账。**</div>
-
 现货账户到账后，把钱从现货划进卡里：
-
-![图19｜卡充值页](/images/2026-11/gate/fig19-card-recharge.webp)
-<div class="fig-cap">图19｜卡充值页：从「现货账户」到「Gate Card」、资产 USDT、现金券每笔最多抵扣 30%、自动充值开关（**建议开**——订阅扣款时余额不足会失败，失败多了触发风控，后面避坑细说；截图里我这一栏是关着的，你要自己打开）。</div>
 
 首充 10U 免充值费；之后每笔充 0.9%。**别忘了给保证金留够：现货账户里 50U 会作为押金锁住**，所以 60U 是起步线。想订 20U 的订阅，卡里得留够 20 以上——按 30U 充进去就是约 **30 USD 余额**（10 首充 + 20 追加，只有追加那 20 收 0.9%），另备 50U 押金。
 
@@ -241,9 +199,7 @@ App Store 直接搜「Gate」下载——开发者是 **GATE GLOBAL UAB**，认�
 
 提交申请后等审核。官方口径**虚拟卡审核通常 3-5 分钟**（官方博客 FAQ 原话），KYC 页头另写「仅需 2-5 分钟」、审核中页写「预计 5-10 分钟」——三个数字都是官方页面上的，取哪个看你卡在哪一步。通过后自动激活。我的三张申请记录：
 
-![图20｜申请记录页](/images/2026-11/gate/fig20-apply-records.webp)
-<div class="fig-cap">图20｜申请记录页：Gate Blue Card 2026-10-09 ✓成功、**Gate AI Card 2026-08-25 ✓成功**、Gate Blue Card 2026-08-01 ✓成功——**同一账户三张全过**，说明开卡通过率稳定，也说明多卡可开（每张卡独立余额、独立用途）。</div>
-
+<figure><img src="/images/2026-11/gate/fig20-21-records.webp" alt="fig20-21-records"><div class="fig-cap">图20-21｜记录两连：① 申请记录页 ② 卡最近交易页</div></figure>
 > 卡住了怎么办：超过 30 分钟没结果 → 检查站内信和邮件；仍未出 → App 内客服报账号 ID，别重复提交申请。都试过还不行 → 别硬耗，文末「写在最后」有联系入口和付费陪跑。
 
 ---
@@ -251,9 +207,6 @@ App Store 直接搜「Gate」下载——开发者是 **GATE GLOBAL UAB**，认�
 ## 三、实测：ChatGPT 三笔扣款实录，全部已完成
 
 这是这篇最硬的部分——直接把卡里的三笔贴出来，日期、金额、状态都在图上：
-
-![图21｜卡最近交易页](/images/2026-11/gate/fig21-transactions.webp)
-<div class="fig-cap">图21｜卡最近交易页：**ChatGPT 消费 203.88 USD（2026-11-02）已完成**、Top up 197.74 USD（2026-10-25）、**ChatGPT 消费 199.89 USD（2026-10-02）已完成**、**OpenAI 消费 100.00 USD（2026-09-16）已完成**、Top up 98.84 USD（2026-09-16）——三笔 AI 消费全部「已完成」，无一笔拒付、无一笔失败。</div>
 
 三个信息：
 
