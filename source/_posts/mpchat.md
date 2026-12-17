@@ -85,10 +85,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 登录页有两个 Tab：手机号/邮箱，国家选「中国」，+86 直接能收验证码——**新用户首次登录自动注册**，不用单独找注册入口。底部勾选服务条款，点「登录」。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig02-login.webp" alt="登录页"><div class="fig-cap">左：登录页｜手机号 Tab + 中国 +86，底部「新用户首次登录自动注册」</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig03-home.webp" alt="聊天主界面"><div class="fig-cap">右：聊天主界面｜别懵，底部 Tab 的「资产」「我的」才是开卡要用的</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig02-03-login.webp" alt="fig02-03-login"><div class="fig-cap">图2-3｜登录与主界面两连：① 手机号 +86 登录（首次自动注册）② 聊天主界面——开卡要用的「资产」「我的」在底部 Tab</div></figure>
 
 > 卡住了怎么办：验证码收不到 → 检查是否被短信拦截；登录页提示条款未勾选 → 最底下那行小字也要点。都试过还不行 → 别硬耗，文末「写在最后」有联系入口和付费陪跑。
 
@@ -100,10 +97,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 **但这 5 USDT 是限时活动，不是长期条款。** 官方通知的原话是「绑定邀请码开卡，还可领取限时返现奖励」——活动一停就是 10 USD 全额。**以你开卡当时 App 内显示的奖励为准**，别拿这篇的数字去跟客服争。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig04-profile.webp" alt="完善资料页"><div class="fig-cap">左：完善资料页｜邀请码 12899331 填在这里，填完出现「开卡后你可得 5 USDT 奖励」</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig05-mine.webp" alt="我的页面"><div class="fig-cap">右：「我的」页｜身份认证、申请卡片两个入口都在这页</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig04-05-invite.webp" alt="fig04-05-invite"><div class="fig-cap">图4-5｜邀请码与入口两连：① 完善资料页填邀请码 12899331，出现「开卡可得 5 USDT」② 「我的」页：身份认证、申请卡片两个入口</div></figure>
 
 ### 第③步 一级认证（KYC）：身份证 + 人脸，几分钟过
 
@@ -122,33 +116,19 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 4. **签发国家选中国、证件类型选身份证**（图10）——身份证就行，不用护照；
 5. 拍证件、拍自拍，提交后进入「正在验证您的证件，可能需要几分钟」等待页（图11、图12）。
 
-<div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig07-nationality.webp" alt="主国籍选中国"><div class="fig-cap">左：主国籍｜选中国</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig08-residence.webp" alt="居住地选择"><div class="fig-cap">中：居住地｜选「除美国外的所有国家/地区」，别手滑选成美国</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig09-flow.webp" alt="流程预告"><div class="fig-cap">右：流程预告｜证件 + 自拍两件事</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig07-09-kyc-start.webp" alt="fig07-09-kyc-start"><div class="fig-cap">图7-9｜一级认证开篇三连：① 主国籍选中国 ② 居住地选「除美国外的所有国家/地区」，别手滑选成美国 ③ 流程预告：证件 + 自拍</div></figure>
 
 选完这三步，接着选证件、拍证件：
 
-<div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig10-document.webp" alt="证件类型选择"><div class="fig-cap">左：证件类型｜签发国中国 + 身份证，不用护照</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig11-reviewing.webp" alt="证件审核等待页"><div class="fig-cap">中：证件审核等待页｜「可能需要几分钟」</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig12-submitted.webp" alt="证件已提交弹窗"><div class="fig-cap">右：「证件已提交」弹窗</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig10-12-document.webp" alt="fig10-12-document"><div class="fig-cap">图10-12｜证件提交三连：① 签发国中国 + 身份证（不用护照）② 审核等待页「可能需要几分钟」③ 「证件已提交」弹窗</div></figure>
 
 证件审核完，认证还没结束——还要**补一份英文居住地址表单**。这里是最容易卡住的环节：省份、城市、详细地址、邮编**全部要英文**，而且官方提示要具体到门牌号，否则可能影响认证结果。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig13-kyc-mid.webp" alt="认证中间状态"><div class="fig-cap">左：认证中间状态｜按钮变「继续认证」，说明还差地址这步</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig14-address-form.webp" alt="英文地址表单"><div class="fig-cap">右：英文地址表单｜空表单的红色报错就是没填英文的后果</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig13-14-address.webp" alt="fig13-14-address"><div class="fig-cap">图13-14｜地址这步两连：① 认证中间状态，按钮变「继续认证」② 英文地址表单——空表单的红色报错就是没填英文的后果</div></figure>
 
 填好、核对、提交，长这样：
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig15-address-filled.webp" alt="地址填好状态"><div class="fig-cap">左：地址填好状态（信息已打码）</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig16-confirm.webp" alt="提交前核对页"><div class="fig-cap">右：提交前核对页｜国籍、证件类型、地址确认一遍再点「确认提交」</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig15-16-confirm.webp" alt="fig15-16-confirm"><div class="fig-cap">图15-16｜地址收尾两连：① 填好的地址页（信息已打码）② 提交前核对页：国籍、证件类型、地址确认一遍再点「确认提交」</div></figure>
 
 提交后几分钟，通知栏跳出「一级身份认证通过审核」——实测这个「几分钟」名副其实，比官方标注的 5 个工作日口径快得多。
 
@@ -161,28 +141,17 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 进「资产」页，会弹「开启钱包」引导——点「立即开启」，这是充值和开卡的地基。开启后 App 会引导添加**通行密钥**（指纹/面容识别），一次设置，后面大额操作都靠它验证，建议当场做完。
 
-<div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig18-wallet-open.webp" alt="开启钱包弹层"><div class="fig-cap">左：开启钱包弹层｜点「立即开启」</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig19-passkey-intro.webp" alt="通行密钥介绍页"><div class="fig-cap">中：通行密钥介绍页</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig20-passkey-done.webp" alt="通行密钥创建完成"><div class="fig-cap">右：通行密钥创建完成｜生物识别方式即可</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig18-20-wallet.webp" alt="fig18-20-wallet"><div class="fig-cap">图18-20｜钱包开启三连：① 开启钱包弹层点「立即开启」② 通行密钥介绍页 ③ 创建完成，生物识别方式即可</div></figure>
 
 ### 第⑤步 选卡种 + 绑邮箱：一个前置坑点
 
 「申请卡片」页里有两个 Tab：虚拟卡和实体卡。**选虚拟卡的云影卡**：VISA·虚拟卡·新加坡，计价 USD，开卡费 10 USD、交易手续费 0.8%，最多可持 5 张。旁边的无界实体卡开卡费 100 USD，放第四节细说。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig21-cardpage.webp" alt="云影卡主页"><div class="fig-cap">左：云影卡主页｜开卡费 10 USD、手续费 0.8%，钱包栏一排 Apple Pay/Google Pay/PayPal/Wise/支付宝徽章</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig22-physical.webp" alt="无界实体卡"><div class="fig-cap">右：无界实体卡｜100 USD 开卡费，和云影卡不是一个价位档</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig21-22-cards.webp" alt="fig21-22-cards"><div class="fig-cap">图21-22｜两种卡对照两连：① 云影卡主页：开卡费 10 USD、手续费 0.8% ② 无界实体卡 100 USD，不是一个价位档</div></figure>
 
 点「立即申请」会先弹一个提示：**申请卡片前请先前往安全中心绑定邮箱**。这是很多人漏掉的前置步骤——绑完邮箱才能继续。
 
-<div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig23-email-hint.webp" alt="绑邮箱提示弹窗"><div class="fig-cap">左：绑邮箱提示弹窗｜「去完成」跳转</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig24-email-bind.webp" alt="绑定邮箱页"><div class="fig-cap">中：绑定邮箱页｜输邮箱 → 收验证码 → 确定（验证码已打码）</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig25-email-done.webp" alt="绑完邮箱回申请页"><div class="fig-cap">右：绑完邮箱回申请页｜「现在即可申请 MP 卡」</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig23-25-email.webp" alt="fig23-25-email"><div class="fig-cap">图23-25｜绑邮箱三连（开卡前置）：① 提示弹窗点「去完成」② 输邮箱 → 收验证码 → 确定 ③ 绑完回申请页「现在即可申请 MP 卡」</div></figure>
 
 > 卡住了怎么办：弹「请先绑定邮箱」→ 去我的 → 安全中心把邮箱绑了再回来；邮箱验证码收不到 → 查垃圾箱，Gmail 尤其容易进去。都试过还不行 → 别硬耗，文末「写在最后」有联系入口和付费陪跑。
 
@@ -198,18 +167,11 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 - **链上充值**：TRC20 / BEP20 / ERC20 三条网络，**最低充值 15 USDT**——注意不是 10，低于 15 不入账；还没有 USDT 的，买入流程见[《币安 Binance 买USDT 实测》](/p/binance/)与[《欧易 OKX 买USDT 实测》](/p/okx/)；
 - **Binance Pay**：1-5000 USDT，适合币安用户，即时到账。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig27-deposit-options.webp" alt="支付方式选择页"><div class="fig-cap">左：支付方式选择页｜三条链各标 15 USDT 起充，Binance Pay 1-5000</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig28-deposit-address.webp" alt="充值地址页"><div class="fig-cap">右：充值地址页（BEP20）｜橙字警告 ≥15 USDT 才入账——复制地址用按钮，别手抄</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig27-28-deposit.webp" alt="fig27-28-deposit"><div class="fig-cap">图27-28｜充值两连：① 支付方式页，三条链各标 15 USDT 起充 ② 充值地址页：橙字警告 ≥15 才入账</div></figure>
 
 我走的链上路线：从交易所提现 **15.01 USDT**（15 本金 + 0.01 预留交易所手续费），网络选 BEP20，和充值页显示的网络保持一致。提现发起后，MPChat 侧显示区块确认进度，要求 63 个确认，实际几分钟就到账 +15.00 USDT。
 
-<div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig29-withdraw.webp" alt="交易所提现页"><div class="fig-cap">左：交易所提现｜15.01 USDT（15 本金 + 0.01 手续费预留）</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig30-arrived.webp" alt="MPChat 到账详情"><div class="fig-cap">中：MPChat 到账详情｜+15.00 USDT、区块确认 80/63</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig31-balance.webp" alt="资产页余额"><div class="fig-cap">右：资产页｜总资产 15.00 USDT</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig29-31-arrive.webp" alt="fig29-31-arrive"><div class="fig-cap">图29-31｜到账三连：① 交易所提现 15.01 USDT ② MPChat 到账 +15.00、区块确认 80/63 ③ 资产页总资产 15.00</div></figure>
 >
 > 小提示：资产页分「支付」和「Web3」两个栏，充值进来的钱在「支付」栏，开卡、划转、消费全用它；Web3 栏是另一套钱包资产，不能直接用于卡片。
 
@@ -228,18 +190,11 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 - **购物**：Amazon、Apple、Shopee、AliExpress、eBay、Shopify，连淘宝、京东都在官方场景清单里；
 - **影视与广告**：Netflix、Spotify、YouTube、PlayStation、Google Play、TikTok、Meta、Google Ads。
 
-<div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig32-scene-ai.webp" alt="钱包徽章与AI场景"><div class="fig-cap">左：钱包徽章行与 AI 场景一屏，从 Apple Pay 到微信支付、ChatGPT 到 TradingView 全部在列</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig33-scene-daily.webp" alt="日常与出行场景"><div class="fig-cap">中：日常与出行｜Starbucks、美团、Uber、Booking 一整屏</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig34-scene-shop.webp" alt="购物与影视场景"><div class="fig-cap">右：购物与影视｜淘宝、京东、Netflix、Spotify 都印在官方清单里</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig32-34-scenes.webp" alt="fig32-34-scenes"><div class="fig-cap">图32-34｜官方场景清单三连：① 钱包徽章 + AI 场景一屏 ② 日常与出行 ③ 购物与影视——淘宝、Netflix 都印在官方清单里</div></figure>
 
 场景看完，确认申请。资产页跳出「开通卡片 -10.00 USDT」的扣费记录，紧接着开卡成功页提示**已解锁 5 USDT 奖励**——实付 10、奖励返 5，净成本 5 USD。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig35-card-fee.webp" alt="开卡扣费凭证"><div class="fig-cap">左：开卡扣费凭证｜-10.00 USDT，带划转指引标注</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig36-card-created.webp" alt="开卡成功页"><div class="fig-cap">右：开卡成功页｜「已解锁 5 USDT 奖励」，实付 10 返 5</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig35-36-created.webp" alt="fig35-36-created"><div class="fig-cap">图35-36｜开卡两连：① 扣费凭证 -10.00 USDT，带划转指引 ② 开卡成功页「已解锁 5 USDT 奖励」——实付 10 返 5</div></figure>
 
 卡片审核官方标注 1-3 个工作日，实测**几分钟**就收到「卡片审核通过」——中间那段时间别反复刷新，等通知就行。
 
@@ -247,18 +202,11 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 开卡成功不等于能刷。卡片页有一行绿色提示：**「卡片消费前请将资金划转到该卡片账户中」**——钱在「支付余额」里，要先划转到卡。操作很简单：点「划转」→ 从支付余额 → 到虚拟卡 → 金额输 5（开卡奖励 5 USD 已经在卡里，这里划的是扣费后剩的那 5 USDT）→ 确认划转。
 
-<div class="fig-row" style="--cols:3">
-  <figure><img src="/images/2026-11/mpchat/fig37-card-manage.webp" alt="卡片管理页"><div class="fig-cap">左：卡片管理页｜划转提示 + 「开卡奖励 +5.00 USD」入账</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig38-transfer-form.webp" alt="划转表单"><div class="fig-cap">中：划转表单｜支付余额 → 虚拟卡，5 USDT</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig39-transfer-ok.webp" alt="划转成功弹窗"><div class="fig-cap">右：划转成功｜5.00 USDT 到卡</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig37-39-transfer.webp" alt="fig37-39-transfer"><div class="fig-cap">图37-39｜划转三连：① 卡片管理页，「开卡奖励 +5.00 USD」入账 ② 划转表单：支付余额 → 虚拟卡 5 USDT ③ 划转成功弹窗</div></figure>
 
 划完再看卡片页，卡内余额 10.00 USDT（奖励 5 + 划转 5），随时能消费。绑卡前点「显示」查看卡片信息：卡号、有效期、安全码（CVV）——这三样是绑微信、Google Pay、Apple Pay 都要用的。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig40-card-balance.webp" alt="卡内余额"><div class="fig-cap">左：卡内余额 10.00｜奖励 5 + 划转 5，就绪</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig41-card-info.webp" alt="卡片信息弹窗"><div class="fig-cap">右：卡片信息弹窗｜卡号/持卡人已打码，有效期和安全码点「显示」才出现</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig40-41-cardinfo.webp" alt="fig40-41-cardinfo"><div class="fig-cap">图40-41｜卡片就绪两连：① 卡内余额 10.00（奖励 5 + 划转 5）② 卡片信息弹窗：卡号已打码，有效期和安全码点「显示」才出现</div></figure>
 
 > 卡住了怎么办：绑卡提示余额不足 → 八成是忘了划转，钱在支付余额里躺着呢；卡信息看不了 → 先做通行密钥/生物识别验证。都试过还不行 → 别硬耗，文末「写在最后」有联系入口和付费陪跑。
 
@@ -274,10 +222,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 微信 → 服务 → 钱包 → 添加银行卡，输图41 里的卡号、有效期、CVV，过短信验证，卡就挂进去了。绑卡时微信侧会发起一笔交易验证（官方通知里显示为 WEIXIN*TENCENT），这类验证每月前 10 笔免费，超出每笔 1 USDT——绑卡验证虽然花额度但不花钱，留意额度就行。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig42-wechat-card.webp" alt="微信卡详情页"><div class="fig-cap">左：微信卡详情｜VISA ····2318 已加入</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig43-wechat-notice.webp" alt="官方通知时间线"><div class="fig-cap">右：官方通知｜审核通过 + WEIXIN*TENCENT 验证，「每月 10 次免费额度」白纸黑字</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig42-43-wechat.webp" alt="fig42-43-wechat"><div class="fig-cap">图42-43｜微信绑卡两连：① VISA ····2318 已加入 ② 官方通知：审核通过 + 每月 10 次免费额度</div></figure>
 
 绑完我直接消费试试水——在古茗点了一单 ¥27.30，微信账单备注写着**「微信支付已免除国际卡手续费」**：微信侧有个国际银行卡手续费减免活动，所以微信这边没额外收钱。
 
@@ -286,10 +231,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 再看 MPChat 侧的记账：这笔授权为 -27.30 CNY，折合 **4.19 USDT**。注意这里的折算逻辑：非美元消费按发卡行当日牌价折算，再叠加 0.8% 手续费，授权金额和最终入账金额可能有差（以入账为准）。官方综合成本公式说非美元消费约 1.8%-2.2%，这笔授权折算下来比公式偏高——**非美元消费的汇率损耗是真实存在的，大额消费建议先小额试一笔**。美元计价的消费（AI 订阅这类）没这个变量，成本更可控。
 
-<div class="fig-row">
-  <figure><img src="/images/2026-11/mpchat/fig45-mp-transaction.webp" alt="MPChat 交易详情"><div class="fig-cap">左：MPChat 交易详情｜-27.30 CNY 已授权 / 4.19 USDT，商户、时间、交易 ID 齐全</div></figure>
-  <figure><img src="/images/2026-11/mpchat/fig46-after-spend.webp" alt="消费后卡片余额"><div class="fig-cap">右：消费后卡片余额｜10.00 - 4.19 = 5.81 USDT</div></figure>
-</div>
+<figure><img src="/images/2026-11/mpchat/fig45-46-spend.webp" alt="fig45-46-spend"><div class="fig-cap">图45-46｜首刷两连：① MPChat 交易详情 -27.30 CNY / 4.19 USDT ② 刷后余额 5.81</div></figure>
 
 首刷小结：¥27.30 的奶茶，微信侧 0 手续费，卡侧扣 4.19 USDT（含折算损耗）——小额日常消费可用，非美元消费留意折算成本，美元消费按官方公式综合约 1%。
 
