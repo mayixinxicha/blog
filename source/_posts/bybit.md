@@ -1,5 +1,5 @@
 ---
-title: Bybit USDT 卡 0 开卡费、0 验证费，大陆身份证可开，微信绑卡直付，台湾区 Mastercard 虚拟卡申请攻略教程（2026 版）
+title: Bybit U 卡 0 开卡费、0 验证费，大陆身份证可开，微信绑卡直付，台湾区 Mastercard 虚拟卡申请攻略教程（2026 版）
 date: 2026-11-21
 categories: [[虚拟卡库]]
 tags: [Bybit, Bybit Card, USDT 卡, 虚拟卡, Mastercard, 台湾区, 微信绑卡, Google Pay, 开卡教程]
