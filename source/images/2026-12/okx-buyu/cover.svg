@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2a2c"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+
+  <!-- 巨幅水印 -->
+  <text x="900" y="500" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="300" font-weight="bold" fill="#ffffff" opacity="0.05">OK</text>
+
+  <!-- 左上：品牌字标 -->
+  <text x="52" y="84" font-size="34" font-weight="bold" fill="#ffffff">欧易 OKX</text>
+  <text x="52" y="128" font-size="24" font-weight="600" fill="#ffffff">从注册到到账，一步没跳</text>
+
+  <!-- 右上：方块网格纹（OKX 方块基因） -->
+  <g transform="translate(1058,52)" fill="#ffffff" fill-opacity="0.35">
+    <rect x="0" y="0" width="20" height="20" rx="4"/>
+    <rect x="30" y="0" width="20" height="20" rx="4"/>
+    <rect x="0" y="30" width="20" height="20" rx="4"/>
+    <rect x="30" y="30" width="20" height="20" rx="4" fill-opacity="0.9"/>
+  </g>
+
+  <!-- 卡面元素：白底卡片 + 欧易 App 图标 -->
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.95"/>
+  <rect x="140" y="268" width="104" height="104" rx="24" fill="#000000"/>
+  <text x="192" y="334" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="36" font-weight="bold" fill="#ffffff">OKX</text>
+  <text x="192" y="416" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="30" font-weight="bold" fill="#111111">C2C 购买</text>
+  <text x="192" y="452" text-anchor="middle" font-family="ArialMT, Arial" font-size="20" fill="#3a3a3a">USDT · TRC20</text>
+
+  <!-- 中部标题区 -->
+  <text x="426" y="290" font-size="52" font-weight="bold" fill="#ffffff">微信买 USDT，TRC20 提币</text>
+  <rect x="426" y="314" width="88" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+  <text x="426" y="366" font-size="28" fill="#ffffff" fill-opacity="0.92">5 分钟成交 · 提币费 2 USDT · 大陆身份证可实名</text>
+
+  <!-- 胶囊行四词 -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">下载</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">实名</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">购买</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">提币</text>
+  </g>
+
+  <!-- 四角小字 -->
+  <text x="52" y="600" font-size="28" fill="#ffffff">实拍 58 图 · 每步带时间戳 · 弯路照登</text>
+  <text x="1148" y="612" text-anchor="end" font-family="Arial-BoldMT, Arial" font-size="64" font-weight="bold" font-style="italic" fill="#ffffff">OKX</text>
+</svg>
