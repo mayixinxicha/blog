@@ -85,7 +85,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 登录页有两个 Tab：手机号/邮箱，国家选「中国」，+86 直接能收验证码——**新用户首次登录自动注册**，不用单独找注册入口。底部勾选服务条款，点「登录」。
 
-<figure><img src="/images/2026-11/mpchat/fig02-03-login.webp" alt="fig02-03-login"><div class="fig-cap">图2-3｜登录与主界面两连：① 手机号 +86 登录（首次自动注册）② 聊天主界面——开卡要用的「资产」「我的」在底部 Tab</div></figure>
+<figure><img src="/images/2026-11/mpchat/fig02-03-login.webp" alt="fig02-03-login"><div class="fig-cap">图2-3｜登录与资料页两连：① 手机号 +86 登录（首次自动注册）② 完善资料页填邀请码 12899331，出现「开卡可得 5 USDT」</div></figure>
 
 > 卡住了怎么办：验证码收不到 → 检查是否被短信拦截；登录页提示条款未勾选 → 最底下那行小字也要点。都试过还不行 → 别硬耗，文末「写在最后」有联系入口和付费陪跑。
 
@@ -97,7 +97,7 @@ App Store 或应用商店搜 MPChat 下载。如果你正打算开卡拿 5 USDT 
 
 **但这 5 USDT 是限时活动，不是长期条款。** 官方通知的原话是「绑定邀请码开卡，还可领取限时返现奖励」——活动一停就是 10 USD 全额。**以你开卡当时 App 内显示的奖励为准**，别拿这篇的数字去跟客服争。
 
-<figure><img src="/images/2026-11/mpchat/fig04-05-invite.webp" alt="fig04-05-invite"><div class="fig-cap">图4-5｜邀请码与入口两连：① 完善资料页填邀请码 12899331，出现「开卡可得 5 USDT」② 「我的」页：身份认证、申请卡片两个入口</div></figure>
+<figure><img src="/images/2026-11/mpchat/fig04-05-invite.webp" alt="fig04-05-invite"><div class="fig-cap">图4-5｜主界面与入口两连：① 聊天主界面——开卡要用的「资产」「我的」在底部 Tab ② 「我的」页：身份认证、申请卡片两个入口</div></figure>
 
 ### 第③步 一级认证（KYC）：身份证 + 人脸，几分钟过
 
