@@ -1,5 +1,5 @@
 ---
-title: Telegram（电报）注册登录教程，+86/+852/eSIM 号码免付 SMS Fee 短信费用，排查收不到验证码、发送到其他设备上的 Telegram 应用等问题（2026 版）
+title: Telegram（电报）注册登录教程：+86/+852/eSIM 号码免付 SMS Fee 短信费用，排查收不到验证码、发送到其他设备上的 Telegram 应用等问题（2026 版）
 date: 2026-12-16 13:00:00
 categories: [海外账号]
 tags: [海外账号, Telegram, TG, 电报账号, 注册教程, SMS Fee, 验证码, eSIM, 海外号码]
