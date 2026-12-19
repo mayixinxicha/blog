@@ -23,23 +23,21 @@
     <circle cx="8.5" cy="16" r="1.6" fill="#d9a441" stroke="none"/>
   </g>
 
-  <!-- 卡面元素：X7 黑卡一件式（字标/芯片/EID条/条码/编号/已连接 全在卡内） -->
-  <rect x="52" y="240" width="200" height="264" rx="20" fill="#0a0805" stroke="#d9a441" stroke-opacity="0.5" stroke-width="1.5"/>
-  <rect x="184" y="262" width="56" height="42" rx="8" fill="#d9a441" fill-opacity="0.75"/>
-  <g stroke="#241a0e" stroke-opacity="0.55" stroke-width="1.5">
-    <line x1="184" y1="276" x2="240" y2="276"/><line x1="184" y1="290" x2="240" y2="290"/>
-    <line x1="202" y1="262" x2="202" y2="304"/><line x1="222" y1="262" x2="222" y2="304"/>
+  <!-- 卡面元素：X7 黑卡一件式（字标/切角芯片/条码/编号·状态 全在卡内，框与全站统一 280×244） -->
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#0a0805" stroke="#d9a441" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="192" y="322" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="60" font-weight="bold" fill="#d9a441">X7</text>
+  <path d="M172,344 H212 L224,356 V380 L212,392 H172 L160,380 V356 Z" fill="#d9a441" fill-opacity="0.8"/>
+  <g stroke="#241a0e" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+    <rect x="171" y="355" width="42" height="26" rx="5"/>
+    <line x1="178" y1="355" x2="178" y2="381"/><line x1="206" y1="355" x2="206" y2="381"/>
+    <line x1="171" y1="368" x2="213" y2="368"/>
   </g>
-  <text x="146" y="366" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="60" font-weight="bold" fill="#d9a441">X7</text>
-  <rect x="68" y="384" width="168" height="13" rx="4" fill="#d9a441" fill-opacity="0.28"/>
   <g fill="#d9a441" fill-opacity="0.4">
-    <rect x="76" y="410" width="9" height="26"/><rect x="94" y="410" width="4" height="26"/><rect x="108" y="410" width="11" height="26"/>
-    <rect x="124" y="410" width="5" height="26"/><rect x="142" y="410" width="10" height="26"/><rect x="162" y="410" width="6" height="26"/>
-    <rect x="182" y="410" width="13" height="26"/>
+    <rect x="112" y="408" width="11" height="26"/><rect x="132" y="408" width="5" height="26"/><rect x="148" y="408" width="13" height="26"/>
+    <rect x="170" y="408" width="6" height="26"/><rect x="187" y="408" width="12" height="26"/><rect x="208" y="408" width="5" height="26"/>
+    <rect x="224" y="408" width="14" height="26"/><rect x="247" y="408" width="7" height="26"/><rect x="261" y="408" width="11" height="26"/>
   </g>
-  <text x="152" y="462" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#d9a441" fill-opacity="0.7">ID 51566 004</text>
-  <circle cx="112" cy="484" r="5" fill="#22c55e"/>
-  <text x="124" y="490" font-size="15" fill="#cbd5e1">已连接</text>
+  <text x="192" y="462" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#d9a441" fill-opacity="0.7">ID 51566 004 <tspan fill="#22c55e" fill-opacity="0.95">● 已连接</tspan></text>
 
   <!-- 中部标题区 -->
   <text x="400" y="290" font-size="54" font-weight="bold"><tspan fill="#ffffff">一张卡托装下全球 </tspan><tspan fill="#d9a441">eSIM</tspan><tspan fill="#ffffff"> 号码</tspan></text>

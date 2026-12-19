@@ -17,13 +17,14 @@
   <text x="52" y="128" font-size="22" fill="#ffffff" fill-opacity="0.9">同一台 iPhone · 两套节点 · 四个号码</text>
 
   <!-- 卡面元素：白底纸飞机卡面 -->
-  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.95"/>
-  <g transform="translate(192,306)" fill="#166FA8">
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="52.75" y="244.75" width="278.5" height="242.5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(192,306)" fill="#ffffff">
     <path d="M-52,-14 L58,-34 L34,44 L8,22 L-6,36 L-6,12 Z"/>
     <path d="M8,22 L58,-34 L-6,12 Z" fill="#3BAEE7"/>
   </g>
-  <text x="192" y="380" text-anchor="middle" font-family="ArialMT, Arial" font-size="22" fill="#3a3a3a">+86 · +852 · eSIM</text>
-  <text x="192" y="448" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#6a5220">ID 2026 1216</text>
+  <text x="192" y="380" text-anchor="middle" font-family="ArialMT, Arial" font-size="22" fill="#ffffff" fill-opacity="0.9">+86 · +852 · eSIM</text>
+  <text x="192" y="448" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#ffffff" fill-opacity="0.85">ID 2026 1216</text>
 
   <!-- 中部标题区 -->
   <text x="424" y="290" font-size="54" font-weight="bold" fill="#ffffff">收不到码？先查环境再查号</text>

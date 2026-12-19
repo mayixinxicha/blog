@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23B36C"/>
+      <stop offset="1" stop-color="#148A4E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- 巨幅水印 -->
+  <text x="330" y="500" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="240" font-weight="bold" fill="#ffffff" opacity="0.08">RTB</text>
+
+  <!-- 左上：品牌字标（纯文字，对齐模子） -->
+  <text x="52" y="88" font-size="36" font-weight="bold" fill="#ffffff">任推邦</text>
+  <text x="52" y="140" font-size="22" fill="#ffffff" fill-opacity="0.9">APP 拉新 · 任务聚合平台实测</text>
+
+  <!-- 卡面元素：玻璃面板 + App 列表式排布 -->
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="52.75" y="244.75" width="278.5" height="242.5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(148,268)">
+    <rect x="0" y="0" width="88" height="88" rx="20" fill="#ffffff"/>
+    <g transform="translate(19,16)" fill="none" stroke="#148A4E" stroke-width="5.5" stroke-linecap="round">
+      <path d="M 8 26 Q 0 14 10 7 Q 18 2 25 10"/>
+      <path d="M 51 26 Q 59 14 49 7 Q 41 2 34 10"/>
+      <path d="M 12 30 Q 12 52 30 52 Q 48 52 48 30 Q 48 20 30 20 Q 12 20 12 30 Z"/>
+      <circle cx="23" cy="32" r="3" fill="#148A4E" stroke="none"/>
+      <circle cx="37" cy="32" r="3" fill="#148A4E" stroke="none"/>
+    </g>
+  </g>
+  <text x="192" y="396" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">拉新任务 APP</text>
+  <rect x="87" y="414" width="210" height="48" rx="24" fill="#ffffff"/>
+  <text x="192" y="445" text-anchor="middle" font-size="22" font-weight="bold" fill="#148A4E">邀请码 6447389</text>
+
+  <!-- 中部标题区 -->
+  <text x="424" y="290" font-size="54" font-weight="bold" fill="#ffffff">0 入驻费接网盘拉新任务</text>
+  <rect x="426" y="314" width="88" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+  <text x="426" y="366" font-size="28" fill="#ffffff" fill-opacity="0.92">大厅标价≠实得 · 单价按推广等级分档</text>
+
+  <!-- 胶囊行四词 -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">注册</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">实名</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">接单</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">提现</text>
+  </g>
+
+  <!-- 四角小字 -->
+  <text x="52" y="600" font-size="28" fill="#ffffff" fill-opacity="0.95">官方免费教学 · 老号 268.20 足额到账 · T+2 周四结算</text>
+  <text x="1148" y="612" text-anchor="end" font-size="64" font-weight="bold" fill="#ffffff">任推邦</text>
+</svg>

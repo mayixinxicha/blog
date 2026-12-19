@@ -53,6 +53,7 @@ type:
 .g-pink .fl-chip{background:rgba(219,39,119,.08);color:#c0357f;box-shadow:inset 0 0 0 1px rgba(219,39,119,.45)}
 .g-indigo .fl-chip{background:rgba(99,102,241,.08);color:#4f52d4;box-shadow:inset 0 0 0 1px rgba(99,102,241,.45)}
 .g-teal .fl-chip{background:rgba(20,184,166,.08);color:#0f9488;box-shadow:inset 0 0 0 1px rgba(20,184,166,.45)}
+.g-orange .fl-chip{background:rgba(249,115,22,.08);color:#c2570a;box-shadow:inset 0 0 0 1px rgba(249,115,22,.45)}
 .fl-meta{text-align:center;font-size:13px;line-height:2;opacity:.6;margin-top:26px}
 #article-container .fl-meta a{color:var(--anzhiyu-theme,#425aef);text-decoration:none;border:none}
 @media (max-width:768px){.fl-grid{grid-template-columns:1fr;gap:12px;grid-auto-rows:auto}.fl-sec{margin:30px 0 14px}.fl-upd{width:100%;margin-left:0}}
@@ -62,13 +63,14 @@ type:
 <div class="fl-nav">
   <a class="fl-navi" href="#fl-ucard"><span class="fl-dot" style="background:#db2777"></span>USDT 卡 5</a>
   <a class="fl-navi" href="#fl-number"><span class="fl-dot" style="background:#6366f1"></span>海外号码 7</a>
+  <a class="fl-navi" href="#fl-rtb"><span class="fl-dot" style="background:#f97316"></span>实测项目 1</a>
   <a class="fl-navi" href="#fl-ipbuy"><span class="fl-dot" style="background:#0891b2"></span>代理采购 1</a>
   <a class="fl-navi" href="#fl-line"><span class="fl-dot" style="background:#d97706"></span>线路订阅 3</a>
   <a class="fl-navi" href="#fl-proxy"><span class="fl-dot" style="background:#10b981"></span>代理工具 2</a>
   <a class="fl-navi" href="#fl-utex"><span class="fl-dot" style="background:#14b8a6"></span>USDT 教程 2</a>
   <a class="fl-navi" href="#fl-net"><span class="fl-dot" style="background:#409eff"></span>网络检测 5</a>
   <a class="fl-navi" href="#fl-leak"><span class="fl-dot" style="background:#a855f7"></span>泄漏排查 2</a>
-  <span class="fl-upd">最近更新 2026-12-17</span>
+  <span class="fl-upd">最近更新 2026-12-19</span>
 </div>
 
 <div class="fl-sec g-pink" id="fl-ucard"><h2><span class="fl-dot" style="background:#db2777"></span>USDT 卡</h2><span class="fl-sec-line"></span></div>
@@ -136,6 +138,15 @@ type:
     <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">D</i><h4><a href="/p/dito/">DITO</a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">菲律宾实名号约 10 元，一年 5 元保号；<strong>无返佣体系</strong>，中间没人赚差价。教程卡，点卡片看全程实测。</p>
     <div class="fl-foot"><span class="fl-tag">需护照</span><a class="fl-chip" href="/p/dito/">号卡实测 →</a></div>
+  </div>
+</div>
+
+<div class="fl-sec g-orange" id="fl-rtb"><h2><span class="fl-dot" style="background:#f97316"></span>实测项目</h2><span class="fl-sec-line"></span></div>
+<div class="fl-grid g-orange">
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(249,115,22,.12);color:#c2570a">任</i><h4><a href="https://tg.bd.cn/#/pages/login/register?invite_code=6447389&qd=self_team_ios" target="_blank" rel="noopener nofollow">任推邦<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">0 入驻费的 APP 拉新聚合，夸克/百度/迅雷网盘任务都能接；<strong>大厅标价≠实得</strong>——单价按推广等级分档，提现 10 元门槛（报错实拍）。老账号两年累计 268.20 全部到账。</p>
+    <div class="fl-foot"><span class="fl-tag">免费入驻</span><a class="fl-chip" href="/p/rtb/">注册到提现实测 →</a></div>
   </div>
 </div>
 
