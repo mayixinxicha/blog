@@ -1,5 +1,5 @@
 ---
-title: BiyaPay 速捷卡 1 美元开卡、10 分钟过实名，AI 订阅卡直订 ChatGPT / Claude，Mastercard 虚拟卡申请攻略教程（2026 版）
+title: BiyaPay 速捷卡（U 卡）1 美元开卡，AI 专用卡段直订 ChatGPT / Claude，10 分钟过实名，美国 Mastercard 虚拟卡申请教程攻略（2026 版）
 date: 2026-11-24
 categories: [虚拟卡库]
 tags: [BiyaPay, 速捷卡, USDT 卡, 虚拟卡, Mastercard, AI订阅, ChatGPT, Claude, 开卡教程, USDT]

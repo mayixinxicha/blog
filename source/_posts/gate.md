@@ -1,5 +1,5 @@
 ---
-title: Gate AI Card 限时 0 开卡费，大陆身份证过 KYC，可绑微信 / 支付宝，可订 ChatGPT / OpenAI，Visa 虚拟卡申请攻略教程（2026 版）
+title: Gate AI Card 限时 0 开卡费，微信 / 支付宝直绑消费，能订阅 ChatGPT / OpenAI，Visa 虚拟卡开卡申请攻略教程（2026 版）
 date: 2026-11-10
 updated: 2026-11-24
 categories: [虚拟卡库]
