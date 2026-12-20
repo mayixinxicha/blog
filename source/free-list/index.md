@@ -20,7 +20,7 @@ type:
 #article-container .fl-sec h2{margin:0;border:none;padding:0;font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px;line-height:1.2}
 .fl-sec-line{flex:1;height:1px;background:var(--anzhiyu-card-border,#e3e8f0)}
 /* 卡片：三层明度阶梯 + 整卡可点 + 统一行高 */
-.fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));grid-auto-rows:242px;gap:16px;margin:0 0 8px}
+.fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));grid-auto-rows:auto;gap:16px;margin:0 0 8px}
 .fl-card{position:relative;display:flex;flex-direction:column;gap:12px;min-height:190px;background:var(--anzhiyu-card-bg,#fff);border:1px solid var(--anzhiyu-card-border,#eef1f6);border-radius:12px;padding:18px 20px;box-shadow:0 1px 5px rgba(60,80,130,.05);transition:box-shadow .3s ease,transform .3s ease}
 .fl-card:hover{box-shadow:0 8px 22px rgba(50,70,120,.13);transform:translateY(-2px)}
 /* 名称行：首字母圆 + 名称 + 结论徽章 */
