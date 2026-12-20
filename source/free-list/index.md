@@ -77,7 +77,7 @@ type:
 <div class="fl-grid g-pink">
   <div class="fl-card">
     <div class="fl-top"><i class="fl-ico" style="background:rgba(219,39,119,.1);color:#c0357f">R</i><h4><a href="https://wap.roogoo.shop/register?inviteCode=45kpba" target="_blank" rel="noopener nofollow">Roogoo 乐享卡<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
-    <p class="fl-desc">0 开卡费（不填邀请码付 $4.99），绑 Google Play 全流程实录；<strong>「终身 0 费率」需质押 100 U</strong>看清再选。</p>
+    <p class="fl-desc">旧乐享卡已下架，新卡<strong>乐享Ⅱ（BIN 454924）</strong>：2.6% 手续费、10 USD 保证金、0.5/月管理费，不支持终身 0 费率；首张填邀请码 0 开卡。</p>
     <div class="fl-foot"><span class="fl-tag">需实名</span><a class="fl-chip" href="/p/roogoo/">Roogoo 开卡 →</a></div>
   </div>
   <div class="fl-card">
