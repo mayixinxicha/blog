@@ -117,7 +117,7 @@ type:
   <div class="fl-card">
     <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">账</i><h4><a href="https://acc15905938.acceboy.com/" target="_blank" rel="noopener nofollow">账号星球<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-cond">⚠ 有条件</span></div>
     <p class="fl-desc">出海账号交易平台，苹果 ID、TG、谷歌 ID、AI 订阅全品类，<strong>促销码 xiexiaoer 立减 5 元</strong>；第三方商家市场，<strong>质保与发货时效各店不同</strong>，下单看清标注。</p>
-    <div class="fl-foot"><span class="fl-tag">支付宝</span><a class="fl-chip" href="/p/appleid/">Apple ID 注册 →</a></div>
+    <div class="fl-foot"><span class="fl-tag">支付宝</span><a class="fl-chip" href="/p/appleid/">Apple ID 注册 →</a><a class="fl-chip" href="/p/google/">谷歌账号注册 →</a></div>
   </div>
   <div class="fl-card">
     <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">游</i><h4><a href="/p/uhb/">游惠宝</a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
