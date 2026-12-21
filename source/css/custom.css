@@ -44,3 +44,7 @@
   font-size: .85em;
   opacity: .7;
 }
+/* free-list 卡片标题自带 fl-arrow，全局外链尾标不再叠加（否则双 ↗） */
+#article-container .fl-card h4 a::after {
+  content: none !important;
+}
