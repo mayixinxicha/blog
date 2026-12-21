@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E4400"/>
+      <stop offset="0.55" stop-color="#163300"/>
+      <stop offset="1" stop-color="#0E2400"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- 斜向波纹（青柠细线束，保留自卡面版） -->
+  <g stroke="#9FE870" stroke-width="2.5" fill="none" opacity="0.16">
+    <path d="M 340 675 Q 700 520 1180 470"/>
+    <path d="M 250 660 Q 660 470 1180 400"/>
+    <path d="M 170 645 Q 620 420 1180 330"/>
+    <path d="M 100 630 Q 580 370 1180 260"/>
+    <path d="M 40 612 Q 540 320 1180 190"/>
+  </g>
+  <g stroke="#9FE870" stroke-width="1.2" fill="none" opacity="0.10">
+    <path d="M 300 675 Q 690 545 1180 435"/>
+    <path d="M 210 652 Q 640 445 1180 365"/>
+    <path d="M 70 620 Q 560 345 1180 225"/>
+  </g>
+
+  <!-- 巨幅幽灵字标 -->
+  <text x="620" y="520" text-anchor="middle" font-family="'Arial Black',Arial" font-size="230" font-weight="900" font-style="italic" letter-spacing="16" fill="#ffffff" opacity="0.10">WISE</text>
+
+  <!-- 左上：品牌行 -->
+  <text x="52" y="84" font-size="34" font-weight="bold" fill="#ffffff">Wise 账户</text>
+  <text x="52" y="128" font-size="22" fill="#ffffff" fill-opacity="0.9">多币种账户 · 无需境外银行</text>
+
+  <!-- 左面板：USD 余额（仿 App 首页物证） -->
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="52.75" y="244.75" width="278.5" height="242.5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(150,272)">
+    <!-- fast flag：三道斜切旗格 -->
+    <g fill="#9FE870">
+      <path d="M 14 0 L 46 0 L 30 22 L -2 22 Z"/>
+      <path d="M 26 30 L 58 30 L 42 52 L 10 52 Z"/>
+      <path d="M 38 60 L 70 60 L 54 82 L 22 82 Z"/>
+    </g>
+  </g>
+  <text x="192" y="408" text-anchor="middle" font-size="20" fill="#ffffff" fill-opacity="0.92">多币种余额</text>
+  <g font-size="16" fill="#ffffff" text-anchor="middle">
+    <rect x="72" y="436" width="72" height="28" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="108" y="455">USD</text>
+    <rect x="156" y="436" width="72" height="28" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="192" y="455">EUR</text>
+    <rect x="240" y="436" width="72" height="28" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="276" y="455">CNY</text>
+  </g>
+
+  <!-- 中部标题区 -->
+  <text x="424" y="290" font-size="54" font-weight="bold" fill="#ffffff">大陆身份证开户实测</text>
+  <rect x="426" y="314" width="88" height="6" rx="3" fill="#9FE870"/>
+  <text x="426" y="366" font-size="28" fill="#ffffff" fill-opacity="0.92">19 分钟开户 · U 卡直充 4 分钟到账</text>
+
+  <!-- 胶囊行四步 -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">注册</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">KYC</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">充值</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">到账</text>
+  </g>
+
+  <!-- 底部：条件行 + 品牌字标 -->
+  <text x="52" y="608" font-size="28" fill="#ffffff" fill-opacity="0.95">0 月费 · 51 种货币 · 换汇按中间价</text>
+  <text x="1148" y="614" text-anchor="end" font-family="'Arial Black',Arial" font-size="64" font-weight="900" font-style="italic" fill="#ffffff">WISE</text>
+</svg>

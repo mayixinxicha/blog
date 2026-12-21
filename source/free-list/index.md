@@ -54,6 +54,7 @@ type:
 .g-indigo .fl-chip{background:rgba(99,102,241,.08);color:#4f52d4;box-shadow:inset 0 0 0 1px rgba(99,102,241,.45)}
 .g-teal .fl-chip{background:rgba(20,184,166,.08);color:#0f9488;box-shadow:inset 0 0 0 1px rgba(20,184,166,.45)}
 .g-orange .fl-chip{background:rgba(249,115,22,.08);color:#c2570a;box-shadow:inset 0 0 0 1px rgba(249,115,22,.45)}
+.g-lime .fl-chip{background:rgba(101,163,13,.08);color:#4d7c0f;box-shadow:inset 0 0 0 1px rgba(101,163,13,.45)}
 .fl-meta{text-align:center;font-size:13px;line-height:2;opacity:.6;margin-top:26px}
 #article-container .fl-meta a{color:var(--anzhiyu-theme,#425aef);text-decoration:none;border:none}
 @media (max-width:768px){.fl-grid{grid-template-columns:1fr;gap:12px;grid-auto-rows:auto}.fl-sec{margin:30px 0 14px}.fl-upd{width:100%;margin-left:0}}
@@ -64,13 +65,14 @@ type:
   <a class="fl-navi" href="#fl-ucard"><span class="fl-dot" style="background:#db2777"></span>USDT 卡 5</a>
   <a class="fl-navi" href="#fl-number"><span class="fl-dot" style="background:#6366f1"></span>海外号码 7</a>
   <a class="fl-navi" href="#fl-rtb"><span class="fl-dot" style="background:#f97316"></span>实测项目 1</a>
+  <a class="fl-navi" href="#fl-abroad"><span class="fl-dot" style="background:#65a30d"></span>海外账户 1</a>
   <a class="fl-navi" href="#fl-ipbuy"><span class="fl-dot" style="background:#0891b2"></span>代理采购 1</a>
   <a class="fl-navi" href="#fl-line"><span class="fl-dot" style="background:#d97706"></span>线路订阅 3</a>
-  <a class="fl-navi" href="#fl-proxy"><span class="fl-dot" style="background:#10b981"></span>代理工具 2</a>
   <a class="fl-navi" href="#fl-utex"><span class="fl-dot" style="background:#14b8a6"></span>USDT 教程 2</a>
+  <a class="fl-navi" href="#fl-proxy"><span class="fl-dot" style="background:#10b981"></span>代理工具 2</a>
   <a class="fl-navi" href="#fl-net"><span class="fl-dot" style="background:#409eff"></span>网络检测 5</a>
   <a class="fl-navi" href="#fl-leak"><span class="fl-dot" style="background:#a855f7"></span>泄漏排查 2</a>
-  <span class="fl-upd">最近更新 2026-12-19</span>
+  <span class="fl-upd">最近更新 2026-12-21</span>
 </div>
 
 <div class="fl-sec g-pink" id="fl-ucard"><h2><span class="fl-dot" style="background:#db2777"></span>USDT 卡</h2><span class="fl-sec-line"></span></div>
@@ -150,6 +152,15 @@ type:
   </div>
 </div>
 
+<div class="fl-sec g-lime" id="fl-abroad"><h2><span class="fl-dot" style="background:#65a30d"></span>海外账户</h2><span class="fl-sec-line"></span></div>
+<div class="fl-grid g-lime">
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(101,163,13,.12);color:#4d7c0f">W</i><h4><a href="https://wise.com/invite/ilpc/fanhongx1" target="_blank" rel="noopener nofollow">Wise<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">0 月费多币种账户，大陆身份证 19 分钟过 KYC；<strong>U 卡直充 4 分钟到账</strong>，借记卡大陆开不了。</p>
+    <div class="fl-foot"><span class="fl-tag">需实名</span><a class="fl-chip" href="/p/wise/">开户实测 →</a></div>
+  </div>
+</div>
+
 <div class="fl-sec g-cyan" id="fl-ipbuy"><h2><span class="fl-dot" style="background:#0891b2"></span>代理采购</h2><span class="fl-sec-line"></span></div>
 <div class="fl-grid g-cyan">
   <div class="fl-card">
@@ -178,20 +189,6 @@ type:
   </div>
 </div>
 
-<div class="fl-sec g-green" id="fl-proxy"><h2><span class="fl-dot" style="background:#10b981"></span>代理工具</h2><span class="fl-sec-line"></span></div>
-<div class="fl-grid g-green">
-  <div class="fl-card">
-    <div class="fl-top"><i class="fl-ico" style="background:rgba(16,185,129,.14);color:#0d9668">C</i><h4><a href="https://github.com/clash-verge-rev/clash-verge-rev" target="_blank" rel="noopener nofollow">Clash Verge Rev<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
-    <p class="fl-desc">Win/Mac 桌面端节点客户端，系统代理+TUN 模式<strong>环境搭建全程实测</strong>。</p>
-    <div class="fl-foot"><span class="fl-tag">开源免费</span><a class="fl-chip" href="/p/net-setup/">四端配置 →</a></div>
-  </div>
-  <div class="fl-card">
-    <div class="fl-top"><i class="fl-ico" style="background:rgba(16,185,129,.14);color:#0d9668">S</i><h4><a href="https://apps.apple.com/app/shadowrocket/id932747118" target="_blank" rel="noopener nofollow">Shadowrocket 小火箭<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
-    <p class="fl-desc">iOS 端节点客户端，<strong>美区 Apple ID 绑卡直下正版</strong>。</p>
-    <div class="fl-foot"><span class="fl-tag">需付费</span><a class="fl-chip" href="/p/net-setup/">四端配置 →</a><a class="fl-chip" href="/p/appleid/">Apple ID 注册 →</a></div>
-  </div>
-</div>
-
 <div class="fl-sec g-teal" id="fl-utex"><h2><span class="fl-dot" style="background:#14b8a6"></span>USDT 教程</h2><span class="fl-sec-line"></span></div>
 <div class="fl-grid g-teal">
   <div class="fl-card">
@@ -203,6 +200,20 @@ type:
     <div class="fl-top"><i class="fl-ico" style="background:rgba(20,184,166,.1);color:#0f9488">欧</i><h4><a href="https://www.mitkzrhvxpw.net/join/B3U3HC2O" target="_blank" rel="noopener nofollow">欧易 OKX<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">微信买入 5 分钟放币；<strong>TRC20 提币费 2 USDT</strong>，10 USDT 门槛报错实录。</p>
     <div class="fl-foot"><span class="fl-tag">需实名</span><a class="fl-chip" href="/p/okx/">欧易 买USDT →</a></div>
+  </div>
+</div>
+
+<div class="fl-sec g-green" id="fl-proxy"><h2><span class="fl-dot" style="background:#10b981"></span>代理工具</h2><span class="fl-sec-line"></span></div>
+<div class="fl-grid g-green">
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(16,185,129,.14);color:#0d9668">C</i><h4><a href="https://github.com/clash-verge-rev/clash-verge-rev" target="_blank" rel="noopener nofollow">Clash Verge Rev<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">Win/Mac 桌面端节点客户端，系统代理+TUN 模式<strong>环境搭建全程实测</strong>。</p>
+    <div class="fl-foot"><span class="fl-tag">开源免费</span><a class="fl-chip" href="/p/net-setup/">四端配置 →</a></div>
+  </div>
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(16,185,129,.14);color:#0d9668">S</i><h4><a href="https://apps.apple.com/app/shadowrocket/id932747118" target="_blank" rel="noopener nofollow">Shadowrocket 小火箭<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">iOS 端节点客户端，<strong>美区 Apple ID 绑卡直下正版</strong>。</p>
+    <div class="fl-foot"><span class="fl-tag">需付费</span><a class="fl-chip" href="/p/net-setup/">四端配置 →</a><a class="fl-chip" href="/p/appleid/">Apple ID 注册 →</a></div>
   </div>
 </div>
 
