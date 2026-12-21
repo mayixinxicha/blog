@@ -120,22 +120,22 @@ type:
     <div class="fl-foot"><span class="fl-tag">支付宝</span><a class="fl-chip" href="/p/appleid/">Apple ID 注册 →</a><a class="fl-chip" href="/p/google/">谷歌账号注册 →</a></div>
   </div>
   <div class="fl-card">
-    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">游</i><h4><a href="/p/uhb/">游惠宝</a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">游</i><h4><a href="/p/uhb/">游惠宝<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">香港 +852 原生号 36 港币/年免插卡；小程序收码，<strong>推荐码 xiexiaoer 立减 3 港币</strong>。教程卡，点卡片看全程实测。</p>
     <div class="fl-foot"><span class="fl-tag">需护照</span><a class="fl-chip" href="/p/uhb/">号卡实测 →</a></div>
   </div>
   <div class="fl-card">
-    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">乌</i><h4><a href="/p/estonia/">乌龟卡</a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">乌</i><h4><a href="/p/estonia/">乌龟卡<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">爱沙尼亚 +372 无需实名 €5.79 买断；WhatsApp 收码秒到，<strong>塔林 IP 100/100</strong>。教程卡，点卡片看全程实测。</p>
     <div class="fl-foot"><span class="fl-tag">免实名</span><a class="fl-chip" href="/p/estonia/">号卡实测 →</a></div>
   </div>
   <div class="fl-card">
-    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">S</i><h4><a href="/p/saily/">Saily</a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">S</i><h4><a href="/p/saily/">Saily<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">美区 +1 包年 $6.99；TG 收码当场到，<strong>国行手机配卡托能用</strong>。教程卡，点卡片看全程实测。</p>
     <div class="fl-foot"><span class="fl-tag">需实名</span><a class="fl-chip" href="/p/saily/">号卡实测 →</a></div>
   </div>
   <div class="fl-card">
-    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">D</i><h4><a href="/p/dito/">DITO</a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">D</i><h4><a href="/p/dito/">DITO<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">菲律宾实名号约 10 元，一年 5 元保号；<strong>无返佣体系</strong>，中间没人赚差价。教程卡，点卡片看全程实测。</p>
     <div class="fl-foot"><span class="fl-tag">需护照</span><a class="fl-chip" href="/p/dito/">号卡实测 →</a></div>
   </div>

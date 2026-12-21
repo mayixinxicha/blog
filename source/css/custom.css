@@ -1,0 +1,46 @@
+/* 内链可点性优化（2026-12-21）
+   根因：主题 _extra custom.css 把文章链接刷成正文黑字 + 2px border-bottom，
+   移动端（无 hover）看起来不像链接。本次：
+   A：链接文字回归主题蓝（亮/暗色各自取色）+ 常显 1px 浅色下划线，hover 由主题的
+      「蓝底白字高亮块」接管（desktop 原有行为，保留）
+   B：站外链接尾巴自动带 ↗，与站内跳转区分
+   排除：主题按钮(.btn/.btn-anzhiyu)、free-list chips(.fl-chip/.fl-navi)、xe-pill、
+   标题锚点（custom.js 已 !important 处理） */
+:root {
+  --il-link: #425AEF;
+  --il-u: rgba(66, 90, 239, .35);
+  --il-uh: #425AEF;
+}
+[data-theme="dark"] {
+  --il-link: #8a9aff;
+  --il-u: rgba(130, 148, 255, .5);
+  --il-uh: #8a9aff;
+}
+
+/* A：常显下划线（只作用正文容器，排除自定义元素） */
+#article-container p a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]),
+#article-container li a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]),
+#article-container td a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]),
+#article-container th a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]),
+#article-container blockquote a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--il-u);
+  text-underline-offset: 3px;
+}
+
+/* hover：下划线加深（桌面端同时有主题的蓝色高亮块） */
+#article-container p a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]):hover,
+#article-container li a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]):hover,
+#article-container td a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]):hover,
+#article-container th a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]):hover,
+#article-container blockquote a:not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]):hover {
+  text-decoration-color: var(--il-uh);
+}
+
+/* B：外链 ↗ 尾标（站内链接不加） */
+#article-container a[href^="http"]:not([href*="xiexiaoer.net"]):not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"])::after {
+  content: "\00A0↗";
+  font-size: .85em;
+  opacity: .7;
+}
