@@ -146,7 +146,7 @@ App Store 搜「saily」，认准开发者 Nordvpn S.A. 的「Saily：旅行用 
 
 ### 三号同框与切号
 
-写完卡，卡托里是三张号（图37）：菲律宾 DITO、爱沙尼亚乌龟卡、Saily 美国——系列三张号第一次同框。卡托一次只亮一张，切号流程：把在用的爱沙尼亚禁用（图38~图39，进度约 15~40 秒）→ 启用 Saily（图40）→ 切换完成，DITO OFF、爱沙尼亚 OFF、Saily ON（图41）。
+写完卡，卡托里是三张号（图37）：菲律宾 DITO、爱沙尼亚乌龟卡、Saily 美国——系列三张号第一次同框。卡托一次只亮一张，切号流程：把在用的爱沙尼亚禁用（图38~图39，进度约 15～40 秒）→ 启用 Saily（图40）→ 切换完成，DITO OFF、爱沙尼亚 OFF、Saily ON（图41）。
 
 <figure><img src="/images/2026-12/saily/fig37-threesims.webp" alt="图37 三卡同框"><div class="fig-cap">图37｜三卡同框（实测）：DITO_51566（OFF）、Top_Connect_eSIM 爱沙尼亚（ON）、WEBBING Saily 美国（OFF），三张海外号并排。</div></figure>
 
