@@ -62,7 +62,7 @@ type:
 
 <p class="fl-lead">只收实测合格项——每条都跑过完整实测流程，附实测文章可查过程；测不过的不挂，过期即撤。</p>
 <div class="fl-nav">
-  <a class="fl-navi" href="#fl-ucard"><span class="fl-dot" style="background:#db2777"></span>USDT 卡 5</a>
+  <a class="fl-navi" href="#fl-ucard"><span class="fl-dot" style="background:#db2777"></span>虚拟卡 6</a>
   <a class="fl-navi" href="#fl-number"><span class="fl-dot" style="background:#6366f1"></span>海外号码 7</a>
   <a class="fl-navi" href="#fl-rtb"><span class="fl-dot" style="background:#f97316"></span>实测项目 1</a>
   <a class="fl-navi" href="#fl-abroad"><span class="fl-dot" style="background:#65a30d"></span>海外账户 2</a>
@@ -75,8 +75,13 @@ type:
   <span class="fl-upd">最近更新 2026-12-23</span>
 </div>
 
-<div class="fl-sec g-pink" id="fl-ucard"><h2><span class="fl-dot" style="background:#db2777"></span>USDT 卡</h2><span class="fl-sec-line"></span></div>
+<div class="fl-sec g-pink" id="fl-ucard"><h2><span class="fl-dot" style="background:#db2777"></span>虚拟卡</h2><span class="fl-sec-line"></span></div>
 <div class="fl-grid g-pink">
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(219,39,119,.1);color:#c0357f">M</i><h4><a href="https://paymaya.onelink.me/xYdL/4yogfgro" target="_blank" rel="noopener nofollow">Maya<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">菲律宾持牌数字银行，0 开卡费 0 月费，绑微信消费实测闭环，可出银行英文地址证明；<strong>前置菲律宾手机号（DITO 方案）+ 大陆护照</strong>。</p>
+    <div class="fl-foot"><span class="fl-tag">需菲律宾号</span><a class="fl-chip" href="/p/dito/">菲律宾手机号 →</a><a class="fl-chip" href="/p/maya/">Maya 开卡 →</a></div>
+  </div>
   <div class="fl-card">
     <div class="fl-top"><i class="fl-ico" style="background:rgba(219,39,119,.1);color:#c0357f">R</i><h4><a href="https://wap.roogoo.shop/register?inviteCode=45kpba" target="_blank" rel="noopener nofollow">Roogoo 乐享卡<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">旧乐享卡已下架，新卡<strong>乐享Ⅱ（BIN 454924）</strong>：2.6% 手续费、10 USD 保证金、0.5/月管理费，不支持终身 0 费率；首张填邀请码 0 开卡。</p>
@@ -84,7 +89,7 @@ type:
   </div>
   <div class="fl-card">
     <div class="fl-top"><i class="fl-ico" style="background:rgba(219,39,119,.1);color:#c0357f">B</i><h4><a href="https://biyapay.com/re/22160358" target="_blank" rel="noopener nofollow">BiyaPay<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
-    <p class="fl-desc">速捷卡 $1 开卡，10 分钟过实名；链上充值 1 分钟到账，<strong>AI 专用卡段</strong>直订 ChatGPT / Claude。</p>
+    <p class="fl-desc">速捷卡 <strong>Visa 段 0 开卡费</strong>，链上充值 1 分钟到账；全球消费卡可绑 Google Pay / Apple Pay，直订 ChatGPT / Claude，AI 段 1 USD 备选。</p>
     <div class="fl-foot"><span class="fl-tag">需实名</span><a class="fl-chip" href="/p/biyapay/">BiyaPay 开卡 →</a></div>
   </div>
   <div class="fl-card">

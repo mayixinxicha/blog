@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6B39AC"/>
+      <stop offset="0.55" stop-color="#522C8C"/>
+      <stop offset="1" stop-color="#3F2172"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2C55C"/>
+      <stop offset="1" stop-color="#D9A32F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- 非接波纹（绿色细线束） -->
+  <g stroke="#3BCB7E" fill="none" opacity="0.18">
+    <path d="M 380 675 Q 740 500 1190 450" stroke-width="2.5"/>
+    <path d="M 290 660 Q 700 455 1190 385" stroke-width="2"/>
+    <path d="M 210 645 Q 660 415 1190 320" stroke-width="1.5"/>
+    <path d="M 130 628 Q 610 370 1190 250" stroke-width="1.2"/>
+  </g>
+
+  <!-- 左下幽灵 m 水印（卡面暗纹同款） -->
+  <text x="-30" y="700" font-family="'Arial Black',Arial" font-size="420" font-weight="900" fill="#2A1450" opacity="0.45">m</text>
+
+  <!-- 右上：maya 绿色字标（卡面同款小写粗圆） -->
+  <text x="1148" y="88" text-anchor="end" font-family="'Arial Black',Arial" font-size="44" font-weight="900" letter-spacing="1" fill="#3BCB7E">maya</text>
+
+  <!-- 左上：品牌行（全站统一坐标 52/84 + 52/128） -->
+  <text x="52" y="84" font-size="34" font-weight="bold" fill="#ffffff">Maya 数字银行</text>
+  <text x="52" y="128" font-size="22" fill="#ffffff" fill-opacity="0.9">BSP 第六张数字银行牌照 · PDIC 存款保险 100 万比索</text>
+
+  <!-- 左面板：仿卡面（金色芯片 + 非接弧 + VIRTUAL CARD） -->
+  <g transform="translate(52,244)">
+    <rect width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.10"/>
+    <rect x="0.75" y="0.75" width="278.5" height="242.5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <g transform="translate(36,52)">
+      <rect width="64" height="48" rx="9" fill="url(#chip)"/>
+      <path d="M 0 16 H 64 M 0 32 H 64 M 20 0 V 48 M 44 0 V 48" stroke="#8A6215" stroke-width="2" fill="none" opacity="0.55"/>
+    </g>
+    <g transform="translate(118,52)" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M 0 12 A 12 12 0 0 1 0 36"/>
+      <path d="M 10 4 A 22 22 0 0 1 10 44"/>
+      <path d="M 20 -4 A 32 32 0 0 1 20 52"/>
+    </g>
+    <text x="36" y="176" font-size="19" font-weight="bold" letter-spacing="3" fill="#ffffff" fill-opacity="0.92">VIRTUAL CARD</text>
+    <text x="36" y="210" font-size="15" fill="#ffffff" fill-opacity="0.72">Visa · USD/PHP 消费</text>
+  </g>
+
+  <!-- 中部标题区 -->
+  <text x="424" y="290" font-size="50" font-weight="bold" fill="#ffffff">菲律宾号+护照 开菲律宾 Maya</text>
+  <rect x="426" y="314" width="88" height="6" rx="3" fill="#3BCB7E"/>
+  <text x="426" y="366" font-size="28" fill="#ffffff" fill-opacity="0.92">钱包 + 储蓄 + Visa 卡三合一 · 储蓄 3.0% 年化</text>
+
+  <!-- 胶囊行四步 -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">注册</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">KYC</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">开卡</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">储蓄</text>
+  </g>
+
+  <!-- 底部：条件行 -->
+  <text x="52" y="608" font-size="28" fill="#ffffff" fill-opacity="0.95">银行背书英文地址证明 · 虚拟卡 + 实体卡双形态</text>
+  <!-- 右下：VISA 字标直印（真卡面形态，无白框） -->
+  <text x="1148" y="614" text-anchor="end" font-family="'Arial Black',Arial" font-size="64" font-weight="900" font-style="italic" fill="#ffffff">VISA</text>
+</svg>

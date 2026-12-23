@@ -1,5 +1,5 @@
 ---
-title: BiyaPay 速捷卡（U 卡）0 开卡费，全球消费卡直订 ChatGPT / Claude，可绑 Google Pay / Apple Pay，美国 Visa 虚拟卡申请教程攻略（2026 版）
+title: BiyaPay 速捷卡 Visa 卡 0 开卡费，全球消费卡直订 ChatGPT / Claude，可绑 Google Pay / Apple Pay，美国虚拟卡申请教程攻略（2026 版）
 date: 2026-11-24
 updated: 2026-12-23
 categories: [虚拟卡库]
