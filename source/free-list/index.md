@@ -65,14 +65,14 @@ type:
   <a class="fl-navi" href="#fl-ucard"><span class="fl-dot" style="background:#db2777"></span>USDT 卡 5</a>
   <a class="fl-navi" href="#fl-number"><span class="fl-dot" style="background:#6366f1"></span>海外号码 7</a>
   <a class="fl-navi" href="#fl-rtb"><span class="fl-dot" style="background:#f97316"></span>实测项目 1</a>
-  <a class="fl-navi" href="#fl-abroad"><span class="fl-dot" style="background:#65a30d"></span>海外账户 1</a>
+  <a class="fl-navi" href="#fl-abroad"><span class="fl-dot" style="background:#65a30d"></span>海外账户 2</a>
   <a class="fl-navi" href="#fl-ipbuy"><span class="fl-dot" style="background:#0891b2"></span>代理采购 1</a>
   <a class="fl-navi" href="#fl-line"><span class="fl-dot" style="background:#d97706"></span>线路订阅 3</a>
   <a class="fl-navi" href="#fl-utex"><span class="fl-dot" style="background:#14b8a6"></span>USDT 教程 2</a>
   <a class="fl-navi" href="#fl-proxy"><span class="fl-dot" style="background:#10b981"></span>代理工具 2</a>
   <a class="fl-navi" href="#fl-net"><span class="fl-dot" style="background:#409eff"></span>网络检测 5</a>
   <a class="fl-navi" href="#fl-leak"><span class="fl-dot" style="background:#a855f7"></span>泄漏排查 2</a>
-  <span class="fl-upd">最近更新 2026-12-21</span>
+  <span class="fl-upd">最近更新 2026-12-23</span>
 </div>
 
 <div class="fl-sec g-pink" id="fl-ucard"><h2><span class="fl-dot" style="background:#db2777"></span>USDT 卡</h2><span class="fl-sec-line"></span></div>
@@ -158,6 +158,11 @@ type:
     <div class="fl-top"><i class="fl-ico" style="background:rgba(101,163,13,.12);color:#4d7c0f">W</i><h4><a href="https://wise.com/invite/ilpc/fanhongx1" target="_blank" rel="noopener nofollow">Wise<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">0 月费多币种账户，大陆身份证 19 分钟过 KYC；<strong>U 卡直充 4 分钟到账</strong>，借记卡大陆开不了。</p>
     <div class="fl-foot"><span class="fl-tag">需实名</span><a class="fl-chip" href="/p/wise/">开户实测 →</a></div>
+  </div>
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(101,163,13,.12);color:#4d7c0f">Q</i><h4><a href="/p/quppy/">Quppy<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">欧洲 IBAN 账户，0 余额免费导出英文 PDF 账户证明；邮箱注册免手机号，护照 KYC 约 1 分钟。<strong>地址填完改不了，证明过审率以各平台风控为准</strong>。</p>
+    <div class="fl-foot"><span class="fl-tag">需港区 ID</span><a class="fl-chip" href="/p/quppy/">开户实测 →</a></div>
   </div>
 </div>
 
