@@ -99,7 +99,7 @@ App Store 搜 maya。**国区搜不到 Maya 银行 app**——出来的是同名
 
 <figure><img src="/images/2026-12/maya/fig03-startup.webp" alt="图03-03c 首启三连"><div class="fig-cap">图03-03c｜首启三连（实测）：① 无线数据权限弹窗 ② 隐私摘要页 ③ Start an account（红框）</div></figure>
 
-**账户表单**：姓名填**大写拼音**，必须和护照完全一致，后面 KYC 逐字核对；没有中间名勾「I have no legal middle name」；Suffix 选 N/A；生日按 MM/DD/YYYY 美式月日年；邮箱可留空（选填）；手机号选 **+63**，填 DITO 号；密码按强密码提示设。
+**账户表单**：姓名填**大写拼音**，必须和护照完全一致，后面 KYC 逐字核对；没有中间名勾「I have no legal middle name」；Suffix 选 N/A；生日按 MM/DD/YYYY 美式月日年；邮箱可留空（选填）；手机号选 **+63**，填 DITO 号（没有菲律宾手机号的看[《菲律宾 DITO eSIM 申请教程》](/p/dito/)）；密码按强密码提示设。
 
 表单 2/2 里有关键一行：Wallet「Opened by default」、Savings「Opened after you upgrade」——储蓄账户升级后才开通，官方原文在注册阶段就写明，第⑩步的储蓄入金和第⑪步的银行证明全靠它。
 
@@ -111,7 +111,7 @@ App Store 搜 maya。**国区搜不到 Maya 银行 app**——出来的是同名
 
 <figure><img src="/images/2026-12/maya/fig05-home.webp" alt="图05-05d 进主页四连"><div class="fig-cap">图05-05d｜进主页四连（实测）：① 加载动画 ② 基础首页 ₱0.00 ③ 自拍页跳过入口（红框） ④ basic account 欢迎页</div></figure>
 
-**邀请码在这填**：欢迎页往下滚，**Got an invite code?** 下面点 Enter code（红框处点击），填邀请码，弹窗「Code looks good!」——奖励条件写明：升级账户+完成要求的消费任务后发放。绑完欢迎页出现「Invited by @xiexiaoer」和三步进度条 Sign up ✓ → Verify → Spend。
+**邀请码在这填**：欢迎页往下滚，**Got an invite code?** 下面点 Enter code（红框处点击），填邀请码 **@xiexiaoer**，弹窗「Code looks good!」——奖励条件写明：升级账户+完成要求的消费任务后发放。绑完欢迎页出现「Invited by @xiexiaoer」和三步进度条 Sign up ✓ → Verify → Spend。
 
 <figure><img src="/images/2026-12/maya/fig06-invite.webp" alt="图06-06d 邀请码四连"><div class="fig-cap">图06-06d｜邀请码四连（实测）：① Enter code（红框） ② 填 @xiexiaoer ③ Code looks good ④ 进度条出现</div></figure>
 
