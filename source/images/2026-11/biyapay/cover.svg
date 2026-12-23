@@ -45,7 +45,7 @@
         </g>
         <text x="66" y="52" fill="url(#ink)" font-family="Arial-BoldMT, Arial" font-size="54" font-weight="bold" letter-spacing="1">BiyaPay</text>
         <text x="330" y="52" fill="#1F2412" fill-opacity="0.85" font-family="PingFangSC-Semibold, Microsoft YaHei, sans-serif" font-size="36" font-weight="600">速捷卡</text>
-        <text x="2" y="96" fill="#1F2412" fill-opacity="0.9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21">AI 专用卡段 · Mastercard · USD 计价</text>
+        <text x="2" y="96" fill="#1F2412" fill-opacity="0.9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21">全球消费卡段 · Visa / Mastercard · USD 计价</text>
     </g>
 
     <!-- 左中：芯片（深墨绿描线） -->
@@ -60,12 +60,13 @@
     </g>
 
     <!-- 左下：卖点 -->
-    <text x="70" y="560" fill="#1F2412" fill-opacity="0.95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="27">1 USD 开卡 · 10 分钟过实名 · AI 订阅专用</text>
+    <text x="70" y="560" fill="#1F2412" fill-opacity="0.95" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24">0 开卡费 · 可绑 Google Pay / Apple Pay · 直订 ChatGPT / Claude</text>
 
-    <!-- 右下 Mastercard 双圆标 -->
-    <g transform="translate(1020,505)">
-        <circle cx="30" cy="30" r="30" fill="#EB001B"></circle>
-        <circle cx="66" cy="30" r="30" fill="#F79E1B" fill-opacity="0.92"></circle>
-        <text x="48" y="92" fill="#1F2412" fill-opacity="0.92" font-family="ArialMT, Arial" font-size="19" text-anchor="middle">Mastercard</text>
+    <!-- 右下：双卡组织标（无框卡面形态，VISA 墨色字标 + Mastercard 双圆） -->
+    <text x="1012" y="574" text-anchor="end" fill="#1F2412" font-family="Arial-BoldMT, Arial" font-size="46" font-weight="bold" font-style="italic" letter-spacing="2">VISA</text>
+    <g transform="translate(1036,520)">
+        <circle cx="24" cy="24" r="24" fill="#EB001B"></circle>
+        <circle cx="53" cy="24" r="24" fill="#F79E1B" fill-opacity="0.92"></circle>
+        <text x="38.5" y="68" fill="#1F2412" fill-opacity="0.92" font-family="ArialMT, Arial" font-size="19" text-anchor="middle">Mastercard</text>
     </g>
 </svg>
