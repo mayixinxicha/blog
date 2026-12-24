@@ -63,7 +63,7 @@ type:
 <p class="fl-lead">只收实测合格项——每条都跑过完整实测流程，附实测文章可查过程；测不过的不挂，过期即撤。</p>
 <div class="fl-nav">
   <a class="fl-navi" href="#fl-ucard"><span class="fl-dot" style="background:#db2777"></span>虚拟卡 6</a>
-  <a class="fl-navi" href="#fl-number"><span class="fl-dot" style="background:#6366f1"></span>海外号码 7</a>
+  <a class="fl-navi" href="#fl-number"><span class="fl-dot" style="background:#6366f1"></span>海外号码 8</a>
   <a class="fl-navi" href="#fl-rtb"><span class="fl-dot" style="background:#f97316"></span>实测项目 1</a>
   <a class="fl-navi" href="#fl-abroad"><span class="fl-dot" style="background:#65a30d"></span>海外账户 2</a>
   <a class="fl-navi" href="#fl-ipbuy"><span class="fl-dot" style="background:#0891b2"></span>代理采购 1</a>
@@ -145,6 +145,11 @@ type:
     <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">D</i><h4><a href="/p/dito/">DITO<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">菲律宾实名号约 10 元，一年 5 元保号；<strong>无返佣体系</strong>，中间没人赚差价。教程卡，点卡片看全程实测。</p>
     <div class="fl-foot"><span class="fl-tag">需护照</span><a class="fl-chip" href="/p/dito/">号卡实测 →</a></div>
+  </div>
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(99,102,241,.1);color:#4f52d4">E</i><h4><a href="/p/eskimo/">Eskimo<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">纯流量线无号码，<strong>0 元领 2GB 双双无过期</strong>；新加坡 Singtel 原生 IP 纯净度 100/100。教程卡，点卡片看全程实测。</p>
+    <div class="fl-foot"><span class="fl-tag">免实名</span><a class="fl-chip" href="/p/eskimo/">流量卡实测 →</a></div>
   </div>
 </div>
 
