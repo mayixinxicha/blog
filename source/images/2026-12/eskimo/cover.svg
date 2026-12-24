@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2E86C9"/>
+      <stop offset="1" stop-color="#0B4A85"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- 巨幅水印（背景层，esim 家族地域码式） -->
+  <text x="300" y="500" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="300" font-weight="bold" fill="#ffffff" opacity="0.08">SG</text>
+
+  <!-- 左上：品牌行 -->
+  <text x="52" y="84" font-size="34" font-weight="bold" fill="#ffffff">Eskimo eSIM 流量卡</text>
+  <text x="52" y="128" font-size="22" fill="#ffffff" fill-opacity="0.9">流量无过期 · 覆盖 126+ 国 · Singtel Tier-1 网络</text>
+
+  <!-- 卡面元素：白底 Eskimo eSIM 卡（含网格芯片 + 编号） -->
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="52.75" y="244.75" width="278.5" height="242.5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="192" y="316" text-anchor="middle" font-family="Arial-BoldMT, Arial" font-size="40" font-weight="bold" fill="#ffffff">Eskimo</text>
+  <text x="192" y="360" text-anchor="middle" font-family="ArialMT, Arial" font-size="24" fill="#ffffff" fill-opacity="0.9">eSIM</text>
+  <g transform="translate(150,378)">
+    <rect x="0" y="0" width="84" height="64" rx="10" fill="#ffffff" fill-opacity="0.92"/>
+    <g stroke="#3a3a3a" stroke-opacity="0.45" stroke-width="2" fill="none">
+      <line x1="14" y1="21.3" x2="70" y2="21.3"/><line x1="14" y1="42.6" x2="70" y2="42.6"/>
+      <line x1="28" y1="8" x2="28" y2="56"/><line x1="56" y1="8" x2="56" y2="56"/>
+    </g>
+    <rect x="10" y="6" width="64" height="52" rx="6" fill="none" stroke="#3a3a3a" stroke-opacity="0.45" stroke-width="2"/>
+  </g>
+  <text x="192" y="474" text-anchor="middle" font-family="ArialMT, Arial" font-size="16" fill="#ffffff" fill-opacity="0.85">eSIM 编号 · ID 2026 1224</text>
+
+  <!-- 中部标题区 -->
+  <text x="424" y="290" font-size="48" font-weight="bold" fill="#ffffff">0 元领一张不过期的全球流量卡</text>
+  <rect x="426" y="314" width="88" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+  <text x="426" y="366" font-size="28" fill="#ffffff" fill-opacity="0.92">免实名 / 免手机号验证 · AI 助手再送 1GB</text>
+
+  <!-- 胶囊行四步 -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">注册</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">领流量</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">装卡</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">出行</text>
+  </g>
+
+  <!-- 四角小字：左下卖点 / 右下大字标 -->
+  <text x="52" y="608" font-size="28" fill="#ffffff" fill-opacity="0.95">新加坡 Singtel 原生 IP · 纯净度 100/100</text>
+  <text x="1148" y="612" text-anchor="end" font-family="Arial-BoldMT, Arial" font-size="56" font-weight="bold" fill="#ffffff">Eskimo</text>
+</svg>
