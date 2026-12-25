@@ -450,7 +450,7 @@ description: 边做边截图的 Roogoo 乐享卡开卡实测：注册、链上�
 | --- | --- | --- |
 | ChatGPT / Claude / Gemini / Cursor | [《Roogoo 卡片订阅 AI 及防封号教程》](https://help.roogoo.com/zh-CN/articles/15644377) | 必须开 TUN 模式，见下面四板斧 |
 | Google Play | [《Google Play（谷歌商店）虚拟信用卡绑卡教程》](https://help.roogoo.com/zh-CN/articles/13204505) | 余额 ≥2 U 再绑 |
-| [美区 Apple ID / App Store](/apple-id/) | [《Apple ID 和 App Store 虚拟卡绑定问题》](https://help.roogoo.com/zh-CN/articles/13204181) | 一卡一号，苹果风控很严 |
+| [美区 Apple ID / App Store](/p/appleid/) | [《Apple ID 和 App Store 虚拟卡绑定问题》](https://help.roogoo.com/zh-CN/articles/13204181) | 一卡一号，苹果风控很严 |
 | Steam | [《绑定 Steam 账号 - 充值、购买游戏》](https://help.roogoo.com/zh-CN/articles/13204307) | 新号别一上来就大额 |
 | PayPal | [《Roogoo 卡片如何绑定到 PayPal》](https://help.roogoo.com/zh-CN/articles/12679984) | 卡与账号地区要一致，别跨区 |
 | Google Cloud / AI Studio | [《Google Cloud、Google AI Studio 等服务绑卡订阅问题汇总》](https://help.roogoo.com/zh-CN/articles/13460026) | 会扣预授权，余额留够 |

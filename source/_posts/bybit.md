@@ -1,7 +1,7 @@
 ---
 title: Bybit Card 0 开卡费 0 验证费，微信绑卡直付，大陆身份证过 KYC，台湾区 Mastercard 虚拟卡申请攻略教程（2026 版）
 date: 2026-11-21
-categories: [[虚拟卡库]]
+categories: [虚拟卡库]
 tags: [Bybit, Bybit Card, USDT 卡, 虚拟卡, Mastercard, 台湾区, 微信绑卡, Google Pay, 开卡教程]
 cover: /images/2026-11/bybit/cover.svg
 description: 边做边截图的 Bybit USDT 卡（虚拟卡）申请实录：注册认证、选链充值、绑微信 Google Pay、首刷 ¥20.6 明细逐项拆解，附费率红线与退出机制。
