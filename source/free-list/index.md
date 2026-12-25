@@ -55,6 +55,7 @@ type:
 .g-teal .fl-chip{background:rgba(20,184,166,.08);color:#0f9488;box-shadow:inset 0 0 0 1px rgba(20,184,166,.45)}
 .g-orange .fl-chip{background:rgba(249,115,22,.08);color:#c2570a;box-shadow:inset 0 0 0 1px rgba(249,115,22,.45)}
 .g-lime .fl-chip{background:rgba(101,163,13,.08);color:#4d7c0f;box-shadow:inset 0 0 0 1px rgba(101,163,13,.45)}
+.g-meta .fl-chip{background:rgba(8,102,255,.08);color:#0a66d0;box-shadow:inset 0 0 0 1px rgba(8,102,255,.45)}
 .fl-meta{text-align:center;font-size:13px;line-height:2;opacity:.6;margin-top:26px}
 #article-container .fl-meta a{color:var(--anzhiyu-theme,#425aef);text-decoration:none;border:none}
 @media (max-width:768px){.fl-grid{grid-template-columns:1fr;gap:12px;grid-auto-rows:auto}.fl-sec{margin:30px 0 14px}.fl-upd{width:100%;margin-left:0}}
@@ -66,6 +67,7 @@ type:
   <a class="fl-navi" href="#fl-number"><span class="fl-dot" style="background:#6366f1"></span>海外号码 8</a>
   <a class="fl-navi" href="#fl-rtb"><span class="fl-dot" style="background:#f97316"></span>实测项目 1</a>
   <a class="fl-navi" href="#fl-abroad"><span class="fl-dot" style="background:#65a30d"></span>海外账户 2</a>
+  <a class="fl-navi" href="#fl-ai"><span class="fl-dot" style="background:#0866ff"></span>AI 订阅 1</a>
   <a class="fl-navi" href="#fl-ipbuy"><span class="fl-dot" style="background:#0891b2"></span>代理采购 1</a>
   <a class="fl-navi" href="#fl-line"><span class="fl-dot" style="background:#d97706"></span>线路订阅 3</a>
   <a class="fl-navi" href="#fl-utex"><span class="fl-dot" style="background:#14b8a6"></span>USDT 教程 2</a>
@@ -173,6 +175,15 @@ type:
     <div class="fl-top"><i class="fl-ico" style="background:rgba(101,163,13,.12);color:#4d7c0f">Q</i><h4><a href="/p/quppy/">Quppy<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
     <p class="fl-desc">欧洲 IBAN 账户，0 余额免费导出英文 PDF 账户证明；邮箱注册免手机号，护照 KYC 约 1 分钟。<strong>地址填完改不了，证明过审率以各平台风控为准</strong>。</p>
     <div class="fl-foot"><span class="fl-tag">需港区 ID</span><a class="fl-chip" href="/p/quppy/">开户实测 →</a></div>
+  </div>
+</div>
+
+<div class="fl-sec g-meta" id="fl-ai"><h2><span class="fl-dot" style="background:#0866ff"></span>AI 订阅</h2><span class="fl-sec-line"></span></div>
+<div class="fl-grid g-meta">
+  <div class="fl-card">
+    <div class="fl-top"><i class="fl-ico" style="background:rgba(8,102,255,.1);color:#0866ff">M</i><h4><a href="/p/muse/">Muse<span class="fl-arrow">↗</span></a></h4><span class="fl-badge b-ok">✓ 实测通过</span></div>
+    <p class="fl-desc">Meta 官方个人 AI 智能体，一个邮箱免手机号直注；<strong>邀请码双方各得 10 亿词元、标注从不过期</strong>；实测视频生成 / 30 天排期 / XLSX 导出，绑卡验证虚拟卡可过。</p>
+    <div class="fl-foot"><span class="fl-tag">免手机号</span><a class="fl-chip" href="/p/muse/">注册实测 →</a></div>
   </div>
 </div>
 

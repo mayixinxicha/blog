@@ -38,8 +38,9 @@
   text-decoration-color: var(--il-uh);
 }
 
-/* B：外链 ↗ 尾标（站内链接不加） */
-#article-container a[href^="http"]:not([href*="xiexiaoer.net"]):not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"])::after {
+/* B：外链 ↗ 尾标（站内链接不加）
+   排除 .ai-pill：按钮自带 → 箭头，叠加会变「→ ↗」双箭头（2026-12-26） */
+#article-container a[href^="http"]:not([href*="xiexiaoer.net"]):not(.btn):not(.fl-chip):not(.fl-navi):not([class*="xe-pill"]):not(.ai-pill)::after {
   content: "\00A0↗";
   font-size: .85em;
   opacity: .7;

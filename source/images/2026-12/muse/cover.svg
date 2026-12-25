@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 675" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081F4A"/>
+      <stop offset="0.6" stop-color="#0A2C66"/>
+      <stop offset="1" stop-color="#0B3D8F"/>
+    </linearGradient>
+    <clipPath id="rc"><rect width="1200" height="675" rx="42"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="675" rx="42" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="673" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+
+  <g clip-path="url(#rc)">
+    <circle cx="1059" cy="141" r="229" fill="#0B3D8F"/>
+    <circle cx="124" cy="706" r="194" fill="#083A85"/>
+  </g>
+
+  <!-- 品牌行：家族坐标 52/84 + 52/128 -->
+  <text x="52" y="84" font-size="34" font-weight="bold" fill="#ffffff">Muse by Meta</text>
+  <text x="52" y="128" font-size="22" fill="#ffffff" fill-opacity="0.9">个人 AI 智能体 · 全程实测跑通</text>
+
+  <!-- 左面板：透明框 + 礼物图标 + 两行字（Eskimo 原结构 280×244 / 0.12） -->
+  <rect x="52" y="244" width="280" height="244" rx="24" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="52.75" y="244.75" width="278.5" height="242.5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(73,110) scale(0.62)">
+  <ellipse cx="192" cy="414" rx="72" ry="10" fill="#041A3D" fill-opacity="0.4"/>
+  <ellipse cx="174" cy="285" rx="17" ry="11" fill="#3B82F6" transform="rotate(-15 174 285)"/>
+  <ellipse cx="210" cy="285" rx="17" ry="11" fill="#3B82F6" transform="rotate(15 210 285)"/>
+  <circle cx="192" cy="290" r="9" fill="#1D4ED8"/>
+  <rect x="250" y="298" width="14" height="26" rx="7" fill="#B7D0F4"/>
+  <rect x="126" y="298" width="124" height="26" rx="8" fill="#D6E6FC"/>
+  <rect x="178" y="298" width="24" height="26" fill="#2E6AE0"/>
+  <rect x="246" y="330" width="16" height="86" rx="7" fill="#A5C4F2"/>
+  <rect x="130" y="330" width="116" height="86" rx="8" fill="#C3DAF9"/>
+  <rect x="178" y="330" width="24" height="86" fill="#2E6AE0"/>
+  </g>
+  <text x="192" y="430" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffffff">兑现邀请码</text>
+  <text x="192" y="464" text-anchor="middle" font-size="16" fill="#ffffff" fill-opacity="0.85">10亿词元-官方实锤 ✓</text>
+
+  <!-- 主标一行（48px 家族字号）+ 副标 -->
+  <text x="426" y="300" font-size="48" font-weight="bold" fill="#ffffff">Meta 官方 AI · 免费领<tspan fill="#F5C543">10亿词元</tspan></text>
+  <text x="426" y="356" font-size="28" fill="#ffffff" fill-opacity="0.92">1个邮箱就能注册 · 视频 / 排期 / 文档全能</text>
+
+  <!-- 胶囊行四步（家族节奏 128×48 pitch144） -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <rect x="426" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="490" y="428">注册</text>
+    <rect x="570" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="634" y="428">兑码</text>
+    <rect x="714" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="778" y="428">排期</text>
+    <rect x="858" y="396" width="128" height="48" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="922" y="428">出片</text>
+  </g>
+
+  <!-- 四角小字：左下卖点（一行，Eskimo 同款）/ 右下大字标 -->
+  <text x="52" y="608" font-size="28" fill="#ffffff" fill-opacity="0.95">新加坡原生 IP · 纯净度 100/100</text>
+  <text x="1148" y="614" text-anchor="end" font-family="'Arial Black',Arial" font-size="52" font-weight="900" font-style="italic" fill="#ffffff">Muse</text>
+</svg>

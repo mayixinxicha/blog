@@ -149,6 +149,6 @@ footer:
 # custom.css：正文内链常显下划线 + 外链 ↗ 尾标（2026-12-21）
 inject:
   head:
-    - <link rel="stylesheet" href="/css/custom.css?v=20261221a">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261226a">
   bottom:
     - <script src="/js/custom.js?v=20261217a"></script>
