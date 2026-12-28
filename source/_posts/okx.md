@@ -360,7 +360,7 @@ C2C 入口和新手最关心的额度，四帧：
 
 也和所有实测文一样，最后再说一遍：价格、费率、限额、审核时长全部是 2026 年 12 月 17 日的快照；个人虚拟货币交易不受法律保护；链上操作不可逆；交易所只当中转别放大额。
 
-USDT 到手只是弹药。真要给 ChatGPT Plus / Claude 这些订阅续费、不想自己折腾开卡绑卡充值的，**[谢小二AI小店](https://shop.xiaomimiai.com)** 里直接挑现成账号——买USDT 归本篇、订阅归小店，互不影响。
+USDT 到手只是弹药。真要给 ChatGPT Plus / Claude 这些订阅续费、不想自己折腾开卡绑卡充值的，**[谢小二AI小店](https://shop.xiexiaoer.net)** 里直接挑现成账号——买USDT 归本篇、订阅归小店，互不影响。
 
 **系列进度**：币安买USDT（[《币安 Binance 买USDT 实测》](/p/binance/)）→ **欧易买USDT（本篇）** → Roogoo 开卡（[《Roogoo 乐享卡开卡实测》](/p/roogoo/)）→ [更多虚拟卡实测](/free-list/)进行中。
 

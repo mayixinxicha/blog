@@ -262,7 +262,7 @@ AI Card 官方界面标记支持（图12 电子钱包栏），**本人未实测*
 {% endfolding %}
 
 {% folding Q：能帮我代开吗？ %}
-不做代开，方向正好相反：代开是把身份证交出去、别人替你操作，资料一旦脱离你的手，泄露了就没人替你负责。真想省事的另一条路是[谢小二AI小店](https://shop.xiaomimiai.com)直接拿现成 ChatGPT / Claude 账号，连卡都不用开；要走自己名下的，照本文一步步来，每一步都有「卡住了怎么办」。
+不做代开，方向正好相反：代开是把身份证交出去、别人替你操作，资料一旦脱离你的手，泄露了就没人替你负责。真想省事的另一条路是[谢小二AI小店](https://shop.xiexiaoer.net)直接拿现成 ChatGPT / Claude 账号，连卡都不用开；要走自己名下的，照本文一步步来，每一步都有「卡住了怎么办」。
 {% endfolding %}
 
 ---
@@ -286,7 +286,7 @@ AI Card 官方界面标记支持（图12 电子钱包栏），**本人未实测*
 
 每张卡的完整费率对照，收在 → [虚拟卡库](/card/)。
 
-> **拿到卡只是第一步**——如果你想要 ChatGPT Plus / Claude 等 AI 现成账号、不想自己折腾开卡绑卡，**[谢小二AI小店](https://shop.xiaomimiai.com)** 里直接挑。
+> **拿到卡只是第一步**——如果你想要 ChatGPT Plus / Claude 等 AI 现成账号、不想自己折腾开卡绑卡，**[谢小二AI小店](https://shop.xiexiaoer.net)** 里直接挑。
 
 **注册入口**：<https://app.bxjddjt.com/card/redirect?key=invite&invite_code=LUWUAHNYEH>
 **邀请码**：`LUWUAHNYEH`（注册时填，官方口径注册赢取 10,000+ USDT 奖励池；新人 KYC 另有 15 USDT 认证奖励；开卡后 30 天内消费满 100 USD 还可拿 2 USDT 开卡奖励。均为限时活动，领取条件以活动页为准，不影响你任何权益）

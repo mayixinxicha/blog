@@ -601,7 +601,7 @@ function xeInitShareButton() {
   if (!slot || slot.querySelector(".xe-share-btn")) return;
   var b = document.createElement("a");
   b.className = "xe-share-btn";
-  b.href = "https://shop.xiaomimiai.com/";
+  b.href = "https://shop.xiexiaoer.net/";
   b.target = "_blank";
   b.rel = "noopener";
   b.textContent = "AI小店 ↗";

@@ -286,7 +286,7 @@ description: 边做边截图的 BiyaPay 速捷卡（USDT 卡）开卡实录：�
 {% endfolding %}
 
 {% folding Q：能帮我代开吗？ %}
-不做代开，方向正好相反：代开是把身份证交出去、别人替你操作，资料一旦脱离你的手，泄露了就没人替你负责。真想省事的另一条路是[谢小二AI小店](https://shop.xiaomimiai.com)直接拿现成 ChatGPT / Claude 账号，连卡都不用开；要走自己名下的，照本文一步步来，每一步都有「卡住了怎么办」。
+不做代开，方向正好相反：代开是把身份证交出去、别人替你操作，资料一旦脱离你的手，泄露了就没人替你负责。真想省事的另一条路是[谢小二AI小店](https://shop.xiexiaoer.net)直接拿现成 ChatGPT / Claude 账号，连卡都不用开；要走自己名下的，照本文一步步来，每一步都有「卡住了怎么办」。
 {% endfolding %}
 
 {% folding Q：和 Roogoo 乐享卡、Bybit 卡、MPChat 云影卡怎么选？ %}
@@ -318,7 +318,7 @@ description: 边做边截图的 BiyaPay 速捷卡（USDT 卡）开卡实录：�
 
 每张卡的完整费率对照，收在 → [虚拟卡库](/card/)。
 
-> **拿到卡只是第一步**——如果你想要 ChatGPT Plus / Claude 等 AI 现成账号、不想自己折腾开卡绑卡，**[谢小二AI小店](https://shop.xiaomimiai.com)** 里直接挑。
+> **拿到卡只是第一步**——如果你想要 ChatGPT Plus / Claude 等 AI 现成账号、不想自己折腾开卡绑卡，**[谢小二AI小店](https://shop.xiexiaoer.net)** 里直接挑。
 
 **注册入口**：<https://biyapay.com/re/22160358>
 **邀请码**：`22160358`（注册页「邀请码（可选）」处填，官方邀请活动最高送 14 USDT，领取条件以活动页为准，不影响你任何权益）

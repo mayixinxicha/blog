@@ -286,4 +286,4 @@ type:
   </div>
 </div>
 
-<div class="fl-meta">收录规则见页头 · 部分链接含邀请返佣，不影响实测结论 · 随实测进度滚动更新<br>不想自己折腾的出口：<a href="https://shop.xiaomimiai.com" target="_blank" rel="noopener nofollow">谢小二AI小店</a></div>
+<div class="fl-meta">收录规则见页头 · 部分链接含邀请返佣，不影响实测结论 · 随实测进度滚动更新<br>不想自己折腾的出口：<a href="https://shop.xiexiaoer.net" target="_blank" rel="noopener nofollow">谢小二AI小店</a></div>

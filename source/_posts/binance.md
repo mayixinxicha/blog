@@ -322,7 +322,7 @@ USDT 是锚定美元的稳定币，1 枚目标价 1 美元——它不是用来�
 
 **系列进度**：**币安买USDT（本篇）** → 欧易买USDT（[《欧易 OKX 买USDT 实测》](/p/okx/)）→ Roogoo 开卡（[《Roogoo 乐享卡开卡实测》](/p/roogoo/)）→ [更多虚拟卡实测](/free-list/)进行中。
 
-USDT 到手只是弹药。真要给 ChatGPT Plus / Claude 这些订阅续费、不想自己折腾开卡绑卡充值的，**[谢小二AI小店](https://shop.xiaomimiai.com)** 里直接挑现成账号——买USDT 归本篇、订阅归小店，互不影响。
+USDT 到手只是弹药。真要给 ChatGPT Plus / Claude 这些订阅续费、不想自己折腾开卡绑卡充值的，**[谢小二AI小店](https://shop.xiexiaoer.net)** 里直接挑现成账号——买USDT 归本篇、订阅归小店，互不影响。
 
 <div class="xe-qr-duo">
   <div class="xe-qr-item"><img src="/img/qq-qr.jpg" alt="QQ 二维码"><div class="xe-qr-label">QQ 扫一扫<span>QQ 内扫码直接加好友</span></div></div>

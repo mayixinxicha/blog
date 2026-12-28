@@ -465,7 +465,7 @@ description: Telegram 注册实测：同一台 iPhone、两套节点、四个号
 - 环境自查 → [《IP 干不干净怎么看：四步自查，全用免费工具，查完知道要不要换（2026 版）》](/p/ip-check/)、[《独享 IP 不等于住宅 IP：要订 AI、做账号，一张对照表别买错档（2026 版）》](/p/ip-type/)
 - 撞墙排查 → 本文[第七节排查树](#sec-tree)，建议收藏
 
-注册完 Telegram、要订 ChatGPT Plus / Claude 或不想自己折腾办号开卡绑卡的，**[谢小二AI小店](https://shop.xiaomimiai.com)** 里直接挑现成账号——与本篇互不影响。
+注册完 Telegram、要订 ChatGPT Plus / Claude 或不想自己折腾办号开卡绑卡的，**[谢小二AI小店](https://shop.xiexiaoer.net)** 里直接挑现成账号——与本篇互不影响。
 
 注册卡在哪一步、测出来的现象对不上正文的，走下面两个通道发我截图：
 

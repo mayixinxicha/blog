@@ -372,7 +372,7 @@ Cocoduck，1080p 起步，stats 面板里 1080p 与 4K 两档数据——¥17 �
 | 流量档 ¥28.80/月 | [红杏云 注册页](https://hxlove25s.cc/web/#/login?code=gsLi8Y1t) |
 | 进阶档 月均 ¥33 | [白月光 注册页](https://www.sibker.com/register?invite_code=zKeNqUeY) |
 
-如果后面还想订 ChatGPT Plus / Claude、不想自己折腾开卡绑卡，**[谢小二AI小店](https://shop.xiaomimiai.com)** 里直接挑现成账号——和这篇的线路预算是两笔账，互不影响。
+如果后面还想订 ChatGPT Plus / Claude、不想自己折腾开卡绑卡，**[谢小二AI小店](https://shop.xiexiaoer.net)** 里直接挑现成账号——和这篇的线路预算是两笔账，互不影响。
 
 照着做卡住了，或想让我帮你看看哪一步对不上，加好友备注「**三档预算**」，我看到会优先通过：
 

@@ -328,7 +328,7 @@ eSIM 已经装在卡托里跟 DITO、Saily 共存着，后续出国实测、订�
 - App：App Store 搜「Eskimo」（国区可下，认准开发者 Datapro Technologies）
 - 推荐码：注册「最后一步」填 **XIEXIAOER**（当场到账全球包 1GB，126 国无有效期限制）
 
-所有海外号码/流量方案的横向对照，收在 → [海外号码](/esim/)。号码卡配好了、流量也囤上了——如果你想要 ChatGPT Plus / Claude 等 AI 现成账号、不想自己折腾环境，**[谢小二AI小店](https://shop.xiaomimiai.com)** 里直接挑。
+所有海外号码/流量方案的横向对照，收在 → [海外号码](/esim/)。号码卡配好了、流量也囤上了——如果你想要 ChatGPT Plus / Claude 等 AI 现成账号、不想自己折腾环境，**[谢小二AI小店](https://shop.xiexiaoer.net)** 里直接挑。
 
 开户路上撞到什么坑，微信 / TG 上说一声，我补进避坑清单里。怎么找到我（加好友备注「**Eskimo**」，我看到优先通过）：
 

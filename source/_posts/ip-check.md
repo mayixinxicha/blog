@@ -286,7 +286,7 @@ Scamalytics 的代理判定区：**Server 一栏 Yes**；Anonymizing VPN、Tor E
 
 这一篇收掉「查」：配置怎么装，看[《配置教程》](/p/net-setup/)；预算怎么分，看[《三档预算》](/p/budget/)；被封怎么归因，看[《三层排查》](/p/ban-check/)；线查完该选哪档，看[《独享 IP》](/p/ip-type/)；查完还是不行要修，看[《网络连上了还是用不了》](/p/net-faq/)。
 
-如果后面还想订 ChatGPT Plus / Claude、不想自己折腾开卡绑卡，[**谢小二AI小店**](https://shop.xiaomimiai.com/)里直接挑现成账号——和这篇的排查是两码事，互不影响。
+如果后面还想订 ChatGPT Plus / Claude、不想自己折腾开卡绑卡，[**谢小二AI小店**](https://shop.xiexiaoer.net/)里直接挑现成账号——和这篇的排查是两码事，互不影响。
 
 照着做卡住了，或想让我帮你看看哪一步对不上，加好友备注「**四步自查**」，我看到会优先通过：
 

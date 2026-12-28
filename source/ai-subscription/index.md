@@ -78,7 +78,7 @@ type:
     <div class="ai-route-name">懒人直达</div>
     <p class="ai-route-desc">一步都不用走：现成账号下单即用，到手验一遍 IP 就能开工。</p>
     <div class="ai-route-links">
-      <a class="ai-pill ai-pill--primary" href="https://shop.xiaomimiai.com/" target="_blank" rel="noopener nofollow">谢小二AI小店 →</a>
+      <a class="ai-pill ai-pill--primary" href="https://shop.xiexiaoer.net/" target="_blank" rel="noopener nofollow">谢小二AI小店 →</a>
       <a class="ai-pill ai-pill--alt" href="/p/muse/">先看看免费路线 →</a>
     </div>
   </div>
