@@ -215,7 +215,7 @@ eSIM、Apple ID 分类已并入「海外账号」；/esim/ 仍是办号聚合页
 - [ ] **资源清单**：见下节「资源清单页同步更新」。
 - [ ] **分类对齐**：front matter `categories` 与站内同类全家一致（eskimo 篇曾写出不存在的 [海外号码]）。
 - [ ] **双文件同步**：初稿源（如 ek-初稿-v1.md）与 `D:\blog\source\_posts\` 正式文件同步落盘，防后续修订漏一边。
-- [ ] **生成与线上验证**：hexo generate → `python _diag/sitemap-postfix.py`（sitemap 后处理：剥 /index.html 后缀+剔 categories/tags 清单页，2026-12-28 固化）→ 关键改动 grep public/ 对应产物 → commit push → 线上 curl 逐项验证。
+- [ ] **生成与线上验证**：`npm run build`（=hexo generate + sitemap 后处理：剥 /index.html 后缀+剔 categories/tags 清单页，2026-12-28 固化为 scripts/sitemap-postfix.js 且进 CI 构建链）→ 关键改动 grep public/ 对应产物 → commit push → 线上 curl 逐项验证。
 
 ## 资源清单页同步更新（2026-12-17 定稿，每批次固定动作）
 

@@ -6,7 +6,7 @@
     "version": "7.3.0"
   },
   "scripts": {
-    "build": "hexo generate",
+    "build": "hexo generate && node scripts/sitemap-postfix.js",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server"
