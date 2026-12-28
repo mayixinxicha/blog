@@ -96,3 +96,12 @@ deploy:
 sitemap:
   tags: false
   categories: false
+
+# RSS 订阅（2026-12-28 接入）：atom.xml，侧栏作者卡有入口；content:false 只给摘要防全文抓取
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  content: false
+  order_by: -date
+  icon: icon

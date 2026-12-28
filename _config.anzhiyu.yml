@@ -131,6 +131,7 @@ aside:
 social:
   AI小店: https://shop.xiexiaoer.net || anzhiyu-icon-qrcode
   工具箱: /toolbox/ || anzhiyu-icon-gear
+  RSS订阅: /atom.xml || anzhiyu-icon-rss
 
 # 打赏：业务站关闭（原位置由 custom.js 注入「分享」按钮；同时隐藏打赏弹窗和控制台打赏区）
 reward:
